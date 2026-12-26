@@ -1,6 +1,7 @@
 // Films of the techniques: the game's 3D hands and simulated koto, with the sound its engine calculates for the same events.
 //   node eszkozok/animacio/felvesz.mjs <docs folder of the koto game> [port]      then open http://localhost:<port>/anim/felvetel.html and run anim.all()
 //   node eszkozok/animacio/felvesz.mjs <docs folder of the koto game> --hang name     only the sound of one film, as wav in the temporary folder
+//   node eszkozok/animacio/felvesz.mjs <docs folder of the koto game> --lassu [names]     the sounds for slow motion, sablon/anim/<name>-lassu.mp3: the same movements at 0.4 of the speed, but every string rings as long as it always does. A film that is only played slowly has its sound stretched, and plucks do not bear that.
 // It only reads the game's files. Written: sablon/anim/<name>.webm, .mp4 and .webp (first picture), all with a transparent background. Needs ffmpeg.
 import { createServer } from 'node:http'; import { readFileSync, writeFileSync, mkdirSync, statSync, unlinkSync } from 'node:fs'; import { spawn, execFileSync } from 'node:child_process'; import { join, dirname, resolve, normalize, extname } from 'node:path'; import { fileURLToPath, pathToFileURL } from 'node:url'; import { tmpdir } from 'node:os';
 import { jelenetek } from './jelenetek.mjs';
@@ -13,7 +14,7 @@ const room = [0, 1].map(() => new Float64Array(Math.round(.5 * fs))); { let seed
     for (const [ms, g] of ch ? [[4.3, .5], [7.9, -.35], [12.7, .3], [19.1, .2]] : [[3.6, .5], [8.8, .35], [11.3, -.3], [21.7, .2]]) x[Math.round(ms * fs / 1000)] += g * .25; for (const v of x) e += v * v; for (let i = 0; i < n; i++) x[i] /= Math.sqrt(e); } }
 function fft(re, im) { const n = re.length; for (let i = 1, j = 0; i < n; i++) { let b = n >> 1; for (; j & b; b >>= 1) j ^= b; j ^= b; if (i < j) { [re[i], re[j]] = [re[j], re[i]]; [im[i], im[j]] = [im[j], im[i]]; } }
   for (let l = 2; l <= n; l <<= 1) { const w = -2 * Math.PI / l, h = l >> 1, C = new Float64Array(h), S = new Float64Array(h); for (let k = 0; k < h; k++) { C[k] = Math.cos(w * k); S[k] = Math.sin(w * k); } for (let i = 0; i < n; i += l) for (let k = 0; k < h; k++) { const a = i + k, b = a + h, x = re[b] * C[k] - im[b] * S[k], y = re[b] * S[k] + im[b] * C[k]; re[b] = re[a] - x; im[b] = im[a] - y; re[a] += x; im[a] += y; } } }
-const N = 1 << 19, spectrum = x => { const re = new Float64Array(N), im = new Float64Array(N); re.set(x); fft(re, im); return [re, im]; }, IR = room.map(spectrum), inRoom = (x, ch) => { const [a, b] = spectrum(x), [c, d] = IR[ch]; for (let i = 0; i < N; i++) { const r = a[i] * c[i] - b[i] * d[i]; b[i] = -(a[i] * d[i] + b[i] * c[i]); a[i] = r; } fft(a, b); return x.map((v, i) => v + WET * a[i] / N); };
+const spectrum = (x, N) => { const re = new Float64Array(N), im = new Float64Array(N); re.set(x); fft(re, im); return [re, im]; }, IR = {}, inRoom = (x, ch) => { let N = 1 << 19; while (N < x.length + room[0].length) N *= 2; const [a, b] = spectrum(x, N), [c, d] = (IR[N] ??= room.map(r => spectrum(r, N)))[ch]; for (let i = 0; i < N; i++) { const r = a[i] * c[i] - b[i] * d[i]; b[i] = -(a[i] * d[i] + b[i] * c[i]); a[i] = r; } fft(a, b); return x.map((v, i) => v + WET * a[i] / N); };
 function play(S, only) {      // only: 'buzz' = nothing but the notes that buzz
   const e = new KotoEngine(fs, { body, lengths: rest }), n = Math.round(S.hossz * fs), x = [new Float32Array(n), new Float32Array(n)], l = new Float32Array(64), r = new Float32Array(64), todo = S.h.filter(q => only ? q[1] === only : q[1] !== 'buzz').map(q => [...q]);
   const back = []; for (const q of todo) if (q[1] === 'rub' && q[4]?.vissza) back.push([q[0] + q[4].ido + .02, 'rub2', q[2], q[3] * .8, { ido: Math.max(.12, q[4].vissza - q[4].ido - .04) }]); todo.push(...back); todo.sort((a, b) => a[0] - b[0]);
@@ -21,6 +22,8 @@ function play(S, only) {      // only: 'buzz' = nothing but the notes that buzz
     else if (what === 'press') e.press(s, v, Math.max(.01, o * .55)); else if (what === 'still') e.still(s); else if (what === 'hit') e.hit(s, v); else if (what === 'rub') e.rub(s, v, { time: o.ido, from: .03, to: .15 }); else if (what === 'rub2') e.rub(s, v, { time: o.ido, from: .15, to: .03 }); };
   let i = 0; for (let k = 0; k < n; k += 64) { while (i < todo.length && todo[i][0] * fs <= k + 32) run(todo[i++]); l.fill(0); r.fill(0); e.process(l, r, 64); for (let q = 0; q < 64 && k + q < n; q++) { x[0][k + q] = l[q]; x[1][k + q] = r[q]; } } return x;
 }
+export const TEMPO = .4;      // slow motion, as in sablon/js/mozdulat.js
+const lassitva = S => ({ ...S, hossz: S.hossz / TEMPO, h: S.h.map(([t, what, s, v, o]) => [t / TEMPO, what, s, v, typeof o === 'number' ? o / TEMPO : o && { ...o, ...(o.ido ? { ido: o.ido / TEMPO } : {}), ...(o.vissza ? { vissza: o.vissza / TEMPO } : {}) }]) });
 export function sound(S) {
   let x = play(S);
   if (S.h.some(q => q[1] === 'buzz')) {      // The nail beside the bridge is not in the engine. A simple stand-in: the string swings against a stop on one side, which cuts the wave off and adds the bright rattle, as long as it swings widely.
@@ -31,6 +34,7 @@ export function sound(S) {
 }
 const wav = (n, to) => { const raw = join(tmpdir(), `koto-anim-${process.pid}.raw`); writeFileSync(raw, sound(jelenetek[n])); execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'f32le', '-ar', `${fs}`, '-ac', '2', '-i', raw, to]); unlinkSync(raw); return to; };
 if (process.argv[3] === '--hang') { for (const n of process.argv.slice(4)) console.log(wav(n, join(tmpdir(), `koto-anim-${n}.wav`))); process.exit(); }
+if (process.argv[3] === '--lassu') { for (const n of process.argv.length > 4 ? process.argv.slice(4) : Object.keys(jelenetek)) { const raw = join(tmpdir(), `koto-lassu-${process.pid}.raw`), to = join(OUT, `${n}-lassu.mp3`); writeFileSync(raw, sound(lassitva(jelenetek[n]))); execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'f32le', '-ar', `${fs}`, '-ac', '2', '-i', raw, '-c:a', 'libmp3lame', '-q:a', '4', '-map_metadata', '-1', to]); unlinkSync(raw); console.log(n, Math.round(statSync(to).size / 1024) + ' kB'); } process.exit(); }
 const types = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.mjs': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.bin': 'application/octet-stream', '.gz': 'application/octet-stream', '.png': 'image/png', '.jpg': 'image/jpeg', '.svg': 'image/svg+xml', '.wasm': 'application/wasm', '.mp3': 'audio/mpeg', '.mp4': 'video/mp4', '.webp': 'image/webp' };
 let film = null; const read = async q => { const c = []; for await (const d of q) c.push(d); return Buffer.concat(c); };
 createServer(async (q, r) => { const u = new URL(q.url, 'http://x'); try {
