@@ -36,4 +36,5 @@ A kézmozdulatoknál még négy jelet látsz: [egy kamera] és [több kamera] (h
 
 ## Képek, felvételek, kották
 
+- **A mozdulatokat bemutató rövid filmek** nem felvételek. A kezet és a kotót 3D-ben rajzoltuk, a hangot egy szimulált koto adja, ugyanazokból a számokból. A kéz és a kar alakja a Meta szabadon használható *Momentum Human Rig* modelljének átalakított része ([Apache 2.0 licenc](https://github.com/facebookresearch/MHR)). A mozdulatokat leckevideók alapján állítottuk be, de kotós még nem ellenőrizte őket.
 Ezen az oldalon nincs másoktól átvett kép, hangfelvétel vagy kotta. A rajzok sajátok. A megpendíthető húrok és a hangolótáblázatok hangja a saját szimulált kotónkról való: nem felvétel egy igazi hangszerről, hanem számítás a húrok és a test mozgásából. A videókat a YouTube lejátszója mutatja, és csak akkor töltődnek be, amikor rájuk kattintasz. Előtte az oldal semmit sem küld a YouTube-nak. Nyomkövető nincs az oldalon; a felirat be- vagy kikapcsolását a böngésződ jegyzi meg.
