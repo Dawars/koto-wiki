@@ -156,7 +156,7 @@ A kockás kottákhoz. A vonalas kottákban [néhány jel más](#other-signs-in-t
 | ヒ | Húzás | [7:00](@541) |
 | ユ | Rezegtetés | [11:40](@542) |
 | ユ⊙ a következő kockában | Ne pengess. A húr még le van nyomva: engedd fel egy kicsit, és rögtön nyomd vissza, egyszer. Egy nyomtatott *Rokudan* 6. szakaszában | [0:00](@543) |
-| ケ | Zizegő hang, *keshizume*. Ha kis háromszög áll mellette: itt némítsd el a hangot | [4:58](@544), [1:03](@545) |
+| ケ | Zizegő hang, *keshizume*. Ha kis háromszög áll mellette: itt némítsd el a hangot | [4:51](@544), [1:03](@545) |
 | Pont a húrnév bal oldalán | Staccato | [1:03](@545) |
 | Kör egy húrnév körül | Bal kézzel, pengető nélkül pendítsd meg | [3:51](@546) |
 

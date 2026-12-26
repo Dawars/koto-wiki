@@ -207,7 +207,7 @@ Hogyan magyarázza 42 leckevideó a nyomást, a húzást, a rezegtetést, a pizz
 | A húr a körömnek ütődve rezeg, és úgy zizeg, mint a shamisen *sawarija*. | [Yoshihara 4:33](@934), [Kajigano 12:36](@935) |
 | A zizegés szándékos; a rovarok hangját idézi. | [Kajigano 12:36](@935), [14:00](@936) |
 | A jobb kéz a hüvelykujj pengetőjének oldalával játszik. | [Hasegawa 0:00](@929), [0:21](@931) |
-| [V] Jele a kottában: ケ. | [Yoshihara 4:58](@544) |
+| [V] Jele a kottában: ケ. | [Yoshihara 4:51](@544) |
 
 **Gyakori hibák:**
 

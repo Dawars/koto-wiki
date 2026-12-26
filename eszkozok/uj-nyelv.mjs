@@ -12,6 +12,7 @@ console.log(`nyelvek/${kod}/ is ready. To translate there:
   felulet.mjs         buttons, menus, player, search (and the patterns for "in short" and "who says it")
   cimek.mjs           titles of areas and pages; ['title', 'address'] gives a page an address in the new language
   osszefoglalok.mjs   the short summaries        szotar.mjs   the glossary
+  jelek.mjs           the words beside the signs at the top of the technique pages
   sajat/*.md, *.html  our own pages, the start page, the video and search pages
   forras/*.md, *.tsv  the long texts and the video lists: keep the markers, the (@123) codes and the marks such as [T]
   images/*.svg        labels in the drawings     feliratok/   subtitles, if you want any (eszkozok/felirat.py)
