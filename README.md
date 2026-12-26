@@ -34,6 +34,7 @@ A website about the Japanese koto: techniques, tunings, history and more than a 
 | `eszkozok/felirat.py` | Makes the `.vtt` files from `feliratok.txt`; a line stays until the speaker has finished |
 | `eszkozok/hangok.mjs <docs of the koto game>` | Records our simulated koto: the 13 strings of the start page and every half step for the tuning tables. Run it again when the sound model changes |
 | `eszkozok/felugro.py <folder>` | Subtitles for the films that open in the floating player, from transcripts and translations with fixed line numbers. List: `nyelvek/<code>/feliratok/felugro.json` |
+| `eszkozok/elonezet.mjs <code>` | Draws the picture of the card that a chat shows for a shared link, `nyelvek/<code>/images/elonezet.jpg`; only on a Mac. A new language needs its own. Title, text and address of the card differ from page to page and come from `epit.mjs`; `hely` in `nyelvek.mjs` is the language and country (`hu_HU`) |
 
 **Subtitles off:** `node epit.mjs --felirat-nelkul` leaves every subtitle file of ours out. Other films show YouTube's captions, machine-translated by YouTube; that uses a call that is missing from YouTube's documentation, so it may stop working one day.
 
