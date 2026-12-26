@@ -50,3 +50,9 @@ export const jelek = {
 export function jelRajz({ k, f = '', m = 50 }) {
   const H = k.length * m; return `<svg class="kjel" viewBox="-1.5 -1.5 75 ${H + 3}" style="aspect-ratio:75/${H + 3}" aria-hidden="true" lang="ja"><rect class="hd" width="72" height="${H}"/>${k.slice(1).map((_, i) => `<path class="hd" d="M0 ${(i + 1) * m}H72"/>`).join('')}${k.map((x, i) => x && (i ? `<g transform="translate(0 ${i * m})">${x}</g>` : x)).join('')}${f}</svg>`;
 }
+// The overview of both hands at the start of the page on reading koto tab: which drawing of which page, in this order. Their short names: "rovidek" in nyelvek/<code>/jelek.mjs.
+export const attekintes = {
+  jobb: [['huvelykujj', 0], ['mutato-es-kozepso', 0], ['mutato-es-kozepso', 1], ['awasezume', 0], ['akkordok', 0], ['akkordok', 1], ['kakizume', 0], ['kororin', 0], ['gyors-hangok', 1], ['gyors-hangok', 0], ['sukuizume', 0], ['warizume', 0], ['tote-tote', 0], ['tremolo', 0], ['kakezume', 0], ['siklasok', 0], ['siklasok', 1], ['uraren', 0], ['suhintasok', 0], ['suhintasok', 1], ['suhintasok', 3], ['suhintasok', 2]],
+  bal: [['nyomas', 0], ['nyomas', 1], ['nyomas', 2], ['kake-oshi', 1], ['kake-oshi', 0], ['utannyomas', 0], ['utannyomas', 1], ['utannyomas', 2], ['huzas', 0], ['rezegtetes', 0], ['rezegtetes', 1], ['zizego-hang', 0], ['pizzicato', 0], ['uveghangok', 0], ['staccato', 0], ['staccato', 1]],
+  egyeb: [['nagyon-hangosan', 0], ['enekelt-szotagok', 0]],
+};

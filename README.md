@@ -12,7 +12,7 @@ A website about the Japanese koto: techniques, tunings, history and more than a 
 |---|---|
 | `nyelvek.mjs` | **The languages**, and which of them are published (`kint: true`) |
 | `terv.mjs` | **The page plan**, the same for every language: which section stands on which page. The build complains if a section is missing or used twice |
-| `jelek.mjs` | The signs of the techniques in koto tab, drawn at the top of the technique pages, with the lesson that shows each one. The words are in `nyelvek/<code>/jelek.mjs` |
+| `jelek.mjs` | The signs of the techniques in koto tab, drawn at the top of the technique pages, with the lesson that shows each one. All of them stand together at the start of "A kotokotta alapjai", where the button in the top bar leads. The words are in `nyelvek/<code>/jelek.mjs` |
 | `nyelvek/hu/` | Everything in Hungarian: `felulet.mjs` (buttons, menus, player), `cimek.mjs` (titles and addresses), `osszefoglalok.mjs` (the boxes "A lényeg"), `szotar.mjs` (glossary), `sajat/` and `*.html` (pages of our own), `forras/` (the long texts and video lists), `images/`, `feliratok/` (subtitles), `forditasi-utmutato.md` (tone, terms, spelling: Japanese words always in Hepburn) |
 | `adatok/` | Data without words: web addresses behind the codes `(@123)`, the videos, which film has captions, fingerprints of the English pages |
 | `sablon/` | Styles, scripts and sounds shared by all languages |

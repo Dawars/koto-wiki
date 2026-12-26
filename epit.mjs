@@ -12,7 +12,7 @@ import { teruletek as TERV, ures, kimarad } from './terv.mjs';
 import { nyelvek, CIM } from './nyelvek.mjs';
 import { videolista, CSATORNANEV } from './eszkozok/videolista.mjs';
 import { kotoRajz } from './eszkozok/rajz.mjs';
-import { jelek, jelRajz } from './jelek.mjs';
+import { jelek, jelRajz, attekintes } from './jelek.mjs';
 
 const ROOT = dirname(fileURLToPath(import.meta.url)), DOCS = join(ROOT, 'docs');
 const noSubs = process.argv.includes('--felirat-nelkul'), epul = nyelvek.filter(n => n.kint || process.argv.includes('--mind'));
@@ -35,7 +35,7 @@ fooldal();
 process.exitCode = hiba ? 1 : 0;
 
 function build(N) {
-const { T, D, osszefoglalok, jelszovegek, szotar, cim: C } = N, F = join(D, 'forras'), OUT = join(DOCS, N.kod); nyelv(T); mkdirSync(OUT, { recursive: true });
+const { T, D, osszefoglalok, jelszovegek, rovidek, szotar, cim: C } = N, F = join(D, 'forras'), OUT = join(DOCS, N.kod); nyelv(T); mkdirSync(OUT, { recursive: true });
 const read = p => readFileSync(join(F, p), 'utf8');
 const problems = [], warn = m => { if (!problems.includes(m)) problems.push(m); };
 // the plan with the titles of this language
@@ -124,6 +124,7 @@ ${js.map(j => `<script src="${j.endsWith('-adat.js') ? 'js/' : G + 'js/'}${j}${V
 <header class="fej"><div class="fejbe">
 <a class="cim" href="index.html"><span lang="ja" aria-hidden="true">箏</span> ${esc(T.oldal.nev)}</a>
 <nav class="fomenu" aria-label="${esc(T.fej.temak)}">${nav}</nav>
+<a class="jelgomb" href="${lap('kotokotta')}"${o.kulcs === 'kotokotta' ? ' aria-current="page"' : ''}>${esc(T.fej.kottajelek)}</a>
 <a class="nagyito" href="${lap('kereses')}">${esc(T.fej.kereses)}</a>${valaszto}
 <details class="menu"><summary>${esc(T.fej.menu)}</summary><nav aria-label="${esc(T.fej.temakTelefon)}">${nav}<a href="${lap('kereses')}">${esc(T.fej.kereses)}</a></nav></details>
 </div></header>
@@ -183,6 +184,9 @@ for (const k of new Set([...Object.keys(jelek), ...Object.keys(jelszovegek)])) i
 const pillanat = u => { const s = +(u.match(/[?&]t=(\d+)/)?.[1] || 0); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; };
 const jeldoboz = (o, ctx) => { const J = jelek[o.kulcs], S = jelszovegek[o.kulcs]; if (o.hub || !J || !S) return ''; const mind = `<a href="${lap('kotta-jelek')}">${esc(T.lap.tobbJel)}</a>`;
   return `<section class="jelek" id="kottajel"><h2>${esc(T.lap.kottajel)}</h2>${J.length ? `<ul>${J.map((x, i) => `<li>${jelRajz(x)}<div>${inline(S.k[i] || '', ctx)}<div class="kik">${x.from.map(([ki, n]) => inline(`[${ki} ${pillanat(cimek[n])}](@${n})`, ctx)).join(' ')}</div></div></li>`).join('')}</ul>` : ''}${S.m ? `<p>${inline(S.m, ctx)}</p>` : ''}<p class="halk">${J.some(x => /"h[jvp][ "]/.test(jelRajz(x))) ? esc(T.lap.jelPiros) + ' ' : ''}${J.length ? esc(T.lap.jelKocka) + ' ' : ''}${mind}</p></section>`; };
+// every sign of both hands in one place: the start of the page on reading koto tab, where the button in the top bar leads
+for (const k in jelek) for (let i = 0; i < Math.max(jelek[k].length, (rovidek[k] || []).length); i++) if (k !== 'bal-kez' && (!rovidek[k]?.[i] || !jelek[k][i] || !Object.values(attekintes).flat().some(([a, b]) => a === k && b === i))) warn(`the overview of the signs: ${k} ${i}`);
+const attekint = () => `<section class="attek" id="mindket-kez"><h2>${esc(T.attekintes.cim)}</h2><p>${esc(T.attekintes.leiras)} <a href="#osszefoglalo">${esc(T.attekintes.ugras)}</a></p>${Object.entries(attekintes).map(([g, l]) => `<h3>${esc(T.attekintes[g])}</h3><ul>${l.map(([k, i]) => `<li><a href="${lap(k)}">${jelRajz(jelek[k][i])}<b>${inline(rovidek[k][i][0], alap)}</b><small>${inline(rovidek[k][i][1], alap)}</small></a></li>`).join('')}</ul>`).join('')}</section>`;
 const osszeg = (o, ctx) => { const s = osszefoglalok[o.kulcs]; if (!s) { if (!o.hub && !o.kulon) warn('no summary: ' + o.slug); return ''; } if (s.length === 1) return `<p class="rovid">${inline(s[0], ctx)}</p>`; return `<div class="ossz" id="osszefoglalo"><h2>${esc(T.lap.lenyeg)}</h2><ul>${s.map(x => `<li>${inline(x, ctx)}</li>`).join('')}</ul></div>`; };
 const tartalomjegyzek = toc => toc.length < 2 ? '' : `<details class="toc" open><summary>${esc(T.lap.tartalom)}</summary><ol>${toc.map(([i, t]) => `<li><a href="#${i}">${inline(t, { ...alap })}</a></li>`).join('')}</ol></details>`;
 
@@ -210,7 +214,7 @@ for (const o of oldalak) {
   if (o.kulon === 'csatornak') body += csatornaHtml(ctx);
   if (/class="szol"|koto-rajz/.test(body)) js.push('hang-terkep.js', 'hang.js');
   const fejlec = `<p class="morzsa"><a href="index.html">${esc(T.fej.kezdolap)}</a>${o.hub ? '' : ` › <a href="${o.t.slug}.html">${esc(o.t.cim)}</a>`}</p><h1>${esc(plain(o.cim))}${o.jp ? ` <span class="jp">${esc(o.jp)}</span>` : ''}</h1>${o.szotag ? `<p class="enekelt">${esc(T.lap.enekelve)} <b>${esc(o.szotag)}</b></p>` : ''}${o.hub ? `<p class="rovid">${esc(o.t.rovid)}</p>` : ''}`;
-  const main = `<div class="keret">${oldalsav(o)}<main id="tartalom" class="${o.hub ? 'hub' : 'lap'}">${fejlec}${jeldoboz(o, ctx)}${osszeg(o, ctx)}${o.video ? kartya(o.video) : ''}${tartalomjegyzek(toc)}${body}${extra}${kapcsolodo(o)}${lapozo(o)}</main></div>`;
+  const main = `<div class="keret">${oldalsav(o)}<main id="tartalom" class="${o.hub ? 'hub' : 'lap'}">${fejlec}${o.kulcs === 'kotokotta' ? attekint() : ''}${jeldoboz(o, ctx)}${osszeg(o, ctx)}${o.video ? kartya(o.video) : ''}${tartalomjegyzek(toc)}${body}${extra}${kapcsolodo(o)}${lapozo(o)}</main></div>`;
   write(o.slug + '.html', ja(shell(o, main, { js, leiras: plain((osszefoglalok[o.kulcs] || [])[0] || '') }))); db++;
 }
 // ---- start page ----
