@@ -13,7 +13,7 @@ import { nyelvek, CIM } from './nyelvek.mjs';
 import { videolista, CSATORNANEV } from './eszkozok/videolista.mjs';
 import { kotoRajz } from './eszkozok/rajz.mjs';
 import { jelek, jelRajz, attekintes } from './jelek.mjs';
-import { jelenetek } from './eszkozok/animacio/jelenetek.mjs';
+const { jelenetek } = await import('./eszkozok/animacio/jelenetek.mjs').catch(() => ({ jelenetek: {} }));      // the films of the movements: without them the site is built all the same
 
 const ROOT = dirname(fileURLToPath(import.meta.url)), DOCS = join(ROOT, 'docs');
 const noSubs = process.argv.includes('--felirat-nelkul'), epul = nyelvek.filter(n => n.kint || process.argv.includes('--mind'));
@@ -36,7 +36,7 @@ fooldal();
 process.exitCode = hiba ? 1 : 0;
 
 function build(N) {
-const { T, D, osszefoglalok, jelszovegek, rovidek, mozdulatok, szotar, cim: C } = N, F = join(D, 'forras'), OUT = join(DOCS, N.kod); nyelv(T); mkdirSync(OUT, { recursive: true });
+const { T, D, osszefoglalok, jelszovegek, rovidek, mozdulatok = {}, szotar, cim: C } = N, F = join(D, 'forras'), OUT = join(DOCS, N.kod); nyelv(T); mkdirSync(OUT, { recursive: true });
 const read = p => readFileSync(join(F, p), 'utf8');
 const problems = [], warn = m => { if (!problems.includes(m)) problems.push(m); };
 // the plan with the titles of this language
