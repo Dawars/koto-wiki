@@ -1,0 +1,26 @@
+// Looks at the finished site, every language in docs/: links and anchors, video ids, words that must not appear, and (except in the English part) left-over English. node eszkozok/vizsgal.mjs
+import { readFileSync, readdirSync, existsSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+const R = join(dirname(fileURLToPath(import.meta.url)), '..'), DOCS = join(R, 'docs'), yt = JSON.parse(readFileSync(join(R, 'adatok/youtube.json'), 'utf8'));
+let osszes = 0; for (const k of readdirSync(DOCS).filter(k => existsSync(join(DOCS, k, 'js/beallitasok.js')))) osszes += vizsgal(k, join(DOCS, k)); process.exitCode = osszes ? 1 : 0;
+function vizsgal(kod, D) {
+const pages = Object.fromEntries(readdirSync(D).filter(f => f.endsWith('.html')).map(f => [f, readFileSync(join(D, f), 'utf8')])), ids = {}; let n = 0, v = 0, bad = 0, ext = new Set(), words = 0, big = [];
+const say = (...a) => { bad++; console.log(...a); };
+for (const [f, h] of Object.entries(pages)) { const l = [...h.matchAll(/ id="([^"]+)"/g)].map(m => m[1]), d = l.filter((x, i) => l.indexOf(x) !== i); if (d.length) say(f, 'the same id twice:', d.slice(0, 5).join(' ')); ids[f] = new Set(l); }
+for (const [f, h] of Object.entries(pages)) {
+  for (const [, u] of h.matchAll(/(?:href|src)="([^"]*)"/g)) {
+    const a = u.replace(/&amp;/g, '&'); if (/^https?:/.test(a)) { const m = a.match(/youtube\.com\/watch\?v=([\w-]{11})/); if (m) { v++; if (yt[m[1]]?.[2] === undefined || yt[m[1]][2] === 404) say(f, 'video not known:', a); } else ext.add(a); continue; }
+    n++; if (a.startsWith('/')) say(f, 'not relative:', a); const [p, x] = a.split('#'), t = (p || f).split('?')[0]; if (t.startsWith('../') && t.endsWith('.html')) { if (!existsSync(join(D, t))) say(f, 'no such page:', a); continue; } if (!existsSync(join(D, t))) { say(f, 'no such file:', a); continue; }
+    if (x && !x.includes('=') && !ids[t]?.has(decodeURIComponent(x))) say(f, 'no such place:', a);
+  }
+  const text = h.replace(/<script[\s\S]*?<\/script>|<svg[\s\S]*?<\/svg>/g, '').replace(/<[^>]+>/g, ' ').replace(/&\w+;/g, ' '); const c = (h.match(/<main[\s\S]*<\/main>/) || [''])[0].replace(/<[^>]+>/g, ' ').split(/\s+/).length; words += c; big.push([c, f]);
+  for (const w of [/dawars/i, /received/i, /\/Users\//, /claude_projects/, /reference\//, /undefined|NaN|\[object/, /\(@\d+\)/, /\{\{/, /\*\*/, /\]\(/]) { const m = text.match(w); if (m) say(f, 'should not be here:', text.slice(Math.max(0, m.index - 40), m.index + 60).replace(/\s+/g, ' ')); }
+  if (kod !== 'en') for (const s of text.split(/[.!?:]\s|\n/)) { const e = (s.match(/\b(the|and|with|of|from|are|your|this|that|which|string|strings)\b/g) || []).length; if (e >= 3 && e / s.split(/\s+/).length > .2) say(f, 'English?', s.trim().slice(0, 120)); }
+}
+for (const l of [...readFileSync(join(D, 'js/videok-adat.js'), 'utf8').matchAll(/"([\w-]{11})",\d+,"/g)]) { v++; if (!yt[l[1]]) say('video list: not known', l[1]); }
+big.sort((a, b) => b[0] - a[0]); console.log(`${kod}: ${Object.keys(pages).length} pages, ${words} words, ${n} inner links, ${v} video links, ${ext.size} other addresses. Longest: ${big.slice(0, 8).map(x => x[1] + ' ' + x[0]).join(', ')}`);
+console.log(bad ? bad + ' to look at' : 'nothing wrong found');
+if (process.argv.includes('--kulso')) console.log([...ext].join('\n'));
+return bad;
+}

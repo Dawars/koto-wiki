@@ -1,0 +1,39 @@
+// Plucked strings: recordings of our simulated koto (sablon/hang, made by eszkozok/hangok.mjs). hurok.mp3 has the 13 strings of the start page, hangok.mp3 every half step for the tuning tables.
+// If a recording cannot be loaded, a plain sum of overtones takes its place: right in pitch, poorer in sound.
+(() => {
+  let ac; const M = window.HANGOK, v = '?v=' + (window.KOTO?.v || ''), files = {}, made = new Map();
+  const ctx = () => { ac ||= new (window.AudioContext || window.webkitAudioContext)(); if (ac.state === 'suspended') ac.resume(); return ac; };
+  const fetchFile = n => files[n] ||= { bytes: fetch(`../hang/${n}.mp3${v}`).then(r => { if (!r.ok) throw 0; return r.arrayBuffer(); }) };
+  const load = n => { const f = fetchFile(n); return f.ready ||= f.bytes.then(b => ctx().decodeAudioData(b)).then(buf => { const x = buf.getChannelData(0), from = Math.max(0, Math.round((M[n].elso - .08) * buf.sampleRate)); let i = from; while (i < from + 9000 && Math.abs(x[i]) < .01) i++; return { buf, shift: i / buf.sampleRate - M[n].elso }; }).catch(() => null); };      // shift: silence that a decoder adds in front
+  function tone(m) {
+    if (made.has(m)) return made.get(m);
+    const a = ctx(), sr = a.sampleRate, f = 440 * 2 ** ((m - 69) / 12), n = Math.floor(sr * 2.6), b = a.createBuffer(1, n, sr), d = b.getChannelData(0);
+    for (let k = 1; k <= 18 && k * f < sr * .42; k++) { const amp = Math.sin(k * Math.PI * .11) / k ** 1.25, tau = 1.5 / (1 + .09 * k * k * (f / 300) ** .6), w = 2 * Math.PI * f * k / sr; for (let i = 0; i < n; i++) d[i] += amp * Math.exp(-i / sr / tau) * Math.sin(w * i); }
+    let p = 0; for (const x of d) p = Math.max(p, Math.abs(x)); for (let i = 0; i < n; i++) d[i] *= .5 / p * Math.min(1, i / 60, (n - i) / 2000);
+    made.set(m, b); return b;
+  }
+  // one note, "after" seconds from now. rec: the loaded recording or null; key: the string, or the half step; m: the pitch in half steps with a fraction
+  function pluck(rec, n, key, m, after = 0) {
+    const a = ctx(), s = a.createBufferSource(), e = rec && M[n].hangok.reduce((b, x) => Math.abs(x[0] - key) < Math.abs(b[0] - key) ? x : b);
+    s.connect(a.destination); if (!e) { s.buffer = tone(m); s.start(a.currentTime + after); return s; }
+    s.buffer = rec.buf; if (n === 'hangok') s.playbackRate.value = 2 ** ((m - e[0]) / 12); s.start(a.currentTime + after, e[1] + rec.shift, e[2]); return s;
+  }
+  let playing = null;
+  const stop = () => { if (!playing) return; playing.src.forEach(s => { try { s.stop(); } catch {} }); playing.timers.forEach(clearTimeout); playing.cells.forEach(c => c.classList.remove('most')); playing.btn.textContent = '▶\uFE0E'; playing = null; };
+  document.addEventListener('click', async e => {
+    const b = e.target.closest?.('.szol'); if (!b) return; const same = playing?.btn === b; stop(); if (same) return;
+    const cells = [...b.closest('tr').children].filter(c => /^(?:[1-9]|1[0-3]|斗|為|巾)$/.test(c.dataset.c || '')), n = b.dataset.hang.split(' ').map(Number), p = playing = { btn: b, cells, src: [], timers: [] };
+    b.textContent = '■\uFE0E'; ctx(); const rec = await load('hangok'); if (playing !== p) return; n.forEach((m, i) => { p.src.push(pluck(rec, 'hangok', m, m, .05 + i * .38)); p.timers.push(setTimeout(() => { cells.forEach(c => c.classList.remove('most')); cells[i]?.classList.add('most'); }, 50 + i * 380)); }); p.timers.push(setTimeout(stop, 50 + n.length * 380 + 1500));
+  });
+  // the koto on the start page
+  const rajz = document.querySelector('.koto-rajz.jatszhato'); if (!rajz) return;
+  const all = new Map([...rajz.querySelectorAll('svg')].flatMap(s => [...s.querySelectorAll('.hur')].map((g, i) => [g, i + 1])));
+  // fetch the sounds when the koto comes into sight, unless the visitor saves data: then with the first pluck
+  if (!navigator.connection?.saveData) new IntersectionObserver((e, o) => { if (e.some(x => x.isIntersecting)) { o.disconnect(); fetchFile('hurok').bytes.catch(() => {}); } }).observe(rajz);
+  const play = g => { ctx(); load('hurok').then(rec => pluck(rec, 'hurok', all.get(g), +g.dataset.m)); g.classList.remove('rezeg'); void g.getBoundingClientRect(); g.classList.add('rezeg'); };
+  let last = null, down = false; const at = e => document.elementFromPoint(e.clientX, e.clientY)?.closest?.('.hur');
+  rajz.addEventListener('pointerdown', e => { const g = at(e); if (!g) return; down = true; last = g; play(g); e.target.releasePointerCapture?.(e.pointerId); });
+  rajz.addEventListener('pointermove', e => { if (!down) return; const g = at(e); if (g && g !== last) { last = g; play(g); } });
+  for (const t of ['pointerup', 'pointercancel']) addEventListener(t, () => { down = false; last = null; });
+  rajz.addEventListener('keydown', e => { const g = e.target.closest?.('.hur'); if (g && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); play(g); } });
+})();

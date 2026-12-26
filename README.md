@@ -1,0 +1,42 @@
+# Koto-wiki
+
+A website about the Japanese koto: techniques, tunings, history and more than a thousand videos. Plain HTML, CSS and JS with relative links, no outside fonts, no tracking. Each language has a folder of its own; for now there is one, Hungarian: **[dawars.me/koto-wiki/hu](https://dawars.me/koto-wiki/hu/)**.
+
+*An experiment: the Hungarian text is a machine translation of English notes, and nobody has checked it yet. The same is true of the subtitles under some of the videos.*
+
+**Look at it:** `node szolgal.mjs`, then <http://localhost:8171/koto-wiki/>.
+
+**Build it:** `node epit.mjs && node eszkozok/vizsgal.mjs`. The finished site is in `docs/`. Only Node is needed.
+
+| Part | What it is |
+|---|---|
+| `nyelvek.mjs` | **The languages**, and which of them are published (`kint: true`) |
+| `terv.mjs` | **The page plan**, the same for every language: which section stands on which page. The build complains if a section is missing or used twice |
+| `nyelvek/hu/` | Everything in Hungarian: `felulet.mjs` (buttons, menus, player), `cimek.mjs` (titles and addresses), `osszefoglalok.mjs` (the boxes "A lényeg"), `szotar.mjs` (glossary), `sajat/` and `*.html` (pages of our own), `forras/` (the long texts and video lists), `images/`, `feliratok/` (subtitles), `forditasi-utmutato.md` (tone, terms, spelling: Japanese words always in Hepburn) |
+| `adatok/` | Data without words: web addresses behind the codes `(@123)`, the videos, which film has captions, fingerprints of the English pages |
+| `sablon/` | Styles, scripts and sounds shared by all languages |
+| `eszkozok/` | Tools, see below |
+
+## Another language
+
+1. `node eszkozok/uj-nyelv.mjs de Deutsch` lays out the folder and lists what to translate. With the folder of the English source as a third word (cut by `eszkozok/darabol.mjs`), the long texts start in English instead of Hungarian. That makes English the easiest next language: only titles, summaries, glossary and buttons are missing. 
+2. Add the line it prints to `nyelvek.mjs`, with `kint: false`. `node epit.mjs --mind` builds the unfinished languages too, to look at them; without `--mind` they stay out of `docs/`.
+3. `kint: true` publishes it with the next build. From two languages on, a language menu appears in the head of every page and leads to the same page in the other language, and `koto-wiki/` picks the language of the browser. With one language it leads straight there.
+
+## Tools
+
+| Tool | What it does |
+|---|---|
+| `eszkozok/ellenoriz.mjs <English cut> nyelvek/hu/forras` | Compares a translation with its source: links, marks, numbers, tables |
+| `eszkozok/vizsgal.mjs` | Checks the finished site: links, anchors, video ids, unwanted words, left-over English |
+| `eszkozok/darabol.mjs` | Cuts the English pages into numbered sections. New web addresses get new numbers, so take the numbers from the new cut for a whole file |
+| `eszkozok/felirat.py` | Makes the `.vtt` files from `feliratok.txt`; a line stays until the speaker has finished |
+| `eszkozok/hangok.mjs <docs of the koto game>` | Records our simulated koto: the 13 strings of the start page and every half step for the tuning tables. Run it again when the sound model changes |
+
+**Subtitles off:** `node epit.mjs --felirat-nelkul` leaves every subtitle file of ours out. Other films show YouTube's captions, machine-translated by YouTube; that uses a call that is missing from YouTube's documentation, so it may stop working one day.
+
+**Old and new files don't mix:** styles, scripts, sounds and subtitles carry a stamp in their address (`?v=…`) that changes with every change, because Cloudflare keeps such files for hours.
+
+## Publishing
+
+`node epit.mjs && node eszkozok/vizsgal.mjs`, commit, `git push`. GitHub Pages serves the folder `docs/` of the branch `main`. While this is an experiment, every page says `noindex`, so search engines stay away; that line is in `epit.mjs`.
