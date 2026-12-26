@@ -1,4 +1,4 @@
-// Looks at the finished site, every language in docs/: links and anchors, video ids, words that must not appear, and (except in the English part) left-over English. node eszkozok/vizsgal.mjs
+// Looks at the finished site, every language in docs/: links and anchors, the cards of shared links, video ids, words that must not appear, and (except in the English part) left-over English. node eszkozok/vizsgal.mjs
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -14,6 +14,9 @@ for (const [f, h] of Object.entries(pages)) {
     n++; if (a.startsWith('/')) say(f, 'not relative:', a); const [p, x] = a.split('#'), t = (p || f).split('?')[0]; if (t.startsWith('../') && t.endsWith('.html')) { if (!existsSync(join(D, t))) say(f, 'no such page:', a); continue; } if (!existsSync(join(D, t))) { say(f, 'no such file:', a); continue; }
     if (x && !x.includes('=') && !ids[t]?.has(decodeURIComponent(x))) say(f, 'no such place:', a);
   }
+  const kartya = k => h.match(new RegExp(`<meta property="og:${k}" content="([^"]*)">`))?.[1] || '', kep = kartya('image').split('?')[0];      // the card of a shared link
+  for (const k of ['title', 'description', 'url', 'image']) if (!kartya(k)) say(f, 'card of a shared link: missing', k);
+  if (!kartya('url').endsWith(`/${kod}/${f === 'index.html' ? '' : f}`)) say(f, 'card of a shared link: another address', kartya('url')); if (kep && !existsSync(join(D, 'images', kep.split('/').pop()))) say(f, 'card of a shared link: no such picture', kep);
   const text = h.replace(/<script[\s\S]*?<\/script>|<svg[\s\S]*?<\/svg>/g, '').replace(/<[^>]+>/g, ' ').replace(/&\w+;/g, ' '); const c = (h.match(/<main[\s\S]*<\/main>/) || [''])[0].replace(/<[^>]+>/g, ' ').split(/\s+/).length; words += c; big.push([c, f]);
   for (const w of [/dawars/i, /received/i, /\/Users\//, /claude_projects/, /reference\//, /undefined|NaN|\[object/, /\(@\d+\)/, /\{\{/, /\*\*/, /\]\(/]) { const m = text.match(w); if (m) say(f, 'should not be here:', text.slice(Math.max(0, m.index - 40), m.index + 60).replace(/\s+/g, ' ')); }
   if (kod !== 'en') for (const s of text.split(/[.!?:]\s|\n/)) { const e = (s.match(/\b(the|and|with|of|from|are|your|this|that|which|string|strings)\b/g) || []).length; if (e >= 3 && e / s.split(/\s+/).length > .2) say(f, 'English?', s.trim().slice(0, 120)); }

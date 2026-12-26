@@ -27,6 +27,10 @@ const tiltott = new Set(Object.entries(youtube).filter(([, v]) => v[2] !== 200).
 // ---- the words of every language that is built ----
 const NY = []; for (const n of epul) { const D = join(ROOT, 'nyelvek', n.kod), m = async f => import(join(D, f)); NY.push({ ...n, D, T: (await m('felulet.mjs')).default, cim: await m('cimek.mjs'), ...(await m('osszefoglalok.mjs')), ...(await m('jelek.mjs')), ...(await m('szotar.mjs')) }); }
 const cimOf = (n, k) => { const v = n.cim.oldalak[k] ?? n.cim.teruletek[k]; return Array.isArray(v) && n.cim.oldalak[k] ? v : [Array.isArray(v) ? v[0] : v, n.cim.teruletek[k]?.[2] || k]; };      // [title, address]
+// what a chat or a social site shows when somebody shares a link; these readers want full addresses, and a picture that is not SVG (eszkozok/elonezet.mjs draws it)
+const kartyakep = n => { const f = join(n.D, 'images/elonezet.jpg'); return existsSync(f) ? `${CIM}${n.kod}/images/elonezet.jpg?v=${createHash('sha1').update(readFileSync(f)).digest('hex').slice(0, 8)}` : ''; };      // a stamp of its own: the address changes only with the picture
+const elonezet = (n, { cim, leiras, lap = '', fajta = 'website' }) => { const kep = kartyakep(n), m = (k, v) => v ? `<meta property="og:${k}" content="${esc(v)}">\n` : '';
+  return m('type', fajta) + m('site_name', n.T.oldal.nev) + m('title', cim) + m('description', leiras) + m('url', `${CIM}${n.kod}/${lap}`) + m('locale', n.hely) + (kep ? m('image', kep) + m('image:type', 'image/jpeg') + m('image:width', '1200') + m('image:height', '630') + m('image:alt', n.T.rajz.leiras) : '') + `<meta name="twitter:card" content="${kep ? 'summary_large_image' : 'summary'}">\n`; };
 const lapNev = (n, k) => k === 'index' ? 'index' : cimOf(n, k)[1];
 
 rmSync(DOCS, { recursive: true, force: true }); mkdirSync(DOCS, { recursive: true });
@@ -108,15 +112,16 @@ function shell(o, body, { osztaly = '', leiras = '', js = [] } = {}) {
   const cim = o.kulcs === 'index' ? T.oldal.cim : `${plain(o.cim)} – ${T.oldal.nev}`;
   const mas = NY.map(n => ({ n, u: `${G}${n.kod}/${lapNev(n, o.kulcs)}.html` }));      // the same page in the other languages
   const valaszto = !tobb ? '' : `<details class="nyelvek"><summary aria-label="${esc(T.oldal.nyelv)}: ${esc(N.nev)}">${esc(N.nev)}</summary><nav aria-label="${esc(T.oldal.nyelv)}">${mas.map(({ n, u }) => `<a href="${u}" lang="${n.kod}" hreflang="${n.kod}"${n === N ? ' aria-current="true"' : ''}>${esc(n.nev)}</a>`).join('')}</nav></details>`;
+  const rovid = leiras || o.t?.rovid || '';
   return `<!DOCTYPE html>
 <html lang="${N.kod}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(cim)}</title>
-<meta name="description" content="${esc(leiras || o.t?.rovid || '')}">
+<meta name="description" content="${esc(rovid)}">
 <meta name="robots" content="noindex">
-${!tobb ? '' : mas.map(({ n }) => `<link rel="alternate" hreflang="${n.kod}" href="${CIM}${n.kod}/${lapNev(n, o.kulcs)}.html">\n`).join('')}<link rel="icon" href="${G}kep/jel.svg" type="image/svg+xml">
+${elonezet(N, o.kulcs === 'index' ? { cim, leiras: rovid } : { cim: plain(o.cim), leiras: rovid, lap: o.slug + '.html', fajta: o.hub ? 'website' : 'article' })}${!tobb ? '' : mas.map(({ n }) => `<link rel="alternate" hreflang="${n.kod}" href="${CIM}${n.kod}/${lapNev(n, o.kulcs)}.html">\n`).join('')}<link rel="icon" href="${G}kep/jel.svg" type="image/svg+xml">
 <link rel="stylesheet" href="${G}css/stilus.css${V}">
 <script src="js/beallitasok.js${V}"></script>
 <script src="${G}js/oldal.js${V}" defer></script>
@@ -264,7 +269,7 @@ function fooldal() {
   const lista = NY.map(n => `<li><a href="${n.kod}/index.html" lang="${n.kod}" hreflang="${n.kod}">${esc(n.nev)}</a>: <span lang="${n.kod}">${esc(n.T.oldal.leiras)}</span></li>`).join('\n');
   // one language: go there at once. Several: the browser's language if we have it, otherwise the list
   const ugras = `<script>(function(){var k=${JSON.stringify(NY.map(n => n.kod))},l=k.length===1?k[0]:(navigator.languages||[navigator.language]).map(function(x){return x.slice(0,2)}).filter(function(x){return k.indexOf(x)>=0})[0];if(l)location.replace(l+'/index.html'+location.hash)})()</script>\n`;
-  writeFileSync(join(DOCS, 'index.html'), keret('Koto-wiki', `<h1>Koto-wiki</h1>\n<ul>\n${lista}\n</ul>`, (NY.length === 1 ? `<meta http-equiv="refresh" content="0; url=${e.kod}/index.html">\n` : '') + ugras));
+  writeFileSync(join(DOCS, 'index.html'), keret('Koto-wiki', `<h1>Koto-wiki</h1>\n<ul>\n${lista}\n</ul>`, elonezet(e, { cim: e.T.oldal.cim, leiras: e.T.oldal.leiras }) + (NY.length === 1 ? `<meta http-equiv="refresh" content="0; url=${e.kod}/index.html">\n` : '') + ugras));
   // GitHub shows this page at any depth, so its links are worked out from the address: the first part is the name of the repository
   writeFileSync(join(DOCS, '404.html'), keret('404 – Koto-wiki', `<h1>404</h1>\n<p>${NY.map(n => `<a class="k" data-k="${n.kod}" href="${CIM}${n.kod}/" lang="${n.kod}">${esc(n.T.oldal.cim)}</a>`).join('<br>')}</p>\n<script>document.querySelectorAll('.k').forEach(function(a){a.href='/'+location.pathname.split('/')[1]+'/'+a.dataset.k+'/index.html'})</script>`));
 }
