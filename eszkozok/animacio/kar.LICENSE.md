@@ -1,8 +1,8 @@
 # The hand and arm in the films of the movements
 
-`kar.bin.gz` is a changed part of the **Momentum Human Rig (MHR)** by Meta Platforms, Inc. and affiliates: <https://github.com/facebookresearch/MHR>, files `mhr-assets-v1`, level of detail 1.
+`kar.bin.gz` and `husom.bin.gz` are changed parts of the **Momentum Human Rig (MHR)** by Meta Platforms, Inc. and affiliates: <https://github.com/facebookresearch/MHR>, files `mhr-assets-v1`, level of detail 1.
 
-Changes: only the right hand and arm up to just below the shoulder were kept (`kar_kivag.py`), turned into the hand's own directions, stored with 23 joints and at most four per corner, and rounded. The parts that change the shape with the pose are left out.
+Changes: only the right hand and arm up to just below the shoulder were kept (`kar_kivag.py`), turned into the hand's own directions, stored with 23 joints and at most four per corner, and rounded. `husom.bin.gz` holds what changes the shape of the fingers with the pose, reduced to its 56 most important shapes (`meres/husom.py`).
 
 MHR is licensed under the Apache License, Version 2.0, reproduced below.
 
