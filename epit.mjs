@@ -13,6 +13,7 @@ import { nyelvek, CIM } from './nyelvek.mjs';
 import { videolista, CSATORNANEV } from './eszkozok/videolista.mjs';
 import { kotoRajz } from './eszkozok/rajz.mjs';
 import { jelek, jelRajz, attekintes } from './jelek.mjs';
+const { jelenetek } = await import('./eszkozok/animacio/jelenetek.mjs').catch(() => ({ jelenetek: {} }));      // the films of the movements: without them the site is built all the same
 
 const ROOT = dirname(fileURLToPath(import.meta.url)), DOCS = join(ROOT, 'docs');
 const noSubs = process.argv.includes('--felirat-nelkul'), epul = nyelvek.filter(n => n.kint || process.argv.includes('--mind'));
@@ -35,7 +36,7 @@ fooldal();
 process.exitCode = hiba ? 1 : 0;
 
 function build(N) {
-const { T, D, osszefoglalok, jelszovegek, rovidek, szotar, cim: C } = N, F = join(D, 'forras'), OUT = join(DOCS, N.kod); nyelv(T); mkdirSync(OUT, { recursive: true });
+const { T, D, osszefoglalok, jelszovegek, rovidek, mozdulatok = {}, szotar, cim: C } = N, F = join(D, 'forras'), OUT = join(DOCS, N.kod); nyelv(T); mkdirSync(OUT, { recursive: true });
 const read = p => readFileSync(join(F, p), 'utf8');
 const problems = [], warn = m => { if (!problems.includes(m)) problems.push(m); };
 // the plan with the titles of this language
@@ -48,6 +49,8 @@ const resz = new Map();
 for (const f of readdirSync(F).filter(f => f.endsWith('.md'))) { let id = null; for (const l of read(f).split('\n')) { const m = l.match(/^<!-- (\S+#\d+) -->$/); if (m) resz.set(id = m[1], ''); else if (id) resz.set(id, resz.get(id) + l + '\n'); } }
 const sajat = n => readFileSync(join(D, 'sajat', n + '.md'), 'utf8');
 const feliratok = noSubs ? {} : Object.fromEntries((existsSync(join(D, 'feliratok/lista.json')) ? JSON.parse(readFileSync(join(D, 'feliratok/lista.json'), 'utf8')) : []).map(v => [v.id, v]));
+// films of other teachers that open in the floating player: subtitles of ours too, but no card and no place in the list of the 34 lessons (made by eszkozok/felugro.py)
+const felirattal = new Set([...Object.keys(feliratok), ...(noSubs || !existsSync(join(D, 'feliratok/felugro.json')) ? [] : JSON.parse(readFileSync(join(D, 'feliratok/felugro.json'), 'utf8')))]);
 
 // ---- where each section stands ----
 const oldalak = [], hely = new Map(), used = new Set();
@@ -184,6 +187,11 @@ for (const k of new Set([...Object.keys(jelek), ...Object.keys(jelszovegek)])) i
 const pillanat = u => { const s = +(u.match(/[?&]t=(\d+)/)?.[1] || 0); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; };
 const jeldoboz = (o, ctx) => { const J = jelek[o.kulcs], S = jelszovegek[o.kulcs]; if (o.hub || !J || !S) return ''; const mind = `<a href="${lap('kotta-jelek')}">${esc(T.lap.tobbJel)}</a>`;
   return `<section class="jelek" id="kottajel"><h2>${esc(T.lap.kottajel)}</h2>${J.length ? `<ul>${J.map((x, i) => `<li>${jelRajz(x)}<div>${inline(S.k[i] || '', ctx)}<div class="kik">${x.from.map(([ki, n]) => inline(`[${ki} ${pillanat(cimek[n])}](@${n})`, ctx)).join(' ')}</div></div></li>`).join('')}</ul>` : ''}${S.m ? `<p>${inline(S.m, ctx)}</p>` : ''}<p class="halk">${J.some(x => /"h[jvp][ "]/.test(jelRajz(x))) ? esc(T.lap.jelPiros) + ' ' : ''}${J.length ? esc(T.lap.jelKocka) + ' ' : ''}${mind}</p></section>`; };
+// the films of the movements: 3D hands and a simulated koto, made by eszkozok/animacio. A film has a stamp of its own, so that it is fetched again only when it changed.
+for (const k of new Set([...Object.keys(jelenetek).map(x => x.replace(/-\d+$/, '')), ...Object.keys(mozdulatok)])) if (Object.keys(jelenetek).filter(x => x.replace(/-\d+$/, '') === k).length !== (mozdulatok[k] || []).length || !oldalak.some(o => o.kulcs === k)) warn('films and their words do not fit: ' + k);
+const filmcim = f => `../anim/${f}?v=${createHash('sha1').update(readFileSync(join(ROOT, 'sablon/anim', f))).digest('hex').slice(0, 8)}`;
+const mozdulat = (o, ctx) => { const M = (o.hub ? [] : mozdulatok[o.kulcs] || []).map((m, i) => ({ nev: m[0], szo: inline(m[1], ctx), f: `${o.kulcs}-${i}` })).filter(m => { const van = ['.webm', '.mp4', '.webp', '-lassu.mp3'].every(e => existsSync(join(ROOT, 'sablon/anim', m.f + e))); if (!van) warn('no film: ' + m.f); return van; }); if (!M.length) return '';
+  return `<section class="mozdulat" id="mozdulat"><h2>${esc(T.lap.mozdulat)}</h2>${M.length > 1 ? `<ul class="filmek">${M.map((m, i) => `<li><a href="${filmcim(m.f + '.webm')}" data-mp4="${filmcim(m.f + '.mp4')}" data-kep="${filmcim(m.f + '.webp')}" data-lassu="${filmcim(m.f + '-lassu.mp3')}"${i ? '' : ' aria-current'}>${inline(m.nev, alap)}</a><span hidden>${m.szo}</span></li>`).join('')}</ul>` : ''}<figure><video controls playsinline preload="none" width="1920" height="384" poster="${filmcim(M[0].f + '.webp')}" data-mp4="${filmcim(M[0].f + '.mp4')}" data-lassu="${filmcim(M[0].f + '-lassu.mp3')}" src="${filmcim(M[0].f + '.webm')}"></video><span class="nemult" hidden>${esc(T.js.hangert)}</span><figcaption>${M[0].szo}</figcaption></figure><div class="filmgombok"></div><p class="halk"><span class="egerrel">${esc(T.lap.egerrel)}</span><span class="ujjal">${esc(T.lap.ujjal)}</span> ${esc(T.lap.mozdulatrol)}</p></section>`; };
 // every sign of both hands in one place: the start of the page on reading koto tab, where the button in the top bar leads
 for (const k in jelek) for (let i = 0; i < Math.max(jelek[k].length, (rovidek[k] || []).length); i++) if (k !== 'bal-kez' && (!rovidek[k]?.[i] || !jelek[k][i] || !Object.values(attekintes).flat().some(([a, b]) => a === k && b === i))) warn(`the overview of the signs: ${k} ${i}`);
 const attekint = () => `<section class="attek" id="mindket-kez"><h2>${esc(T.attekintes.cim)}</h2><p>${esc(T.attekintes.leiras)} <a href="#osszefoglalo">${esc(T.attekintes.ugras)}</a></p>${Object.entries(attekintes).map(([g, l]) => `<h3>${esc(T.attekintes[g])}</h3><ul>${l.map(([k, i]) => `<li><a href="${lap(k)}">${jelRajz(jelek[k][i])}<b>${inline(rovidek[k][i][0], alap)}</b><small>${inline(rovidek[k][i][1], alap)}</small></a></li>`).join('')}</ul>`).join('')}</section>`;
@@ -191,11 +199,11 @@ const osszeg = (o, ctx) => { const s = osszefoglalok[o.kulcs]; if (!s) { if (!o.
 const tartalomjegyzek = toc => toc.length < 2 ? '' : `<details class="toc" open><summary>${esc(T.lap.tartalom)}</summary><ol>${toc.map(([i, t]) => `<li><a href="#${i}">${inline(t, { ...alap })}</a></li>`).join('')}</ol></details>`;
 
 if (existsSync(join(D, 'images'))) cpSync(join(D, 'images'), join(OUT, 'images'), { recursive: true });
-write('js/beallitasok.js', `// "feliratok: false" hides every subtitle of ours and its buttons in this language.\nwindow.KOTO = ${JSON.stringify({ feliratok: !noSubs, nyelv: N.kod, nyelvnev: N.nev, v: BELYEG, feliratosak: Object.keys(feliratok), tiltott: [...tiltott], t: T.js }, null, 1)};\n`);
-if (!noSubs) for (const id of Object.keys(feliratok)) { const p = `feliratok/${id}.${N.kod}.vtt`; if (!existsSync(join(D, p))) warn('subtitle file missing: ' + p); else write(p, readFileSync(join(D, p), 'utf8')); }
+write('js/beallitasok.js', `// "feliratok: false" hides every subtitle of ours and its buttons in this language.\nwindow.KOTO = ${JSON.stringify({ feliratok: !noSubs, nyelv: N.kod, nyelvnev: N.nev, v: BELYEG, feliratosak: [...felirattal], tiltott: [...tiltott], t: T.js }, null, 1)};\n`);
+for (const id of felirattal) { const p = `feliratok/${id}.${N.kod}.vtt`; if (!existsSync(join(D, p))) warn('subtitle file missing: ' + p); else write(p, readFileSync(join(D, p), 'utf8')); }
 
 // which caption track YouTube has for a film: 'ja' made by hand, 'ja*' automatic; films without captions are not listed
-write('js/youtube-felirat.js', `window.YTFELIRAT = ${JSON.stringify(Object.fromEntries(Object.entries(youtube).filter(([i, v]) => v[3] && v[3] !== '?' && !feliratok[i]).map(([i, v]) => [i, v[3]])))};\n`);
+write('js/youtube-felirat.js', `window.YTFELIRAT = ${JSON.stringify(Object.fromEntries(Object.entries(youtube).filter(([i, v]) => v[3] && v[3] !== '?' && !felirattal.has(i)).map(([i, v]) => [i, v[3]])))};\n`);
 const videok = videolista({ T, alap: videoAlap, F, cimek, youtube, feliratok, CSATORNA, secCh, leckesorok, warn, lap });
 write('js/videok-adat.js', `window.VIDEOK = ${JSON.stringify({ kategoriak: T.fajtak, sorok: videok })};\n`);
 let db = 0;
@@ -213,8 +221,9 @@ for (const o of oldalak) {
   if (o.kulon === 'feliratos') body = feliratosHtml(ctx);
   if (o.kulon === 'csatornak') body += csatornaHtml(ctx);
   if (/class="szol"|koto-rajz/.test(body)) js.push('hang-terkep.js', 'hang.js');
+  if (mozdulatok[o.kulcs] && !o.hub) js = [...js, 'mozdulat.js'];
   const fejlec = `<p class="morzsa"><a href="index.html">${esc(T.fej.kezdolap)}</a>${o.hub ? '' : ` › <a href="${o.t.slug}.html">${esc(o.t.cim)}</a>`}</p><h1>${esc(plain(o.cim))}${o.jp ? ` <span class="jp">${esc(o.jp)}</span>` : ''}</h1>${o.szotag ? `<p class="enekelt">${esc(T.lap.enekelve)} <b>${esc(o.szotag)}</b></p>` : ''}${o.hub ? `<p class="rovid">${esc(o.t.rovid)}</p>` : ''}`;
-  const main = `<div class="keret">${oldalsav(o)}<main id="tartalom" class="${o.hub ? 'hub' : 'lap'}">${fejlec}${o.kulcs === 'kotokotta' ? attekint() : ''}${jeldoboz(o, ctx)}${osszeg(o, ctx)}${o.video ? kartya(o.video) : ''}${tartalomjegyzek(toc)}${body}${extra}${kapcsolodo(o)}${lapozo(o)}</main></div>`;
+  const main = `<div class="keret">${oldalsav(o)}<main id="tartalom" class="${o.hub ? 'hub' : 'lap'}">${fejlec}${o.kulcs === 'kotokotta' ? attekint() : ''}${jeldoboz(o, ctx)}${mozdulat(o, ctx)}${osszeg(o, ctx)}${o.video ? kartya(o.video) : ''}${tartalomjegyzek(toc)}${body}${extra}${kapcsolodo(o)}${lapozo(o)}</main></div>`;
   write(o.slug + '.html', ja(shell(o, main, { js, leiras: plain((osszefoglalok[o.kulcs] || [])[0] || '') }))); db++;
 }
 // ---- start page ----
@@ -244,7 +253,7 @@ for (const o of oldalak) { const oss = (osszefoglalok[o.kulcs] || []).map(plain)
 for (const x of szotar) kereso.push([lapNev(N, 'szotar'), '', `${x.olv || x.hu}${x.jp ? ' ' + x.jp : ''}`, 'sz-' + slug(x.olv || x.hu), `${x.hu}. ${plain(x.leiras)}`]);
 write('js/kereso-adat.js', `window.KERESO = ${JSON.stringify({ cim: Object.fromEntries(oldalak.map(o => [o.slug, [plain(o.cim), o.t.cim]])), r: kereso })};\n`);
 
-console.log(`${N.kod}: ${db + 1} pages, ${videok.length} videos, ${Object.keys(feliratok).length} with our subtitles, ${kereso.length} search entries`);
+console.log(`${N.kod}: ${db + 1} pages, ${videok.length} videos, ${felirattal.size} with our subtitles, ${kereso.length} search entries`);
 if (problems.length) console.log(`${problems.length} problems:\n  ` + problems.join('\n  '));
 return problems.length;
 }
