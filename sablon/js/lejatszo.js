@@ -51,7 +51,7 @@
     const show = () => { if (!has || !me.cues.length) return; const s = now(); me.time = s; let i = -1; for (let k = 0; k < me.cues.length && me.cues[k].a <= s; k++) if (s < me.cues[k].z + .15) i = k; /* the hair's breadth between two lines is no pause */ if (i === me.shown) return; me.shown = i; sor.textContent = i < 0 ? '' : me.cues[i].t; [...me.list.children].forEach((li, k) => li.classList.toggle('most', k === i)); };
     me.yt = new YT.Player(hely, { host: 'https://www.youtube-nocookie.com', videoId: id, playerVars: { autoplay: 1, start: Math.floor(t || 0), playsinline: 1, mute: /[?&]nema\b/.test(location.search) ? 1 : 0, rel: 0, fs: 0, hl: K.nyelv, cc_load_policy: !has && me.on ? 1 : 0, cc_lang_pref: K.nyelv, iv_load_policy: 3, origin: location.origin }, events: {
       onReady: () => { me.tick = setInterval(show, 100); kep.querySelector('iframe')?.setAttribute('title', label || 'YouTube'); },
-      onStateChange: e => { me.playing = e.data === 1; if (me.playing) findCaptions(); rate = me.yt.getPlaybackRate?.() || 1; show(); }, onPlaybackRateChange: e => { rate = e.data; },
+      onStateChange: e => { me.playing = e.data === 1; if (me.playing) { findCaptions(); document.querySelectorAll('.mozdulat video').forEach(f => f.pause()); } rate = me.yt.getPlaybackRate?.() || 1; show(); }, onPlaybackRateChange: e => { rate = e.data; },
       onError: () => { sor.remove(); const p = el('p', 'gond', T.nemJatszhato + ' '), l = el('a', 'ki', T.megnyitom); l.href = a.href; l.rel = 'noopener'; p.append(l); kep.replaceWith(p); } } });
     window.KOTO_LEJATSZO = me;
   }
