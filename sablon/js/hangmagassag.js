@@ -46,17 +46,20 @@
   // A neighbour that is still ringing has other overtones; those that do not agree with the rest are left out. Without this the neighbour pulls the needle by up to ten cents.
   function finom(x, sr, f) {
     const n = x.length, w = szel(n), step = sr / n, P = []; if (f < 3.2 * step) return f;
-    for (let k = 1; k <= 8 && k * f < Math.min(4500, sr * .42); k++) { let g = k * f, a = 0; for (let i = 0; i < 2; i++) { const m = Math.sqrt(ero(x, w, g, sr)), u = Math.sqrt(ero(x, w, g + step, sr)), d = Math.sqrt(ero(x, w, g - step, sr)), r = Math.max(u, d) / (m || 1e-9), o = Math.max(-.6, Math.min(.6, (2 * r - 1) / (r + 1))) * (u > d ? 1 : -1); g += o * step; a = m; } P.push([g / k, a / Math.sqrt(k), 1200 * Math.log2(g / k / f)]); }
+    for (let k = 1; k <= 8 && k * f < Math.min(4500, sr * .42); k++) { let g = k * f, a = 0; { const m = Math.sqrt(ero(x, w, g, sr)), u = Math.sqrt(ero(x, w, g + step, sr)), d = Math.sqrt(ero(x, w, g - step, sr)), r = Math.max(u, d) / (m || 1e-9), o = Math.max(-.6, Math.min(.6, (2 * r - 1) / (r + 1))) * (u > d ? 1 : -1); g += o * step; a = m; } P.push([g / k, a / Math.sqrt(k), 1200 * Math.log2(g / k / f)]); }
     const top = Math.max(...P.map(p => p[1])), L = P.filter(p => p[1] > .06 * top && Math.abs(p[2]) < 25).sort((a, b) => a[2] - b[2]); if (!L.length) return f;
     let half = L.reduce((s, p) => s + p[1], 0) / 2, mid = L[0]; for (const p of L) { half -= p[1]; if (half <= 0) { mid = p; break; } }
     const near = L.filter(p => Math.abs(p[2] - mid[2]) < 4), s = near.reduce((s, p) => s + p[1], 0); return near.reduce((v, p) => v + p[0] * p[1], 0) / s;
   }
+  // Every second value is enough for all we look at (nothing above 5 kHz) and halves the work, which old phones feel. The soft average keeps what lies higher from folding down.
+  const SZ = [-.0135, 0, .0613, 0, -.3028, -.5, -.3028, 0, .0613, 0, -.0135].map(v => -v), SZO = SZ.reduce((a, b) => a + b, 0), felek = new Map();
+  function fele(x) { const n = x.length >> 1; let y = felek.get(n); if (!y) felek.set(n, y = new Float32Array(n)); const e = x.length; for (let i = 0; i < n; i++) { const c = 2 * i + 1; let s = 0; for (let k = 0; k < 11; k++) { if (!SZ[k]) continue; const j = c + k - 5; s += SZ[k] * x[j < 0 ? 0 : j >= e ? e - 1 : j]; } y[i] = s / SZO; } return y; }
   const midi = (f, a4) => 69 + 12 * Math.log2(f / a4), median = a => { const b = [...a].sort((x, y) => x - y), n = b.length; return n % 2 ? b[n >> 1] : (b[n / 2 - 1] + b[n / 2]) / 2; };
   // Follows a sound over time. be(window, seconds) -> { szol, f, c, l, uj } : is there a note, its frequency (calm, as a needle needs it), was a string just plucked
-  function koveto(sr, { nyugodt = .3, varakozas = .12, min = MIN, enek = false } = {}) {
-    const tiszta = enek ? .74 : .82; let hist = [], levels = [], pluck = -9, floor = -70, lastT = -1, jump = 0;
+  function koveto(srBe, { nyugodt = .3, varakozas = .12, min = MIN, enek = false } = {}) {
+    const felez = srBe >= 32000, sr = felez ? srBe / 2 : srBe, tiszta = enek ? .74 : .82; let hist = [], levels = [], pluck = -9, floor = -70, lastT = -1, jump = 0;
     return { torol() { hist = []; levels = []; pluck = -9; }, get pengetve() { return pluck; },
-      be(x, t) {
+      be(be, t) { const x = felez ? fele(be) : be;
         let m = mer(x, sr, min); const k = Math.max(64, Math.round(sr * .025)); let e = 0; for (let i = x.length - k; i < x.length; i++) e += x[i] * x[i]; const now = 10 * Math.log10(e / k + 1e-12);
         levels = levels.filter(v => t - v[0] < .2); const low = levels.length ? Math.min(...levels.map(v => v[1])) : now; levels.push([t, now]);
         const dt = lastT < 0 ? .04 : Math.min(.2, t - lastT); lastT = t; floor = now < floor ? now : floor + 1.5 * dt;      // the noise of the room: goes down at once and up slowly
@@ -64,7 +67,7 @@
         // a voice that slides or trembles is not the same at the two ends of a long window: look at the newer half as well
         if (enek && m.c < .93 && m.l > -66) { const v = mer(x.subarray(x.length >> 1), sr, Math.max(min, 85)); if (v.f && v.c > m.c + .02) m = v; }
         // nobody jumps by exactly an octave in a twentieth of a second without a new start: stay where it was, if that fits nearly as well, but not for long
-        const was = hist[hist.length - 1]; if (!uj && was && m.f && t - was[0] < .15) { const d = 12 * Math.log2(m.f / was[1]); if (Math.abs(Math.abs(d) - 12) < .8) { jump ||= t; const f = m.f * (d > 0 ? .5 : 2); if (t - jump < .3 && m.fit(f) > .72 * m.c) m = { ...m, f }; } else jump = 0; }
+        const was = hist[hist.length - 1]; if (!uj && was && m.f && t - was[0] < .15) { const d = 12 * Math.log2(m.f / was[1]); if (Math.abs(Math.abs(d) - 12) < .8) { if (!jump) jump = t; const f = m.f * (d > 0 ? .5 : 2); if (t - jump < .3 && m.fit(f) > .72 * m.c) m = { ...m, f }; } else jump = 0; }
         const jo = m.f && m.c > tiszta && m.l > -66 && m.l > floor - 3;
         if (jo && !enek && t - pluck >= varakozas) m = { ...m, f: finom(x, sr, m.f) };
         if (jo && (enek || t - pluck >= varakozas)) hist.push([t, m.f, m.c]); hist = hist.filter(v => t - v[0] <= nyugodt);

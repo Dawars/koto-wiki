@@ -13,6 +13,10 @@ export default {
     cent: '{x} cent', cent1: '{x} cent', felhang: 'kb. {x} félhang', felhang1: 'kb. {x} félhang', hur: '{n}. húr, {h}', hurKesz: '{n}. húr, {h}, kész', cel: '{n}. húr: {h}',
     tiltva: 'A böngésző nem adta ide a mikrofont. Engedélyezd a cím melletti ikonnál, aztán próbáld újra.', nincs: 'Nem találok mikrofont ezen a készüléken.', foglalt: 'A mikrofont most valami más használja. Zárd be, aztán próbáld újra.', regi: 'Ebben a böngészőben nem működik a mikrofon. Nyisd meg az oldalt Safariban, Chrome-ban vagy Firefoxban.', vege: 'A mikrofon kikapcsolt. Kapcsold be újra.',
   },
+  // the name under the icon on the phone, and the option to keep the tuner there
+  app: ['Kotohangoló', 'Hangoló'],
+  mentes: { cim: 'Internet nélkül is', leiras: 'Elmentheted a hangolót erre a készülékre. Kb. 1 MB helyet foglal.', gomb: 'Mentés erre a készülékre', megy: 'Mentem…', kesz: 'Elmentve. Internet nélkül is megnyílik.', hiba: 'Nem sikerült elmenteni. Próbáld újra, ha jobb az internet.',
+    ios: 'Ikont is kaphat: koppints a „Megosztás” gombra (az újabb iPhone-okon a címsor bal szélén nyíló menüben van), aztán lejjebb a „Főképernyőhöz adás” sorra. Nyisd meg egyszer az ikonról, amíg van interneted: az ikon csak ezután működik internet nélkül is.', android: 'Tedd ki a kezdőképernyőre is: a böngésző menüjében válaszd a „Hozzáadás a kezdőképernyőhöz” sort.', gep: 'Tedd a könyvjelzőid közé, hogy könnyen megtaláld.' },
   // below the tuner; links go to pages of the wiki
   szoveg: `## Próbáld ki a hangoddal
 

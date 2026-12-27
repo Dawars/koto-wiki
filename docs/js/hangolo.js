@@ -1,10 +1,11 @@
 // The tuner: listens to the microphone and says which note it hears. The ear is in hangmagassag.js, the words come with the page.
 // Nothing is recorded and nothing leaves the device: the sound goes from the microphone into an analyser, and only its last fraction of a second is ever looked at.
+// Written for old phones too: no language features younger than 2019 (eszkozok/vizsgal.mjs checks it).
 (() => {
   const R = document.getElementById('hangolo'); if (!R) return;
   const { t: W, h: HANG } = JSON.parse(R.querySelector('script').textContent), { koveto, midi } = window.HANGMAGASSAG, $ = s => R.querySelector(s), $$ = s => [...R.querySelectorAll(s)], put = (s, o) => (W.az ? s.replace(/\b([Aa]) \{([nm])\}/g, (_, a, k) => `${a}${W.az.includes(o[k]) ? 'z' : ''} ${o[k]}`) : s).replace(/\{(\w)\}/g, (_, k) => o[k]);
-  const KEY = 'koto-hangolo', S = { mod: 'barmi', a4: 440, hang: 'hira', alap: 62 }; try { const v = JSON.parse(localStorage.getItem(KEY)) || {}; if (v.mod === 'koto') S.mod = 'koto'; if (v.a4 === 442) S.a4 = 442; if (HANG[v.hang]) S.hang = v.hang; if ([62, 60, 57, 55].includes(v.alap)) S.alap = v.alap; } catch {}
-  if (location.hash === '#koto') S.mod = 'koto'; const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} };
+  const KEY = 'koto-hangolo', S = { mod: 'barmi', a4: 440, hang: 'hira', alap: 62 }; try { const v = JSON.parse(localStorage.getItem(KEY)) || {}; if (v.mod === 'koto') S.mod = 'koto'; if (v.a4 === 442) S.a4 = 442; if (HANG[v.hang]) S.hang = v.hang; if ([62, 60, 57, 55].includes(v.alap)) S.alap = v.alap; } catch (e) {}
+  if (location.hash === '#koto') S.mod = 'koto'; const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
   const PONTOS = 5;      // cents: so close counts as right
   // ---- names ----
   const pc = m => ((m % 12) + 12) % 12, okt = m => Math.floor(m / 12) - 1;
@@ -29,26 +30,31 @@
   const voiced = () => $('.uzenet').setAttribute('aria-live', mic && S.mod === 'barmi' ? 'off' : 'polite');      // a screen reader must not talk into the note that somebody is singing
   const idle = () => S.mod === 'koto' ? put(W.figyelKoto, { n: cur + 1 }) : W.figyel;
   // ---- the microphone ----
-  let mic = null, ac, an, buf, kov, raf = 0, lastT = 0, heard = 0, deaf = 0, lock = null, turn = 0;
+  let mic = null, ac, an, gyujto = null, buf, kov, raf = 0, lastT = 0, heard = 0, deaf = 0, lock = null, turn = 0;
   function listen() { const koto = S.mod === 'koto', n = 2 ** Math.round(Math.log2(ac.sampleRate * (koto ? .17 : .085))); an.fftSize = Math.max(1024, Math.min(32768, n)); buf = new Float32Array(an.fftSize); kov = koveto(ac.sampleRate, koto ? { nyugodt: .3, varakozas: .12, min: 100 } : { nyugodt: .12, enek: true }); pts = []; since = 0; peak = -99; fresh = false; }
-  const awake = async () => { try { lock = await navigator.wakeLock?.request('screen'); } catch {} };      // the hands are on the koto, so the phone must not go dark
+  const awake = async () => { try { if (navigator.wakeLock) lock = await navigator.wakeLock.request('screen'); } catch (e) {} };      // the hands are on the koto, so the phone must not go dark
   async function start() {
-    const me = ++turn; say(''); if (!navigator.mediaDevices?.getUserMedia) return say(W.regi);
+    const me = ++turn; say(''); if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) return say(W.regi);
     try {
       ac = new (window.AudioContext || window.webkitAudioContext)(); ac.resume();
       const m = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false }, video: false }); if (me !== turn) return m.getTracks().forEach(t => t.stop());
-      mic = m; mic.getTracks()[0]?.addEventListener('ended', () => { if (mic === m) { stop(); say(W.vege); } });
-      const src = ac.createMediaStreamSource(mic), low = ac.createBiquadFilter(); low.type = 'highpass'; low.frequency.value = 55; an = ac.createAnalyser(); src.connect(low).connect(an); await ac.resume(); if (me !== turn) return;
+      mic = m; mic.getTracks().forEach(t => t.addEventListener('ended', () => { if (mic === m) { stop(); say(W.vege); } }));
+      const src = ac.createMediaStreamSource(mic), low = ac.createBiquadFilter(); low.type = 'highpass'; low.frequency.value = 55; an = ac.createAnalyser(); src.connect(low); low.connect(an);
+      // Safari before 2021 cannot hand over the sound as numbers this way: there an older kind of node collects it
+      if (!an.getFloatTimeDomainData) { gyujto = new Float32Array(32768); const p = ac.createScriptProcessor(1024, 1, 1); p.onaudioprocess = e => { const d = e.inputBuffer.getChannelData(0); gyujto.copyWithin(0, d.length); gyujto.set(d, gyujto.length - d.length); }; low.connect(p); p.connect(ac.destination); } else gyujto = null;
+      await ac.resume(); if (me !== turn) return;
       R.dataset.all = 'be'; voiced(); clear(); listen(); say(idle()); heard = performance.now(); awake(); cancelAnimationFrame(raf); raf = requestAnimationFrame(frame); $('.leallit').focus({ preventScroll: true }); const r = R.getBoundingClientRect(); if (r.top < 60 || r.bottom > innerHeight) R.scrollIntoView({ block: 'start' });
     } catch (e) { if (me !== turn) return; stop(); say({ NotFoundError: W.nincs, NotReadableError: W.foglalt, AbortError: W.foglalt }[e.name] || W.tiltva); }
   }
-  function stop() { turn++; cancelAnimationFrame(raf); mic?.getTracks().forEach(t => t.stop()); mic = null; ac?.close().catch(() => {}); ac = null; lock?.release().catch(() => {}); lock = null; R.dataset.all = 'ki'; voiced(); clear(); say(''); }
+  function stop() { turn++; cancelAnimationFrame(raf); if (mic) mic.getTracks().forEach(t => t.stop()); mic = null; if (ac) try { ac.close(); } catch (e) {} ac = null; if (lock) lock.release().catch(() => {}); lock = null; R.dataset.all = 'ki'; voiced(); clear(); say(''); }
   function frame(now) {
-    raf = requestAnimationFrame(frame); if (now - lastT < 30) return; lastT = now; const t = now / 1000;
+    raf = requestAnimationFrame(frame); if (now - lastT < koz) return; lastT = now; const t = now / 1000;
     if (now < deaf) { heard = now; return; }
-    an.getFloatTimeDomainData(buf); const r = kov.be(buf, t); if (r.szol) heard = now; R.style.setProperty('--ero', Math.max(0, Math.min(1, (r.l + 68) / 50)).toFixed(2));
-    S.mod === 'koto' ? koto(r, t) : barmi(r, t, now); if (now - heard > 9000 && !(S.mod === 'koto' && R.classList.contains('hallom')) && shown !== W.csend) { clear(); say(W.csend); }
+    const t0 = performance.now(); if (gyujto) buf.set(gyujto.subarray(gyujto.length - buf.length)); else an.getFloatTimeDomainData(buf); const r = kov.be(buf, t); if (r.szol) heard = now; R.style.setProperty('--ero', Math.max(0, Math.min(1, (r.l + 68) / 50)).toFixed(2));
+    S.mod === 'koto' ? koto(r, t) : barmi(r, t, now); if (now - heard > 9000 && !(S.mod === 'koto' && R.classList.contains('hallom')) && shown !== W.csend) { clear(); say(W.csend); } ar += (performance.now() - t0 - ar) * .1; koz = Math.max(30, Math.min(120, ar * 2.5));
   }
+  // a slow phone looks less often, so that the page never stutters
+  let koz = 30, ar = 0;
   // ---- any sound: the nearest note, and the line of the last seconds ----
   let pts = [], lo = 50, hi = 66, said = 0;
   function barmi(r, t, now) {
@@ -73,12 +79,12 @@
     if (!r.szol || r.l < peak - 36) { since = 0; if (R.classList.contains('hallom') && t - kov.pengetve > 6) R.classList.add('regi'); return; } R.classList.remove('regi');
     const m = midi(r.f, S.a4);
     // all thirteen are done: whichever is plucked now is looked at once more
-    if (done.size === 13) { let j = cur; HANG[S.hang].forEach((_, k) => { const i = (cur + k) % 13; if (Math.abs(m - cel(i)) < Math.abs(m - cel(j)) - .01) j = i; }); const off = 100 * (m - cel(j)); if (Math.abs(off) > 80) return; if (j !== cur) { cur = j; strings(); } note(cel(cur), off); $('.hint').textContent = ''; if (fresh) { fresh = false; since = 0; } since ||= t; if (t - since > .2) { R.dataset.tol = Math.abs(off) <= PONTOS + 2 ? '' : off < 0 ? 'j' : 'b'; say(R.dataset.tol ? off < 0 ? W.tolJobbra : W.tolBalra : W.jo); } return; }
+    if (done.size === 13) { let j = cur; HANG[S.hang].forEach((_, k) => { const i = (cur + k) % 13; if (Math.abs(m - cel(i)) < Math.abs(m - cel(j)) - .01) j = i; }); const off = 100 * (m - cel(j)); if (Math.abs(off) > 80) return; if (j !== cur) { cur = j; strings(); } note(cel(cur), off); $('.hint').textContent = ''; if (fresh) { fresh = false; since = 0; } since = since || t; if (t - since > .2) { R.dataset.tol = Math.abs(off) <= PONTOS + 2 ? '' : off < 0 ? 'j' : 'b'; say(R.dataset.tol ? off < 0 ? W.tolJobbra : W.tolBalra : W.jo); } return; }
     // a finished string: the next pluck belongs to the next string, unless it is the same one again
-    if (done.has(cur)) { const d = Math.abs(m - cel(cur)), n = next(); if (n >= 0 && ((fresh && d > .15) || (d > .6 && (away ||= t) && t - away > .3))) { cur = n; strings(); } else { if (d <= .6) { away = 0; note(cel(cur), 100 * (m - cel(cur))); } return; } } fresh = false; away = 0;
+    if (done.has(cur)) { const d = Math.abs(m - cel(cur)), n = next(); if (n >= 0 && ((fresh && d > .15) || (d > .6 && (away = away || t) && t - away > .3))) { cur = n; strings(); } else { if (d <= .6) { away = 0; note(cel(cur), 100 * (m - cel(cur))); } return; } } fresh = false; away = 0;
     const off = 100 * (m - cel(cur)), a = Math.abs(off), near = Math.round(m); note(a < 60 ? cel(cur) : near, off); let hint = '';
     if (a > 80) { let j = -1; HANG[S.hang].forEach((_, i) => { if (i !== cur && Math.abs(m - cel(i)) < .4 && (j < 0 || Math.abs(i - cur) < Math.abs(j - cur))) j = i; }); hint = j >= 0 ? put(W.masik, { h: teljes(cel(j)), m: j + 1, n: cur + 1 }) : Math.abs(a - 1200) < 45 ? off < 0 ? W.oktav : W.oktavFel : ''; } $('.hint').textContent = hint;
-    if (a <= PONTOS) { R.dataset.tol = ''; since ||= t; if (t - since > .45) { done.add(cur); strings(); const n = next(); say(n < 0 ? W.mind : put(W.kesz, { n: cur + 1, m: n + 1 })); } else say(W.jo); }
+    if (a <= PONTOS) { R.dataset.tol = ''; since = since || t; if (t - since > .45) { done.add(cur); strings(); const n = next(); say(n < 0 ? W.mind : put(W.kesz, { n: cur + 1, m: n + 1 })); } else say(W.jo); }
     else { if (a > PONTOS + 2) since = 0; R.dataset.tol = off < 0 ? 'j' : 'b'; say(off < 0 ? W.tolJobbra : W.tolBalra); }
   }
   // ---- buttons ----
@@ -92,6 +98,21 @@
   document.addEventListener('visibilitychange', () => { if (!mic) return; const be = !document.hidden; mic.getTracks().forEach(t => { t.enabled = be; }); if (be) { ac.resume(); awake(); heard = performance.now(); } });      // out of sight, nobody listens
   addEventListener('hashchange', () => { if (location.hash === '#koto' && S.mod !== 'koto') { S.mod = 'koto'; mode(); } });
   addEventListener('pagehide', () => { if (mic) stop(); });
-  document.addEventListener('click', e => { const a = e.target.closest('[data-hangolo-nyelv]'); if (a) try { localStorage.setItem('koto-hangolo-nyelv', a.dataset.hangoloNyelv); } catch {} });      // the short address remembers the language that was chosen
+  document.addEventListener('click', e => { const a = e.target.closest('[data-hangolo-nyelv]'); if (a) try { localStorage.setItem('koto-hangolo-nyelv', a.dataset.hangoloNyelv); } catch (e) {} });      // the short address remembers the language that was chosen
   mode();
+
+  // ---- the option to keep the tuner on the device (sablon/hangolo-sw.js does the storing) ----
+  const M = document.getElementById('mentes'); if (!M || !navigator.serviceWorker || !window.caches || !window.isSecureContext) return;
+  const T = JSON.parse(M.querySelector('script').textContent), lap = new URL(M.dataset.lap, location.href.split(/[?#]/)[0]).href, gomb = M.querySelector('button'), all = M.querySelector('.allapot'), hova = M.querySelector('.hova'), app = navigator.standalone === true || matchMedia('(display-mode: standalone)').matches;
+  const ios = /iP(hone|ad|od)/.test(navigator.userAgent) || (/Mac/.test(navigator.platform) && navigator.maxTouchPoints > 1), android = /Android/.test(navigator.userAgent); let kero = null, telepitve = false;
+  const megvan = () => caches.open('koto-hangolo ' + lap).then(c => c.match(lap)).then(Boolean, () => false);
+  const kiir = () => { M.classList.add('megvan'); all.textContent = T.kesz; hova.textContent = app || telepitve ? '' : ios ? T.ios : android ? T.android : T.gep; };
+  const varj = r => new Promise((jo, rossz) => { const w = r.installing || r.waiting || r.active; if (!w || w.state === 'activated') return jo(); w.addEventListener('statechange', () => { if (w.state === 'activated') jo(); else if (w.state === 'redundant') rossz(new Error('not stored')); }); });
+  async function ment() {
+    M.classList.add('megy'); all.textContent = T.megy; try { const be = s => navigator.serviceWorker.register('../hangolo-sw.js', { scope: s }).then(varj); await be(lap); if (!await megvan()) { for (const r of await navigator.serviceWorker.getRegistrations()) if (r.scope === lap) await r.unregister(); await be(lap); } be('../tuner').catch(() => {}); if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {}); if (!await megvan()) throw new Error('not stored'); kiir(); } catch (e) { all.textContent = T.hiba; } M.classList.remove('megy');
+  }
+  // Android offers to put the tuner on the home screen by itself; the offer waits until somebody asks for it here
+  addEventListener('beforeinstallprompt', e => { e.preventDefault(); kero = e; }); addEventListener('appinstalled', () => { telepitve = true; hova.textContent = ''; });
+  gomb.addEventListener('click', () => { if (kero) { const k = kero; kero = null; k.prompt().catch(() => {}); } ment(); });
+  M.hidden = false; megvan().then(v => { if (v) kiir(); else if (app) ment(); });      // opened from its own icon for the first time: store it at once
 })();

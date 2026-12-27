@@ -11,6 +11,9 @@ export default {
     cent: '{x} cents', cent1: '{x} cent', felhang: 'about {x} half steps', felhang1: 'about {x} half step', hur: 'String {n}, {h}', hurKesz: 'String {n}, {h}, done', cel: 'String {n}: {h}',
     tiltva: 'The browser did not hand over the microphone. Allow it at the icon beside the address, then try again.', nincs: 'I cannot find a microphone on this device.', foglalt: 'Something else is using the microphone. Close it, then try again.', regi: 'The microphone does not work in this browser. Open the page in Safari, Chrome or Firefox.', vege: 'The microphone went off. Turn it on again.',
   },
+  app: ['Koto tuner', 'Koto tuner'],
+  mentes: { cim: 'Without internet too', leiras: 'You can keep the tuner on this device. It takes about 1 MB.', gomb: 'Save it on this device', megy: 'Saving…', kesz: 'Saved. It opens without internet now.', hiba: 'It could not be saved. Try again when the connection is better.',
+    ios: 'It can have an icon too: tap “Share” (on newer iPhones it is in the menu at the left end of the address bar), then, further down, “Add to Home Screen”. Open it from the icon once while you have internet: only after that does the icon work without it.', android: 'Put it on your home screen as well: open the menu of the browser and choose “Add to Home screen”.', gep: 'Bookmark this page, so that you find it easily.' },
   szoveg: `## Try it with your voice
 
 Hum a note and hold it. The big letter is the name of the note. The number beside it is the octave: A4 is the A in the middle of the piano, A5 the next one above it. If the needle stands to the left, you are a little low. To the right, a little high.

@@ -11,6 +11,9 @@ export default {
     cent: '{x} Cent', cent1: '{x} Cent', felhang: 'etwa {x} Halbtöne', felhang1: 'etwa {x} Halbton', hur: 'Saite {n}, {h}', hurKesz: 'Saite {n}, {h}, fertig', cel: 'Saite {n}: {h}',
     tiltva: 'Der Browser hat das Mikrofon nicht freigegeben. Erlaube es über das Symbol neben der Adresse und versuch es noch einmal.', nincs: 'Ich finde an diesem Gerät kein Mikrofon.', foglalt: 'Das Mikrofon wird gerade von etwas anderem benutzt. Schließ es und versuch es noch einmal.', regi: 'In diesem Browser geht das Mikrofon nicht. Öffne die Seite in Safari, Chrome oder Firefox.', vege: 'Das Mikrofon ist ausgegangen. Schalte es wieder ein.',
   },
+  app: ['Koto-Stimmgerät', 'Stimmgerät'],
+  mentes: { cim: 'Auch ohne Internet', leiras: 'Du kannst das Stimmgerät auf diesem Gerät speichern. Es braucht etwa 1 MB.', gomb: 'Auf diesem Gerät speichern', megy: 'Ich speichere…', kesz: 'Gespeichert. Es öffnet sich jetzt auch ohne Internet.', hiba: 'Das Speichern hat nicht geklappt. Versuch es noch einmal, wenn die Verbindung besser ist.',
+    ios: 'Es kann auch ein Symbol bekommen: Tipp auf „Teilen“ (auf neueren iPhones im Menü am linken Ende der Adressleiste) und dann weiter unten auf „Zum Home-Bildschirm“. Öffne es einmal über das Symbol, solange du Internet hast: Erst danach geht das Symbol auch ohne Internet.', android: 'Leg es auch auf den Startbildschirm: Wähl im Menü des Browsers „Zum Startbildschirm hinzufügen“.', gep: 'Setz ein Lesezeichen, damit du es leicht wiederfindest.' },
   szoveg: `## Probier es mit deiner Stimme
 
 Summ einen Ton und halte ihn. Der große Buchstabe ist der Name des Tons. Die Zahl daneben ist die Oktave: A4 ist das A in der Mitte des Klaviers, A5 das nächste darüber. Steht der Zeiger links, bist du ein wenig zu tief, rechts ein wenig zu hoch.

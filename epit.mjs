@@ -13,7 +13,7 @@ import { nyelvek, CIM } from './nyelvek.mjs';
 import { videolista, CSATORNANEV } from './eszkozok/videolista.mjs';
 import { kotoRajz } from './eszkozok/rajz.mjs';
 import { jelek, jelRajz, attekintes } from './jelek.mjs';
-import { panel, szoveg as hangoloSzoveg } from './eszkozok/hangolo.mjs';
+import { panel, mentes, fej as hangoloFej, manifest, fajllista, szoveg as hangoloSzoveg } from './eszkozok/hangolo.mjs';
 const { jelenetek } = await import('./eszkozok/animacio/jelenetek.mjs').catch(() => ({ jelenetek: {} }));      // the films of the movements: without them the site is built all the same
 
 const ROOT = dirname(fileURLToPath(import.meta.url)), DOCS = join(ROOT, 'docs');
@@ -21,6 +21,7 @@ const noSubs = process.argv.includes('--felirat-nelkul'), epul = nyelvek.filter(
 const files = d => readdirSync(d, { withFileTypes: true }).filter(e => e.name[0] !== '.').flatMap(e => e.isDirectory() ? files(join(d, e.name)) : [join(d, e.name)]);
 // a stamp of everything that goes in: styles and scripts carry it in their address, so that nobody mixes an old file with a new page (Cloudflare keeps them for hours)
 const BELYEG = (() => { const h = createHash('sha1'); for (const f of [join(ROOT, 'epit.mjs'), join(ROOT, 'terv.mjs'), join(ROOT, 'jelek.mjs'), ...['sablon', 'adatok', 'eszkozok', 'nyelvek'].flatMap(d => files(join(ROOT, d)))].sort()) h.update(readFileSync(f)); return h.digest('hex').slice(0, 8); })();
+const HANGBELYEG = (() => { const h = createHash('sha1'); for (const f of files(join(ROOT, 'sablon/hang')).sort()) h.update(readFileSync(f)); return h.digest('hex').slice(0, 8); })();
 const adat = p => JSON.parse(readFileSync(join(ROOT, 'adatok', p), 'utf8'));
 const cimek = adat('cimek.json'), horgony = adat('horgonyok.json'), youtube = adat('youtube.json'), videoAlap = adat('videok_alap.json');
 const tiltott = new Set(Object.entries(youtube).filter(([, v]) => v[2] !== 200).map(([k]) => k));
@@ -127,7 +128,7 @@ function shell(o, body, { osztaly = '', leiras = '', js = [] } = {}) {
 <meta name="robots" content="noindex">
 ${elonezet(N, o.kulcs === 'index' ? { cim, leiras: rovid } : { cim: plain(o.cim), leiras: rovid, lap: o.slug + '.html', fajta: o.hub ? 'website' : 'article' })}${!tobb ? '' : mas.map(({ n }) => `<link rel="alternate" hreflang="${n.kod}" href="${CIM}${n.kod}/${lapNev(n, o.kulcs)}.html">\n`).join('')}<link rel="icon" href="${G}kep/jel.svg" type="image/svg+xml">
 <link rel="stylesheet" href="${G}css/stilus.css${V}">
-<script src="js/beallitasok.js${V}"></script>
+${o.kulon === 'hangolo' ? hangoloFej(HL.find(x => x.kod === N.kod).H, N.kod) : ''}<script src="js/beallitasok.js${V}"></script>
 <script src="${G}js/oldal.js${V}" defer></script>
 <script src="${G}js/lejatszo.js${V}" defer></script>
 ${js.map(j => `<script src="${j.endsWith('-adat.js') ? 'js/' : G + 'js/'}${j}${V}" defer></script>\n`).join('')}</head>
@@ -208,7 +209,7 @@ const osszeg = (o, ctx) => { const s = osszefoglalok[o.kulcs]; if (!s) { if (!o.
 const tartalomjegyzek = toc => toc.length < 2 ? '' : `<details class="toc" open><summary>${esc(T.lap.tartalom)}</summary><ol>${toc.map(([i, t]) => `<li><a href="#${i}">${inline(t, { ...alap })}</a></li>`).join('')}</ol></details>`;
 
 if (existsSync(join(D, 'images'))) cpSync(join(D, 'images'), join(OUT, 'images'), { recursive: true });
-write('js/beallitasok.js', `// "feliratok: false" hides every subtitle of ours and its buttons in this language.\nwindow.KOTO = ${JSON.stringify({ feliratok: !noSubs, nyelv: N.kod, nyelvnev: N.nev, v: BELYEG, feliratosak: [...felirattal], tiltott: [...tiltott], t: T.js }, null, 1)};\n`);
+write('js/beallitasok.js', `// "feliratok: false" hides every subtitle of ours and its buttons in this language.\nwindow.KOTO = ${JSON.stringify({ feliratok: !noSubs, nyelv: N.kod, nyelvnev: N.nev, v: BELYEG, hangv: HANGBELYEG, feliratosak: [...felirattal], tiltott: [...tiltott], t: T.js }, null, 1)};\n`);
 for (const id of felirattal) { const p = `feliratok/${id}.${N.kod}.vtt`; if (!existsSync(join(D, p))) warn('subtitle file missing: ' + p); else write(p, readFileSync(join(D, p), 'utf8')); }
 
 // which caption track YouTube has for a film: 'ja' made by hand, 'ja*' automatic; films without captions are not listed
@@ -229,12 +230,13 @@ for (const o of oldalak) {
   if (o.kulon === 'szotar') { js = ['szotar.js']; body = sajat('szotar-bevezeto').split(/\n\n+/).map(p => `<p>${inline(p.trim(), ctx)}</p>`).join('') + szotarHtml(ctx); }
   if (o.kulon === 'feliratos') body = feliratosHtml(ctx);
   if (o.kulon === 'csatornak') body += csatornaHtml(ctx);
-  if (o.kulon === 'hangolo') { js = ['hang-terkep.js', 'hang.js', 'hangmagassag.js', 'hangolo.js']; const H = HL.find(x => x.kod === N.kod)?.H; if (!H) warn('no words for the tuner'); else { body = panel(H, N.kod) + `<div class="hangoloszoveg">${hangoloSzoveg(H, { ...ctx, page: u => u }, lap)}</div>` + hangoloNyelvek(N.kod); text.push({ s: '', id: '', t: plain(H.szoveg) }); } }
+  if (o.kulon === 'hangolo') { js = ['hang-terkep.js', 'hang.js', 'hangmagassag.js', 'hangolo.js']; const H = HL.find(x => x.kod === N.kod)?.H; if (!H) warn('no words for the tuner'); else { body = panel(H, N.kod) + mentes(H, o.slug) + `<div class="hangoloszoveg">${hangoloSzoveg(H, { ...ctx, page: u => u }, lap)}</div>` + hangoloNyelvek(N.kod); text.push({ s: '', id: '', t: plain(H.szoveg) }); } }
   if (!o.kulon && /class="szol"|koto-rajz/.test(body)) js.push('hang-terkep.js', 'hang.js');
   if (mozdulatok[o.kulcs] && !o.hub) js = [...js, 'mozdulat.js'];
   const fejlec = `<p class="morzsa"><a href="index.html">${esc(T.fej.kezdolap)}</a>${o.hub ? '' : ` › <a href="${o.t.slug}.html">${esc(o.t.cim)}</a>`}</p><h1>${esc(plain(o.cim))}${o.jp ? ` <span class="jp">${esc(o.jp)}</span>` : ''}</h1>${o.szotag ? `<p class="enekelt">${esc(T.lap.enekelve)} <b>${esc(o.szotag)}</b></p>` : ''}${o.hub ? `<p class="rovid">${esc(o.t.rovid)}</p>` : ''}`;
   const main = `<div class="keret">${oldalsav(o)}<main id="tartalom" class="${o.hub ? 'hub' : 'lap'}">${fejlec}${o.kulcs === 'kotokotta' ? attekint() : ''}${jeldoboz(o, ctx)}${mozdulat(o, ctx)}${osszeg(o, ctx)}${o.hangolo ? `<p class="hangolohoz"><a class="fogomb" href="${lap('hangolo')}">${esc(T.lap.hangolonyito)}</a> <span class="halk">${esc(T.lap.hangolonyitoMellett)}</span></p>` : ''}${o.video ? kartya(o.video) : ''}${tartalomjegyzek(toc)}${body}${extra}${kapcsolodo(o)}${lapozo(o)}</main></div>`;
-  write(o.slug + '.html', ja(shell(o, main, { js, leiras: plain((osszefoglalok[o.kulcs] || [])[0] || '') }))); db++;
+  let lapja = ja(shell(o, main, { js, leiras: plain((osszefoglalok[o.kulcs] || [])[0] || '') })); if (o.kulon === 'hangolo') { lapja = fajllista(lapja, '../hang/hangok.mp3?v=' + HANGBELYEG); write('hangolo.webmanifest', manifest(HL.find(x => x.kod === N.kod).H, N.kod, o.slug)); }
+  write(o.slug + '.html', lapja); db++;
 }
 // ---- start page ----
 { const o = { kulcs: 'index', slug: 'index', cim: T.oldal.nev }; const h = readFileSync(join(D, 'kezdolap.html'), 'utf8').replace('{{koto-rajz}}', kotoRajz(T, { jatszhato: true })).replace('{{videok}}', ['1bZ8uiHknHI', 'WfY49XZMpoQ', '1PNl_ePC3bY'].filter(i => feliratok[i]).map(kartya).join('')).replace('{{db}}', String(Math.floor(videok.length / 100) * 100)).replace(/\{\{felirat\}\}([\s\S]*?)\{\{\/felirat\}\}/, (_, x) => Object.keys(feliratok).length ? x : '');
@@ -273,7 +275,7 @@ function hangolok() {
   if (!HL.length) return; const V = '?v=' + BELYEG, ja = h => h.replace(/[\u3400-\u9fff]+/g, m => `<span lang="ja">${m}</span>`);
   for (const { kod, H, hely, lap } of HL.filter(x => x.sajat)) { mkdirSync(join(DOCS, kod), { recursive: true });
     const w = NY.find(n => n.kod === kod) || NY[0]; nyelv(w.T); const ctx = { url: () => null, page: () => null, rel: x => x, term: null, warn: m => { console.log(kod, 'tuner:', m); process.exitCode = 1; }, blocked: new Set(), id: slug, jelek: '' };
-    writeFileSync(join(DOCS, kod, lap + '.html'), `<!DOCTYPE html>
+    writeFileSync(join(DOCS, kod, 'hangolo.webmanifest'), manifest(H, kod, lap)); writeFileSync(join(DOCS, kod, lap + '.html'), fajllista(`<!DOCTYPE html>
 <html lang="${kod}">
 <head>
 <meta charset="utf-8">
@@ -290,13 +292,13 @@ function hangolok() {
 <meta name="twitter:card" content="summary">
 ${HL.map(x => `<link rel="alternate" hreflang="${x.kod}" href="${CIM}${x.kod}/${x.lap}.html">\n`).join('')}<link rel="icon" href="../kep/jel.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../css/stilus.css${V}">
-<script>window.KOTO = { v: '${BELYEG}' };</script>
+${hangoloFej(H, kod)}<script>window.KOTO = { v: '${BELYEG}', hangv: '${HANGBELYEG}' };</script>
 ${['hang-terkep', 'hang', 'hangmagassag', 'hangolo'].map(j => `<script src="../js/${j}.js${V}" defer></script>\n`).join('')}</head>
 <body class="csakhangolo">
-<main id="tartalom"><h1>${esc(H.cim)} <span class="jp" lang="ja">箏</span></h1><p class="rovid">${esc(H.leiras)}</p>${panel(H, kod)}<div class="hangoloszoveg">${ja(hangoloSzoveg(H, ctx, x => x))}</div>${hangoloNyelvek(kod)}</main>
+<main id="tartalom"><h1>${esc(H.cim)} <span class="jp" lang="ja">箏</span></h1><p class="rovid">${esc(H.leiras)}</p>${panel(H, kod)}${mentes(H, lap)}<div class="hangoloszoveg">${ja(hangoloSzoveg(H, ctx, x => x))}</div>${hangoloNyelvek(kod)}</main>
 </body>
 </html>
-`); }
+`, '../hang/hangok.mp3?v=' + HANGBELYEG)); }
   // tuner.html and not tuner/index.html: GitHub Pages then answers koto-wiki/tuner at once, without a detour over http, where browsers refuse the microphone
   const ide = Object.fromEntries(HL.map(x => [x.kod, `${x.kod}/${x.lap}.html`])), mas = HL.find(x => x.hangolo) || HL[0];
   writeFileSync(join(DOCS, 'tuner.html'), `<!DOCTYPE html>

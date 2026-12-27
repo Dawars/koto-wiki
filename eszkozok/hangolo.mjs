@@ -26,4 +26,10 @@ export function panel(H, kod) {
 <script type="application/json">${JSON.stringify({ kod, t: H.js, h: HANGOLASOK }).replace(/</g, '\\u003c')}</script>
 </section>`;
 }
+// the option to keep the tuner on the device; hidden until the script has seen that the browser can do it
+export const mentes = (H, lap) => `<section class="mentes" id="mentes" data-lap="${lap}.html" hidden><h2>${esc(H.mentes.cim)}</h2><p class="mi">${esc(H.mentes.leiras)}</p><p><button type="button" class="fogomb">${esc(H.mentes.gomb)}</button></p><p class="allapot" role="status"></p><p class="hova"></p><script type="application/json">${JSON.stringify(H.mentes).replace(/</g, '\\u003c')}</script></section>`;
+// what the head of such a page needs: name and icon of the app, and the list of files for sablon/hangolo-sw.js
+export const fej = (H, kod) => `<link rel="manifest" href="hangolo.webmanifest"><link rel="apple-touch-icon" href="../kep/hangolo-180.png"><meta name="apple-mobile-web-app-title" content="${esc(H.app[1])}"><meta name="theme-color" content="#f5f6f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#13171d" media="(prefers-color-scheme: dark)">\n`;
+export const manifest = (H, kod, lap) => JSON.stringify({ name: H.app[0], short_name: H.app[1], description: H.leiras, lang: kod, start_url: `${lap}.html`, scope: `${lap}.html`, display: 'standalone', background_color: '#f5f6f3', theme_color: '#234a78', icons: [192, 512].map(n => ({ src: `../kep/hangolo-${n}.png`, sizes: `${n}x${n}`, type: 'image/png', purpose: 'any maskable' })) }, null, 1);
+export const fajllista = (html, hang) => { const l = [...new Set([...html.matchAll(/<(?:script|link)[^>]* (?:src|href)="([^"#:]+\.(?:js|css|svg|png|webmanifest)(?:\?[^"]*)?)"/g)].map(m => m[1])), hang]; return html.replace('</title>', `</title>\n<meta name="hangolo-fajlok" content="${l.join(' ')}">`); };
 export const szoveg = (H, ctx, link) => block(H.szoveg.replace(/\]\((?!https?:|@)([\w-]+)\)/g, (_, k) => `](${link(k)})`), ctx, 2);
