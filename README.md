@@ -29,6 +29,15 @@ A website about the Japanese koto: techniques, tunings, history and more than a 
 - **Old phones:** these scripts use nothing younger than 2019 (`vizsgal.mjs` checks it), the ear works at half the sampling rate, and a slow phone looks less often. The guiding idea of the wiki: it works for everyone, on any hardware; what needs a strong machine belongs in the koto game.
 - The file is `docs/tuner.html` and not `docs/tuner/index.html`: GitHub Pages then answers at once. A folder is first sent to an `http` address, and there browsers refuse the microphone. The 404 page catches `Tuner` and `tuner/`.
 
+## The rhythm page
+
+`koto-wiki/rhythm` is **printed in the same book**, so this address must never change either. A metronome with circles, a tap test, the beginning of *Sakura* as blocks (the pictures follow figures 2 and 3 of the book), and a microphone that hears claps and koto strings. Hungarian and English; everybody else gets English.
+
+- `eszkozok/ritmus.mjs` draws the panel, `nyelvek/<code>/ritmus.mjs` holds the words, `sablon/js/ritmus.js` the timing, `sablon/js/ritmus-ful.js` the ear. The list `ESZKOZOK` in `epit.mjs` knows both tools and their short addresses.
+- **Delay:** every phone is late by a different amount. The first five taps measure it, and it is remembered. With the microphone on, the click is a tone at 5200 Hz, far above claps and strings, so the page hears its own click and knows the delay exactly; with headphones it learns it from the first five claps.
+- "On the beat" means within 45 to 75 ms, depending on the speed. A koto player lays the pick on the string before the note sounds; the ear waits for the note.
+- `node eszkozok/ritmus-proba.mjs` tests the ear with claps and strings at known moments, with the click running. It was also tried on 425 plucks of real kotos: 416 heard, half of them within 2 ms and nine in ten within 13 ms.
+
 ## Another language
 
 1. `node eszkozok/uj-nyelv.mjs de Deutsch` lays out the folder and lists what to translate. With the folder of the English source as a third word (cut by `eszkozok/darabol.mjs`), the long texts start in English instead of Hungarian. That makes English the easiest next language: only titles, summaries, glossary and buttons are missing. 

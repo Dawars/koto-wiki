@@ -14,6 +14,7 @@ export const osszefoglalok = {
   'kotta-jelek': ['ヲ félhangos, オ egészhangos nyomás, ヒ húzás, ス visszapengetés: néhány jel már a legtöbb kottához elég.', 'A jelek kiadónként eltérnek, ezért keress jelmagyarázatot a kottában.'],
   'kottaolvasas-gyakorlat': ['Olvasd végig a darabot asztalnál, a koto nélkül: hangolás, tempó, ének, változások, forma.', 'Hat rövid ritmusgyakorlat és öt videó segít az indulásban.'],
   'sakura': ['A *Sakura* 18 ütem, *hirajōshi* hangolásban, végig hüvelykujjal játszható.', 'Felfelé minden húrra újra tedd rá az ujjad, lefelé hagyd továbbcsúszni.', 'A bal kéznek csak két nyomás jut. Ezeket tanuld meg utoljára.'],
+  'ritmus': ['Kattog, villog, és megmutatja, hogy korán, későn vagy pont jókor koppintasz.'],
   'gyakorlas': ['Négy alapminta az összes húron, minden nap: egy játékos bemelegítése.', 'A hangerőt a pengető szöge adja, a pontos ritmust pedig az, hogy az ütések közötti „és”-t is érzed.', 'Azért sietsz, mert nem várod ki a szüneteket.'],
   'fajdalom-nelkul': ['Vállból nyomj, a tested súlyával, ne a könyököd vagy az ujjaid erejével.', 'Pengetés után azonnal engedd el az erőt. A merev kéz fájni fog, és rosszabbul is szól.', 'A csupasz ujj bőre eleinte fáj. Az ízületi fájdalom és a zsibbadás viszont más: azzal menj orvoshoz, ha nem múlik.'],
   'szinpadon': ['A jól illő gyűrű és egy kevés ragtapasz tartja fent a pengetőt.', 'Jelöld be a húrokon a hangolásokat és a középső húrt, hogy fellépés közben ne kelljen keresgélned.'],

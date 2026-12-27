@@ -42,6 +42,7 @@ export const oldalak = {
   'kotta-jelek': 'Jelek a kotokottában',
   'kottaolvasas-gyakorlat': 'Kottaolvasás a gyakorlatban',
   sakura: 'Sakura, húrról húrra',
+  ritmus: ['Metronóm és ritmuspróba', 'ritmus'],
   gyakorlas: 'Gyakorlás napról napra',
   'fajdalom-nelkul': 'Játék fájdalom nélkül',
   szinpadon: 'Fellépés előtt: pengetők és jelölések',

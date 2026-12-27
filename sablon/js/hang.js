@@ -18,6 +18,8 @@
     s.connect(a.destination); if (!e) { s.buffer = tone(m); s.start(a.currentTime + after); return s; }
     s.buffer = rec.buf; if (n === 'hangok') s.playbackRate.value = 2 ** ((m - e[0]) / 12); s.start(a.currentTime + after, e[1] + rec.shift, e[2]); return s;
   }
+  // for the rhythm page: the same clock for clicks and strings, and one string of the start page's koto "after" seconds from now
+  window.HANGSZER = { ctx, toltsd: () => load('hurok'), hur: (rec, n, after) => pluck(rec, 'hurok', n, [62, 55, 57, 58, 62, 63, 67, 69, 70, 74, 75, 79, 81][n - 1], after) };
   // one note for the tuner, "s" seconds long and faded out
   window.PENGET = async (m, s) => { const a = ctx(), rec = await load('hangok'), x = pluck(rec, 'hangok', m, m), v = a.createGain(), t = a.currentTime; x.disconnect(); x.connect(v).connect(a.destination); v.gain.setValueAtTime(1, t + s - .5); v.gain.linearRampToValueAtTime(0, t + s); x.stop(t + s + .05); };
   let playing = null;
