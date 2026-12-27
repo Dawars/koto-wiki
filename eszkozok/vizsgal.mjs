@@ -3,7 +3,15 @@ import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 const R = join(dirname(fileURLToPath(import.meta.url)), '..'), DOCS = join(R, 'docs'), yt = JSON.parse(readFileSync(join(R, 'adatok/youtube.json'), 'utf8'));
-let osszes = 0; for (const k of readdirSync(DOCS).filter(k => existsSync(join(DOCS, k, 'js/beallitasok.js')))) osszes += vizsgal(k, join(DOCS, k)); process.exitCode = osszes ? 1 : 0;
+let osszes = 0; for (const k of readdirSync(DOCS).filter(k => existsSync(join(DOCS, k, 'js/beallitasok.js')))) osszes += vizsgal(k, join(DOCS, k)); osszes += hangolok(); process.exitCode = osszes ? 1 : 0;
+// the tuner: the printed address koto-wiki/tuner, the pages of their own and everything they need
+function hangolok() {
+  let bad = 0; const say = (...a) => { bad++; console.log('tuner:', ...a); }, f = join(DOCS, 'tuner.html'); if (!existsSync(f)) { say('docs/tuner.html is missing, and its address is printed in a book'); return bad; }
+  const cel = [...readFileSync(f, 'utf8').matchAll(/<a href="([^"]+)" lang="(\w+)"/g)]; if (cel.length < 2) say('leads nowhere');
+  for (const [, u, k] of cel) { const p = join(DOCS, u); if (!existsSync(p)) { say('no such page:', u); continue; } const h = readFileSync(p, 'utf8'); for (const [, a] of h.matchAll(/(?:href|src)="(?!https?:|#)([^"#?]+)/g)) if (!existsSync(join(dirname(p), a))) say(u, 'no such file:', a);
+    const j = JSON.parse(h.match(/<script type="application\/json">([\s\S]*?)<\/script>/)?.[1] || '{}'), nevek = (j.t?.nevek || []).map(x => x[0]).join(' '), jo = k === 'en' ? /A B♭ B$/ : /A B H$/; if (!jo.test(nevek)) say(u, 'names of the notes:', nevek); for (const [n, s] of Object.entries(j.h || {})) if (s.length !== 13) say(u, n, 'has', s.length, 'strings'); if (/<html lang="(\w+)"/.exec(h)?.[1] !== k) say(u, 'language'); }
+  if (!bad) console.log(`tuner: ${cel.map(x => x[1]).join(', ')}`); return bad;
+}
 function vizsgal(kod, D) {
 const pages = Object.fromEntries(readdirSync(D).filter(f => f.endsWith('.html')).map(f => [f, readFileSync(join(D, f), 'utf8')])), ids = {}; let n = 0, v = 0, bad = 0, ext = new Set(), words = 0, big = [];
 const say = (...a) => { bad++; console.log(...a); };

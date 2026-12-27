@@ -85,6 +85,7 @@ export const oldalak = {
   leckevideok: 'Leckevideók technikánként',
   tanarok: 'Kik a tanárok a videókban?',
   kezmeresek: 'Kézmozdulatok, kamerával mérve',
+  hangolo: ['Hangoló', 'hangolo'],
   behangolas: 'Hangold be a kotódat',
   hangolasok: 'Az alaphangolások, meghallgatható táblázattal',
   athangolas: 'Egyik hangolásból a másikba',

@@ -10,6 +10,6 @@
 <body>
 <h1>404</h1>
 <p><a class="k" data-k="hu" href="https://dawars.me/koto-wiki/hu/" lang="hu">Koto-wiki: a japán koto magyarul</a></p>
-<script>document.querySelectorAll('.k').forEach(function(a){a.href='/'+location.pathname.split('/')[1]+'/'+a.dataset.k+'/index.html'})</script>
+<script>if(/\/tuner[\/.]*$/i.test(location.pathname))location.replace('/'+location.pathname.split('/')[1]+'/tuner'+location.hash);document.querySelectorAll('.k').forEach(function(a){a.href='/'+location.pathname.split('/')[1]+'/'+a.dataset.k+'/index.html'})</script>
 </body>
 </html>

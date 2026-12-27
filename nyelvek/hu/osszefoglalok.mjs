@@ -60,7 +60,8 @@ export const osszefoglalok = {
   'tanarok': ['Kit takarnak a rövid nevek (Hitori-goto, Kajigano, Chūbu High…), és melyik csatornán találod őket.'],
   'kezmeresek': ['Mit csinál valójában a kéz? Leckéket mértünk végig, részben három kamerával egyszerre.', 'Többnyire egy-egy játékosról van szó: jó példa, nem szabály.'],
   // ---- Hangolás ----
-  'behangolas': ['Végy egyetlen D-t, keresd meg hozzá a 2. és a 3. húrt, állíts be két félhangot, a többit pedig másold le oktávokkal.', 'Hangolóval is lehet, de a hangoló nem mutatja, melyik oktáv szól. Hallgasd is, ne csak nézd.'],
+  'hangolo': ['Megmutatja, milyen hangon szól a kotód vagy az énekhangod. Nem kell semmit telepíteni.'],
+  'behangolas': ['Végy egyetlen D-t, keresd meg hozzá a 2. és a 3. húrt, állíts be két félhangot, a többit pedig másold le oktávokkal.', 'Hangolóval is lehet. Sok hangoló nem mutatja, melyik oktáv szól, a miénk igen. Hallgasd is, ne csak nézd.'],
   'hangolasok': ['Négy hagyományos hangolás húrról húrra, egy játékos felvételéből mérve. A ▶ gombbal meghallgathatod őket egy szimulált kotón.', 'A *hirajōshiban* oktávonként két félhang van, a *nogijōshiban* egy sem: ezért szól az egyik borongósan, a másik derűsen.', 'A nevek iskolánként mást jelenthetnek. Írd mellé, melyik iskoláé.'],
   'athangolas': ['A *hirajōshiból* a legtöbb hangoláshoz csak két–öt húrlábat kell eltolni. Jobbra magasabb, balra mélyebb.', 'Az oktávpárját is mindig told vele.', 'Ugyanannak a hangolásnak több neve lehet: mielőtt másokkal játszol, kérdezd meg, mire hangolják a *kin* húrt.'],
   'magas-es-mely': ['A hangolás neve a húrok közti távolságokat adja meg, nem a magasságukat. Az 1. húr hangját külön írja a kotta.', 'Ha a koto nem illik az énekhez vagy a shamisenhez, valószínűleg a másik magasság kell.'],

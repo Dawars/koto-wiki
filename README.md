@@ -18,6 +18,15 @@ A website about the Japanese koto: techniques, tunings, history and more than a 
 | `sablon/` | Styles, scripts and sounds shared by all languages |
 | `eszkozok/` | Tools, see below |
 
+## The tuner
+
+`koto-wiki/tuner` is **printed in a book and coded into its QR code, so this address must never change**. It leads to the tuner in the visitor's language (Hungarian, English, German; English for everybody else) and remembers the language somebody chose. `tuner#koto` opens the koto side at once.
+
+- `eszkozok/hangolo.mjs` makes the panel and holds the ten tunings, `nyelvek/<code>/hangolo.mjs` the words and the names of the notes (H and B in Hungarian and German). A language with `hangolo: true` in `nyelvek.mjs` has the tuner online although the rest of its wiki is not.
+- `sablon/js/hangmagassag.js` is the ear, `sablon/js/hangolo.js` the page. Everything is worked out in the browser; nothing is recorded or sent.
+- `node eszkozok/hangolo-proba.mjs` tests the ear with about a thousand computed sounds: strings with a neighbour still ringing, sung vowels, humming, noise. It was also tried on 624 plucks of real kotos in 16 tunings (every one right, and all but one of them through a bad phone microphone) and on 97 held notes of real singing; those recordings are not ours and not in here.
+- The file is `docs/tuner.html` and not `docs/tuner/index.html`: GitHub Pages then answers at once. A folder is first sent to an `http` address, and there browsers refuse the microphone. The 404 page catches `Tuner` and `tuner/`.
+
 ## Another language
 
 1. `node eszkozok/uj-nyelv.mjs de Deutsch` lays out the folder and lists what to translate. With the folder of the English source as a third word (cut by `eszkozok/darabol.mjs`), the long texts start in English instead of Hungarian. That makes English the easiest next language: only titles, summaries, glossary and buttons are missing. 

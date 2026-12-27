@@ -177,10 +177,11 @@ export const teruletek = [
       kapcs: ['kez-letetele', 'huvelykujj', 'nyomas'] },
   ] },
   { kulcs: 'hangolas', oldalak: [
-    { kulcs: 'behangolas', video: '1PNl_ePC3bY',
+    { kulcs: 'hangolo', kulon: 'hangolo', resz: [], kapcs: ['behangolas', 'hangolasok', 'magas-es-mely'] },
+    { kulcs: 'behangolas', video: '1PNl_ePC3bY', hangolo: true,
       resz: ['teachers_basics#27', 'teachers_tunings#07', 'teachers_tunings#08'],
       kapcs: ['hangolasok', 'hurlabak'] },
-    { kulcs: 'hangolasok', video: 'ZXl3cwxM4kI',
+    { kulcs: 'hangolasok', video: 'ZXl3cwxM4kI', hangolo: true,
       resz: ['tunings#00', 'tunings#01', 'teachers_basics#28'],
       kapcs: ['athangolas', 'tovabbi-hangolasok', 'okinawa', 'udvari-zene'] },
     { kulcs: 'athangolas',

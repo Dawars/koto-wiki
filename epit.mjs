@@ -13,6 +13,7 @@ import { nyelvek, CIM } from './nyelvek.mjs';
 import { videolista, CSATORNANEV } from './eszkozok/videolista.mjs';
 import { kotoRajz } from './eszkozok/rajz.mjs';
 import { jelek, jelRajz, attekintes } from './jelek.mjs';
+import { panel, szoveg as hangoloSzoveg } from './eszkozok/hangolo.mjs';
 const { jelenetek } = await import('./eszkozok/animacio/jelenetek.mjs').catch(() => ({ jelenetek: {} }));      // the films of the movements: without them the site is built all the same
 
 const ROOT = dirname(fileURLToPath(import.meta.url)), DOCS = join(ROOT, 'docs');
@@ -26,6 +27,9 @@ const tiltott = new Set(Object.entries(youtube).filter(([, v]) => v[2] !== 200).
 
 // ---- the words of every language that is built ----
 const NY = []; for (const n of epul) { const D = join(ROOT, 'nyelvek', n.kod), m = async f => import(join(D, f)); NY.push({ ...n, D, T: (await m('felulet.mjs')).default, cim: await m('cimek.mjs'), ...(await m('osszefoglalok.mjs')), ...(await m('jelek.mjs')), ...(await m('szotar.mjs')) }); }
+const HL = []; for (const n of nyelvek) { const f = join(ROOT, 'nyelvek', n.kod, 'hangolo.mjs'); if ((epul.includes(n) || n.hangolo) && existsSync(f)) { const H = (await import(f)).default, N = NY.find(x => x.kod === n.kod); HL.push({ ...n, H, lap: N ? lapNevHangolo(N) : 'tuner', sajat: !N }); } }      // the tuner in every language that has it
+function lapNevHangolo(n) { const v = n.cim.oldalak.hangolo; return Array.isArray(v) ? v[1] : 'hangolo'; }
+const hangoloNyelvek = k => `<p class="hangolonyelv">${HL.filter(x => x.kod !== k).map(x => `<a href="../${x.kod}/${x.lap}.html" lang="${x.kod}" hreflang="${x.kod}" data-hangolo-nyelv="${x.kod}">${esc(x.nev)}</a>`).join(' · ')}</p>`;
 const cimOf = (n, k) => { const v = n.cim.oldalak[k] ?? n.cim.teruletek[k]; return Array.isArray(v) && n.cim.oldalak[k] ? v : [Array.isArray(v) ? v[0] : v, n.cim.teruletek[k]?.[2] || k]; };      // [title, address]
 // what a chat or a social site shows when somebody shares a link; these readers want full addresses, and a picture that is not SVG (eszkozok/elonezet.mjs draws it)
 const kartyakep = n => { const f = join(n.D, 'images/elonezet.jpg'); return existsSync(f) ? `${CIM}${n.kod}/images/elonezet.jpg?v=${createHash('sha1').update(readFileSync(f)).digest('hex').slice(0, 8)}` : ''; };      // a stamp of its own: the address changes only with the picture
@@ -36,7 +40,7 @@ const lapNev = (n, k) => k === 'index' ? 'index' : cimOf(n, k)[1];
 rmSync(DOCS, { recursive: true, force: true }); mkdirSync(DOCS, { recursive: true });
 cpSync(join(ROOT, 'sablon'), DOCS, { recursive: true }); writeFileSync(join(DOCS, '.nojekyll'), '');
 let hiba = 0; for (const n of NY) hiba += build(n);
-fooldal();
+fooldal(); hangolok();
 process.exitCode = hiba ? 1 : 0;
 
 function build(N) {
@@ -225,10 +229,11 @@ for (const o of oldalak) {
   if (o.kulon === 'szotar') { js = ['szotar.js']; body = sajat('szotar-bevezeto').split(/\n\n+/).map(p => `<p>${inline(p.trim(), ctx)}</p>`).join('') + szotarHtml(ctx); }
   if (o.kulon === 'feliratos') body = feliratosHtml(ctx);
   if (o.kulon === 'csatornak') body += csatornaHtml(ctx);
-  if (/class="szol"|koto-rajz/.test(body)) js.push('hang-terkep.js', 'hang.js');
+  if (o.kulon === 'hangolo') { js = ['hang-terkep.js', 'hang.js', 'hangmagassag.js', 'hangolo.js']; const H = HL.find(x => x.kod === N.kod)?.H; if (!H) warn('no words for the tuner'); else { body = panel(H, N.kod) + `<div class="hangoloszoveg">${hangoloSzoveg(H, { ...ctx, page: u => u }, lap)}</div>` + hangoloNyelvek(N.kod); text.push({ s: '', id: '', t: plain(H.szoveg) }); } }
+  if (!o.kulon && /class="szol"|koto-rajz/.test(body)) js.push('hang-terkep.js', 'hang.js');
   if (mozdulatok[o.kulcs] && !o.hub) js = [...js, 'mozdulat.js'];
   const fejlec = `<p class="morzsa"><a href="index.html">${esc(T.fej.kezdolap)}</a>${o.hub ? '' : ` › <a href="${o.t.slug}.html">${esc(o.t.cim)}</a>`}</p><h1>${esc(plain(o.cim))}${o.jp ? ` <span class="jp">${esc(o.jp)}</span>` : ''}</h1>${o.szotag ? `<p class="enekelt">${esc(T.lap.enekelve)} <b>${esc(o.szotag)}</b></p>` : ''}${o.hub ? `<p class="rovid">${esc(o.t.rovid)}</p>` : ''}`;
-  const main = `<div class="keret">${oldalsav(o)}<main id="tartalom" class="${o.hub ? 'hub' : 'lap'}">${fejlec}${o.kulcs === 'kotokotta' ? attekint() : ''}${jeldoboz(o, ctx)}${mozdulat(o, ctx)}${osszeg(o, ctx)}${o.video ? kartya(o.video) : ''}${tartalomjegyzek(toc)}${body}${extra}${kapcsolodo(o)}${lapozo(o)}</main></div>`;
+  const main = `<div class="keret">${oldalsav(o)}<main id="tartalom" class="${o.hub ? 'hub' : 'lap'}">${fejlec}${o.kulcs === 'kotokotta' ? attekint() : ''}${jeldoboz(o, ctx)}${mozdulat(o, ctx)}${osszeg(o, ctx)}${o.hangolo ? `<p class="hangolohoz"><a class="fogomb" href="${lap('hangolo')}">${esc(T.lap.hangolonyito)}</a> <span class="halk">${esc(T.lap.hangolonyitoMellett)}</span></p>` : ''}${o.video ? kartya(o.video) : ''}${tartalomjegyzek(toc)}${body}${extra}${kapcsolodo(o)}${lapozo(o)}</main></div>`;
   write(o.slug + '.html', ja(shell(o, main, { js, leiras: plain((osszefoglalok[o.kulcs] || [])[0] || '') }))); db++;
 }
 // ---- start page ----
@@ -263,6 +268,55 @@ if (problems.length) console.log(`${problems.length} problems:\n  ` + problems.j
 return problems.length;
 }
 
+// ---- the tuner: a page of its own in the languages whose wiki is not online, and the short address koto-wiki/tuner that is printed in the book ----
+function hangolok() {
+  if (!HL.length) return; const V = '?v=' + BELYEG, ja = h => h.replace(/[\u3400-\u9fff]+/g, m => `<span lang="ja">${m}</span>`);
+  for (const { kod, H, hely, lap } of HL.filter(x => x.sajat)) { mkdirSync(join(DOCS, kod), { recursive: true });
+    const w = NY.find(n => n.kod === kod) || NY[0]; nyelv(w.T); const ctx = { url: () => null, page: () => null, rel: x => x, term: null, warn: m => { console.log(kod, 'tuner:', m); process.exitCode = 1; }, blocked: new Set(), id: slug, jelek: '' };
+    writeFileSync(join(DOCS, kod, lap + '.html'), `<!DOCTYPE html>
+<html lang="${kod}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(H.cim)} – Koto-wiki</title>
+<meta name="description" content="${esc(H.leiras)}">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Koto-wiki">
+<meta property="og:title" content="${esc(H.cim)}">
+<meta property="og:description" content="${esc(H.leiras)}">
+<meta property="og:url" content="${CIM}${kod}/${lap}.html">
+<meta property="og:locale" content="${hely}">
+<meta name="twitter:card" content="summary">
+${HL.map(x => `<link rel="alternate" hreflang="${x.kod}" href="${CIM}${x.kod}/${x.lap}.html">\n`).join('')}<link rel="icon" href="../kep/jel.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/stilus.css${V}">
+<script>window.KOTO = { v: '${BELYEG}' };</script>
+${['hang-terkep', 'hang', 'hangmagassag', 'hangolo'].map(j => `<script src="../js/${j}.js${V}" defer></script>\n`).join('')}</head>
+<body class="csakhangolo">
+<main id="tartalom"><h1>${esc(H.cim)} <span class="jp" lang="ja">箏</span></h1><p class="rovid">${esc(H.leiras)}</p>${panel(H, kod)}<div class="hangoloszoveg">${ja(hangoloSzoveg(H, ctx, x => x))}</div>${hangoloNyelvek(kod)}</main>
+</body>
+</html>
+`); }
+  // tuner.html and not tuner/index.html: GitHub Pages then answers koto-wiki/tuner at once, without a detour over http, where browsers refuse the microphone
+  const ide = Object.fromEntries(HL.map(x => [x.kod, `${x.kod}/${x.lap}.html`])), mas = HL.find(x => x.hangolo) || HL[0];
+  writeFileSync(join(DOCS, 'tuner.html'), `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(mas.H.cim)} – Koto-wiki</title>
+<meta name="description" content="${esc(mas.H.leiras)}">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="${esc(mas.H.cim)} – Koto-wiki">
+<meta property="og:description" content="${esc(mas.H.leiras)}">
+<meta property="og:url" content="${CIM}tuner">
+<script>(function(){var h=${JSON.stringify(ide)},k;try{k=localStorage.getItem('koto-hangolo-nyelv')}catch(e){}if(!h[k])k=(navigator.languages||[navigator.language||'']).map(function(x){return x.slice(0,2).toLowerCase()}).filter(function(x){return h[x]})[0]||'${mas.kod}';location.replace(location.pathname.replace(/[^/]*$/,'')+h[k]+location.hash)})()</script>
+</head>
+<body><noscript><p>The tuner needs JavaScript.</p></noscript><ul>${HL.map(x => `<li><a href="${ide[x.kod]}" lang="${x.kod}">${esc(x.H.cim)} (${esc(x.nev)})</a></li>`).join('')}</ul></body>
+</html>
+`);
+}
+
 // ---- docs/index.html and docs/404.html ----
 function fooldal() {
   const [e] = NY, keret = (cim, body, fej = '') => `<!DOCTYPE html>\n<html lang="${e.kod}">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<title>${esc(cim)}</title>\n<meta name="robots" content="noindex">\n${fej}<style>:root{color-scheme:light dark}body{font:1.1rem/1.6 -apple-system,"Segoe UI",Roboto,sans-serif;max-width:32rem;margin:18vh auto;padding:0 1.2rem;background:#f5f6f3;color:#1f2733}a{color:#234a78}li{margin:.5rem 0}@media(prefers-color-scheme:dark){body{background:#13171d;color:#e4e6e3}a{color:#9cc0ea}}</style>\n</head>\n<body>\n${body}\n</body>\n</html>\n`;
@@ -271,5 +325,5 @@ function fooldal() {
   const ugras = `<script>(function(){var k=${JSON.stringify(NY.map(n => n.kod))},l=k.length===1?k[0]:(navigator.languages||[navigator.language]).map(function(x){return x.slice(0,2)}).filter(function(x){return k.indexOf(x)>=0})[0];if(l)location.replace(l+'/index.html'+location.hash)})()</script>\n`;
   writeFileSync(join(DOCS, 'index.html'), keret('Koto-wiki', `<h1>Koto-wiki</h1>\n<ul>\n${lista}\n</ul>`, elonezet(e, { cim: e.T.oldal.cim, leiras: e.T.oldal.leiras }) + (NY.length === 1 ? `<meta http-equiv="refresh" content="0; url=${e.kod}/index.html">\n` : '') + ugras));
   // GitHub shows this page at any depth, so its links are worked out from the address: the first part is the name of the repository
-  writeFileSync(join(DOCS, '404.html'), keret('404 – Koto-wiki', `<h1>404</h1>\n<p>${NY.map(n => `<a class="k" data-k="${n.kod}" href="${CIM}${n.kod}/" lang="${n.kod}">${esc(n.T.oldal.cim)}</a>`).join('<br>')}</p>\n<script>document.querySelectorAll('.k').forEach(function(a){a.href='/'+location.pathname.split('/')[1]+'/'+a.dataset.k+'/index.html'})</script>`));
+  writeFileSync(join(DOCS, '404.html'), keret('404 – Koto-wiki', `<h1>404</h1>\n<p>${NY.map(n => `<a class="k" data-k="${n.kod}" href="${CIM}${n.kod}/" lang="${n.kod}">${esc(n.T.oldal.cim)}</a>`).join('<br>')}</p>\n<script>if(/\\/tuner[\\/.]*$/i.test(location.pathname))location.replace('/'+location.pathname.split('/')[1]+'/tuner'+location.hash);document.querySelectorAll('.k').forEach(function(a){a.href='/'+location.pathname.split('/')[1]+'/'+a.dataset.k+'/index.html'})</script>`));
 }
