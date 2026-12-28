@@ -14,6 +14,17 @@ The films of the technique pages replay movements measured on lesson videos. Thi
 
 **Second round (27 December 2026):** two things were done to the measured movements before they went into `../mozgas`. First a calmer movement within about a millimetre of the measured one, with the least jerk. Then a correction by OpenAI's Codex: the real skin, nails and picks clear the wood, the end bridges and the thirteen movable bridges in every picture (14 652, at least 0.2 mm); the corner of the pick is within 0.04 mm of the string that sounds, a bare finger within 0.03 mm, a pressing pad within 0.18 mm. In staccato the left hand damps the sounding side, harmonics are touched exactly half-way, and in pizzicato the thumb can be seen. For pressed strings the files carry the real points of contact (`padKnots`), which `../nyomas.mjs` hands to the renderer; without it a string would sag below the finger. Index and middle finger press the same string, as the teachers do, so from above the middle finger half covers the index; at the hardest moments they overlap by up to 2.4 mm (`utannyomas-1`). These are distances in the model, not a claim about how exactly the teacher was measured. The tools of this round are not in the repository.
 
+**Third round (28 December 2026): the hands measured anew.** The first measurement guessed every picture by itself. Its fingers trembled by millimetres, single pictures jumped by up to 6 cm, and the second round could only take away what was too small to see. Now:
+
+- **One hand and one movement for a whole lesson moment.** A network trained for koto hands finds 336 points of hand, rings and picks in every picture; one shape of hand, one set of picks and one smooth movement are fitted to all pictures of the moment together. It had never seen this teacher, so it was checked by eye over the lesson pictures, the quickest strokes included.
+- **The size of the hand** is the same for a teacher in all moments, found where picks touch strings whose place is known (0.91 of our hand for the right hand, 0.935 for the left hand of the other lesson).
+- **The tip of the pick counts, not the angles.** The teacher's hand and picks have other sizes than ours, so our hand reaches for the measured tips.
+- **When a string is plucked, touched, pressed and let go** is read from the hand itself. The sounds of the films did not move.
+- **Smooth joins.** Where one lesson moment follows another, the hand passes over in about 0.4 s. Before, it could jump within one picture.
+- **The ring finger rests** on a string wherever the teacher's does, and the resting left hand is a moment in which the teacher rests.
+
+The correction and the check of the second round (Codex) ran again on the new movements: all 43 films pass. Largest sudden change of a joint while nothing is plucked: 62 mm before, now 9 mm, in the middle over the films 9.9 mm before, now 3.0 mm. The tools of this round are not in the repository either.
+
 Results: `../mozgas/<film>.json` (place and direction of the wrist and the angles of all joints, 60 a second) and `../idok.mjs` (what sounds when). Distances along the strings are the least certain: the lessons look along them, so the hand plays 4 cm from the end bridge unless a film says otherwise.
 
-Hidden fingers are the other weak spot: ring and little finger are mostly guessed by the body model. In thumb strokes the ring finger lies beside the middle finger; flips of single pictures are taken out (`calm` in `film.py`).
+Hidden fingers are the other weak spot: where the camera does not see ring and little finger, they follow from the pictures before and after.
