@@ -4,7 +4,7 @@
 <body><div id="box"><canvas id="sky"></canvas><div id="koto"></div><canvas id="top"></canvas></div>
 <script type="module">
 if (new URLSearchParams(location.search).get('h')) document.getElementById('box').style.height = new URLSearchParams(location.search).get('h') + 'px';
-import '/anim/kez.mjs'; import { createStage, RING } from '/game-stage.js'; import { handsView } from '/hands-view.js'; import { tuningLengths, GEOM } from '/koto-model.js'; import { SCENES } from '/looks.js'; import { jelenetek } from '/anim/jelenetek.mjs';
+import '/anim/kez.mjs'; import { install } from '/anim/nyomas.mjs'; install(globalThis.KEZ); import { createStage, RING } from '/game-stage.js'; import { handsView } from '/hands-view.js'; import { tuningLengths, GEOM } from '/koto-model.js'; import { SCENES } from '/looks.js'; import { jelenetek } from '/anim/jelenetek.mjs';
 const ask = new URLSearchParams(location.search), $ = i => document.getElementById(i), calm = matchMedia('(prefers-reduced-motion: no-such)'), HZ = +(ask.get('hz') ?? 60), W = +(ask.get('w') ?? 1920), H = +(ask.get('h') ?? 384);
 const base = document.createElement('base'); base.href = location.origin + '/'; document.head.append(base);
 let virtual = performance.now(); const real = performance.now.bind(performance); performance.now = () => virtual;      // one clock for everything: the film's
