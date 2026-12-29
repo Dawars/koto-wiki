@@ -1,8 +1,10 @@
 # Koto-wiki
 
-A website about the Japanese koto: techniques, tunings, history and more than a thousand videos. Plain HTML, CSS and JS with relative links, no outside fonts, no tracking. Each language has a folder of its own; for now there is one, Hungarian: **[koto-wiki.org/hu](https://koto-wiki.org/hu/)**.
+A website about the Japanese koto: techniques, tunings, history and more than a thousand videos. Plain HTML, CSS and JS with relative links, no outside fonts, no tracking. **[koto-wiki.org](https://koto-wiki.org/)**, in English and [Hungarian](https://koto-wiki.org/hu/).
 
-*An experiment: the Hungarian text is a machine translation of English notes, and nobody has checked it yet. The same is true of the subtitles under some of the videos.*
+*An experiment: an AI wrote these pages from lessons, books and measurements, and no koto teacher has checked them all yet. The Hungarian text and the subtitles under some of the videos are machine translations.*
+
+**Found a mistake?** Every page has a button that opens its text here. How it works: [CONTRIBUTING.md](CONTRIBUTING.md).
 
 **Look at it:** `node szolgal.mjs`, then <http://localhost:8171/koto-wiki/>.
 
@@ -10,17 +12,37 @@ A website about the Japanese koto: techniques, tunings, history and more than a 
 
 | Part | What it is |
 |---|---|
-| `nyelvek.mjs` | **The languages**, and which of them are published (`kint: true`) |
+| `nyelvek.mjs` | **The languages**, and which of them are published (`kint: true`). The first one, English, is the original of all the others |
 | `terv.mjs` | **The page plan**, the same for every language: which section stands on which page. The build complains if a section is missing or used twice |
-| `jelek.mjs` | The signs of the techniques in koto tab, drawn at the top of the technique pages, with the lesson that shows each one. All of them stand together at the start of "A kotokotta alapjai", where the button in the top bar leads. The words are in `nyelvek/<code>/jelek.mjs` |
-| `nyelvek/hu/` | Everything in Hungarian: `felulet.mjs` (buttons, menus, player), `cimek.mjs` (titles and addresses), `osszefoglalok.mjs` (the boxes "A lényeg"), `szotar.mjs` (glossary), `sajat/` and `*.html` (pages of our own), `forras/` (the long texts and video lists), `images/`, `feliratok/` (subtitles), `forditasi-utmutato.md` (tone, terms, spelling: Japanese words always in Hepburn) |
-| `adatok/` | Data without words: web addresses behind the codes `(@123)`, the videos, which film has captions, fingerprints of the English pages |
+| `nyelvek/en/pages/` | **The texts**, one file for each page, named after its English address. `nyelvek/hu/pages/` has the same files in Hungarian |
+| `nyelvek/<code>/` | The other words of a language: `felulet.mjs` (buttons, menus, player), `cimek.mjs` (titles of the areas, addresses of the pages), `szotar.mjs` (glossary), `jelek.mjs` (the words beside the signs and films), `*.html` (start page, search, videos), `videok/` (descriptions of the videos), `images/`, `feliratok/` (subtitles). In a translation also `forditas.json`, `javitasok.json` and a guide to tone and terms |
+| `jelek.mjs` | The signs of the techniques in koto tab, drawn at the top of the technique pages, with the lesson that shows each one. All of them stand together at the start of "Koto tab: the basics", where the button in the top bar leads |
+| `adatok/` | Data without words: `japan.tsv` (the Japanese characters of names and terms), the web addresses behind the codes `(@123)`, the videos, which film has captions |
 | `sablon/` | Styles, scripts and sounds shared by all languages |
 | `eszkozok/` | Tools, see below |
 
+## English is the original
+
+A fact is corrected in English, and the other languages are brought up to date from there. `eszkozok/forditas.mjs` keeps the books. Every section, summary, glossary entry and video description has a fingerprint of the English it was translated from, so nothing gets forgotten, and **the build says each time how many pieces are waiting**.
+
+| Step | Command |
+|---|---|
+| What is out of date? | `node eszkozok/forditas.mjs hu` |
+| Somebody corrected the Hungarian by hand (a pull request): record it, with the reason | `node eszkozok/forditas.mjs hu javitas "why"` |
+| Make the list of work: old and new English, the translation so far, the corrections to keep | `node eszkozok/forditas.mjs hu munka` → `munka/forditas-hu.md` |
+| Translate in `nyelvek/hu/`, changing only what the English change asks for | by hand or by machine |
+| Put lost corrections back and mark the pieces as up to date | `node eszkozok/forditas.mjs hu kesz` |
+| Did a number, link or source mark get lost? | `node eszkozok/ellenoriz.mjs hu` |
+
+**Corrections survive a new translation.** `nyelvek/hu/javitasok.json` holds them: `helyben` for one place (what it was, what it is, why), `mindenhol` for rules that hold on every page, such as *shamisen* and never *szamiszen*. If a sentence has changed so much that a correction no longer fits, `kesz` says so instead of guessing. Until a new part is translated, the page says that it can be read in English only, with a link.
+
+**Japanese characters** stand beside a name or a term at its first place on every page (`kanji: true` in `nyelvek.mjs`). The build puts them in from `adatok/japan.tsv`; characters already in the text stay. `node eszkozok/japan.mjs en` lists words that have none.
+
+**Which language does a visitor get?** `koto-wiki.org/`, `/tuner` and `/rhythm` look first at what somebody chose in the language menu, then at the languages of the browser (the same list as the `Accept-Language` header, which a static site can't read), and otherwise take English. A link to a page always opens that page.
+
 ## The tuner
 
-`koto-wiki.org/tuner` is **printed in a book and coded into its QR code, so this address must never change**. It leads to the tuner in the visitor's language (Hungarian, English, German; English for everybody else) and remembers the language somebody chose. `tuner#koto` opens the koto side at once.
+`koto-wiki.org/tuner` is **printed in a book and coded into its QR code, so this address must never change**. It leads to the tuner in the visitor's language (English, Hungarian, German; English for everybody else) and remembers the language somebody chose. `tuner#koto` opens the koto side at once.
 
 - `eszkozok/hangolo.mjs` makes the panel and holds the ten tunings, `nyelvek/<code>/hangolo.mjs` the words and the names of the notes (H and B in Hungarian and German). A language with `hangolo: true` in `nyelvek.mjs` has the tuner online although the rest of its wiki is not.
 - `sablon/js/hangmagassag.js` is the ear, `sablon/js/hangolo.js` the page. Everything is worked out in the browser; nothing is recorded or sent.
@@ -40,17 +62,16 @@ A website about the Japanese koto: techniques, tunings, history and more than a 
 
 ## Another language
 
-1. `node eszkozok/uj-nyelv.mjs de Deutsch` lays out the folder and lists what to translate. With the folder of the English source as a third word (cut by `eszkozok/darabol.mjs`), the long texts start in English instead of Hungarian. That makes English the easiest next language: only titles, summaries, glossary and buttons are missing. 
+1. `node eszkozok/uj-nyelv.mjs de Deutsch` lays out the folder from the English and lists what to translate.
 2. Add the line it prints to `nyelvek.mjs`, with `kint: false`. `node epit.mjs --mind` builds the unfinished languages too, to look at them; without `--mind` they stay out of `docs/`.
-3. `kint: true` publishes it with the next build. From two languages on, a language menu appears in the head of every page and leads to the same page in the other language, and `koto-wiki/` picks the language of the browser. With one language it leads straight there.
+3. `node eszkozok/forditas.mjs de alap` when it is translated, then `kint: true` publishes it with the next build and adds it to the language menu.
 
 ## Tools
 
 | Tool | What it does |
 |---|---|
-| `eszkozok/ellenoriz.mjs <English cut> nyelvek/hu/forras` | Compares a translation with its source: links, marks, numbers, tables |
+| `eszkozok/ellenoriz.mjs hu` | Compares a translation with the English: links, marks, numbers, tables |
 | `eszkozok/vizsgal.mjs` | Checks the finished site: links, anchors, video ids, unwanted words, left-over English |
-| `eszkozok/darabol.mjs` | Cuts the English pages into numbered sections. New web addresses get new numbers, so take the numbers from the new cut for a whole file |
 | `eszkozok/felirat.py` | Makes the `.vtt` files from `feliratok.txt`; a line stays until the speaker has finished |
 | `eszkozok/hangok.mjs <docs of the koto game>` | Records our simulated koto: the 13 strings of the start page and every half step for the tuning tables. Run it again when the sound model changes |
 | `eszkozok/animacio/` | The films of the movements at the top of the technique pages: 3D hands and simulated koto of the game. The hands replay movements measured on lesson videos (`mozgas/<name>.json`), `idok.mjs` says what sounds when; both are made together, see `meres/README.md`. `jelenetek.mjs` turns them into scenes, `node eszkozok/animacio/felvesz.mjs <docs of the koto game>` starts the recorder; open the address it prints and run `anim.all()` or `anim.all(['kororin-0'])`. Films without a background, each as WebM and as HEVC for Safari, in `sablon/anim/`; slow motion has a sound of its own, `<name>-lassu.mp3`, made with `felvesz.mjs <docs> --lassu`, so after a change in the movements make both; `kez.mjs` corrects the game's hands on the way, `nyomas.mjs` bends a pressed string along the real skin of the finger, `kar.bin.gz` is the hand with the whole arm and its joints (cut from the body model by `kar_kivag.py`), `husom.bin.gz` how its flesh swells and folds; captions in `nyelvek/<code>/jelek.mjs` |

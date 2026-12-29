@@ -1,6 +1,6 @@
 // The page of the tuner. The same panel stands in the wiki of a published language and, for a language with "hangolo: true" in nyelvek.mjs, on a page of its own.
 import { block, esc } from './md.mjs';
-// the thirteen strings in half steps from string 1; the names as in the Ikuta school (nyelvek/hu/forras/tunings.md, teachers_tunings.md)
+// the thirteen strings in half steps from string 1; the names as in the Ikuta school (pages/tunings.md, from-one-tuning-to-another.md)
 export const HANGOLASOK = {
   hira: [0, -7, -5, -4, 0, 1, 5, 7, 8, 12, 13, 17, 19], nogi: [0, -7, -5, -3, 0, 2, 5, 7, 9, 12, 14, 17, 19], gaku: [0, -7, -5, -2, 0, 2, 5, 7, 10, 12, 14, 17, 19],
   kumoi: [0, -7, -6, -2, 0, 1, 5, 6, 10, 12, 13, 17, 19], hon: [0, -7, -6, -2, 0, 1, 5, 6, 10, 12, 13, 17, 18], han: [0, -7, -5, -4, 0, 1, 5, 6, 10, 12, 13, 17, 19],

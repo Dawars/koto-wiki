@@ -2,6 +2,7 @@
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { mindenhol } from './forditas.mjs';
 const R = join(dirname(fileURLToPath(import.meta.url)), '..'), DOCS = join(R, 'docs'), yt = JSON.parse(readFileSync(join(R, 'adatok/youtube.json'), 'utf8'));
 let osszes = 0; for (const k of readdirSync(DOCS).filter(k => existsSync(join(DOCS, k, 'js/beallitasok.js')))) osszes += vizsgal(k, join(DOCS, k)); osszes += hangolok(); process.exitCode = osszes ? 1 : 0;
 // the two tools: the addresses that are printed in a book (koto-wiki/tuner, koto-wiki/rhythm), their pages and everything they need
@@ -33,6 +34,7 @@ for (const [f, h] of Object.entries(pages)) {
   if (!kartya('url').endsWith(`/${kod}/${f === 'index.html' ? '' : f}`)) say(f, 'card of a shared link: another address', kartya('url')); if (kep && !existsSync(join(D, 'images', kep.split('/').pop()))) say(f, 'card of a shared link: no such picture', kep);
   const text = h.replace(/<script[\s\S]*?<\/script>|<svg[\s\S]*?<\/svg>/g, '').replace(/<[^>]+>/g, ' ').replace(/&\w+;/g, ' '); const c = (h.match(/<main[\s\S]*<\/main>/) || [''])[0].replace(/<[^>]+>/g, ' ').split(/\s+/).length; words += c; big.push([c, f]);
   for (const w of [/dawars/i, /received/i, /\/Users\//, /claude_projects/, /reference\//, /undefined|NaN|\[object/, /\(@\d+\)/, /\{\{/, /\*\*/, /\]\(/]) { const m = text.match(w); if (m) say(f, 'should not be here:', text.slice(Math.max(0, m.index - 40), m.index + 60).replace(/\s+/g, ' ')); }
+  for (const { r, nem } of mindenhol(kod)) { const m = text.match(r); if (m) say(f, 'against a rule of this language (javitasok.json):', nem, '→', m[0]); }
   if (kod !== 'en') for (const s of text.split(/[.!?:]\s|\n/)) { const e = (s.match(/\b(the|and|with|of|from|are|your|this|that|which|string|strings)\b/g) || []).length; if (e >= 3 && e / s.split(/\s+/).length > .2) say(f, 'English?', s.trim().slice(0, 120)); }
 }
 for (const l of [...readFileSync(join(D, 'js/videok-adat.js'), 'utf8').matchAll(/"([\w-]{11})",\d+,"/g)]) { v++; if (!yt[l[1]]) say('video list: not known', l[1]); }

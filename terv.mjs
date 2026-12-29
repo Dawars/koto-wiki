@@ -1,7 +1,7 @@
 // The plan of the site, the same for every language: areas, pages, and which sections stand on which page.
-// Titles and all other words are in nyelvek/<code>/. A page is known by its key; its address may differ from language to language.
-// A section is named by its English source file and number, as in the markers of the source files. epit.mjs says if a section is used twice or nowhere.
-//   resz: 'file#03', or z('file#03') = folded, or '@name' = a text of our own (sajat/name.md), or s('14/2') = row 2 of the lesson table techniques#14
+// The texts are in nyelvek/<code>/pages/, one file for each page. A page is known by its key here; its address may differ from language to language.
+// A section is named as in the <!-- markers --> of the page files: by the research note it came from and a number, or '@name' for a text of our own. epit.mjs says if a section is used twice or nowhere.
+//   resz: 'file#03', or z('file#03') = folded, or s('14/2') = row 2 of the lesson table techniques#14. A new section: write it into the page file under a new marker and add the marker here
 const z = f => ({ f, zart: true }), s = sor => ({ sor });
 
 export const teruletek = [
@@ -380,7 +380,4 @@ export const teruletek = [
   ] },
 ];
 
-// Sections that are only a heading.
-export const ures = ['instrument#00', 'teachers_basics#01', 'teachers_basics#20', 'teachers_basics#33'];
-// Left out on purpose, in every language. The page "kimaradt" tells the reader what and why.
-export const kimarad = ['interviews#00', 'interviews#01', 'interviews#02', 'interviews#03', 'interviews#04', 'interviews#05', 'accents_and_phrasing#09', 'player_comparisons#06', 'forms#07'];
+// Left out on purpose, in every language: interviews#00 to #05, accents_and_phrasing#09, player_comparisons#06, forms#07. The page "kimaradt" tells the reader what and why.

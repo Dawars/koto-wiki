@@ -11,6 +11,7 @@ import { block, inline, plain, slug, fold, esc, yt, nyelv } from './eszkozok/md.
 import { teruletek as TERV } from './terv.mjs';
 import { olvas, lista, horgonyok } from './eszkozok/lapok.mjs';
 import { kanjik } from './eszkozok/japan.mjs';
+import { allapot } from './eszkozok/forditas.mjs';
 import { nyelvek, CIM } from './nyelvek.mjs';
 import { videolista, CSATORNANEV } from './eszkozok/videolista.mjs';
 import { kotoRajz } from './eszkozok/rajz.mjs';
@@ -56,7 +57,7 @@ const lapNev = (n, k) => k === 'index' ? 'index' : k === 'feliratos-leckek' && !
 rmSync(DOCS, { recursive: true, force: true }); mkdirSync(DOCS, { recursive: true });
 cpSync(join(ROOT, 'sablon'), DOCS, { recursive: true }); writeFileSync(join(DOCS, '.nojekyll'), '');
 writeFileSync(join(DOCS, 'CNAME'), new URL(CIM).hostname);      // without this file GitHub Pages lets go of the domain
-let hiba = 0; for (const n of NY) hiba += build(n);
+let hiba = 0; for (const n of NY) { if (n !== NY[0]) n.all = await allapot(n.kod); hiba += build(n); }
 fooldal(); for (const E of Object.values(ESZKOZOK)) eszkozLapok(E);
 process.exitCode = hiba ? 1 : 0;
 
@@ -90,7 +91,7 @@ for (const o of oldalak) {
   o.reszek = o.resz;
   for (const r of o.reszek) if (r.f) {
     if (used.has(r.f)) warn('section used twice: ' + r.f); used.add(r.f);
-    const s = resz.get(r.f); if (s === undefined) { warn('no translation: ' + r.f); r.s = ''; continue; }
+    const s = resz.get(r.f); if (s === undefined) { const e = ANGOL.resz.get(r.f); if (N === NY[0] || !e) { warn('no text: ' + r.f); r.s = ''; continue; } const h = headOf(e); Object.assign(r, { s: '', angol: true, szint: h.n, fej: h.t, zart: false }); r.id = o.uid(horgonyNev(h.t, r.f)); hely.set(r.f, { o, id: r.id }); continue; }      // not translated yet: the English heading and a link to it
     const h = headOf(s); r.szint = h.n; r.s = s.replace(/^\s*#{1,4} .*\n/, ''); r.fej = h.t; r.bevezeto = /#00$/.test(r.f) && !r.zart;
     r.id = r.bevezeto ? null : o.uid(horgonyNev(r.fej, r.f)); hely.set(r.f, { o, id: r.id });
   }
@@ -181,6 +182,7 @@ function renderResz(o, ctx) {
     }
     if (r.sor) { const s = leckesor[r.sor]; if (!s) { warn(`no lesson row "${r.sor}" (${o.slug})`); continue; } sorok.push(s); continue; }
     if (!r.s.trim() && !r.fej) continue;
+    if (r.angol) { toc.push([r.id, r.fej]); fajl = null; html.push(`<section id="${r.id}" class="csakangol"><h2 lang="en">${inline(r.fej, { ...ctx, term: null })}</h2><p>${esc(T.lap.csakAngolul)} <a href="../en/${ANGOL.oldalak[o.kulcs][1]}.html" hreflang="en">${esc(T.lap.angolLap)}</a></p></section>`); continue; }
     const f = r.f.split('#')[0], c = { ...ctx, from: f };
     if (r.bevezeto) { if (r.s.trim()) { html.push(`<div class="bevezeto">${block(r.s, c, 2)}</div>`); text.push({ s: '', id: '', t: plain(r.s) }); } fajl = f; continue; }
     text.push({ s: plain(r.fej), id: r.id, t: plain(r.s) });
@@ -199,8 +201,8 @@ const kapcsolodo = o => { const k = (o.kapcs || []).map(s => { const p = oldalak
 const lapozo = o => o.hub ? '' : `<nav class="lapozo" aria-label="${esc(T.lap.lapozas)}">${o.elozo ? `<a rel="prev" href="${o.elozo.slug}.html"><small>${esc(T.lap.elozo)}</small>${esc(plain(o.elozo.cim))}</a>` : '<span></span>'}${o.kovetkezo ? `<a rel="next" href="${o.kovetkezo.slug}.html"><small>${esc(T.lap.kovetkezo)}</small>${esc(plain(o.kovetkezo.cim))}</a>` : ''}</nav>`;
 // The way to correct a page: a link that opens its text on GitHub. GitHub makes a copy for the visitor and sends the change as a pull request (CONTRIBUTING.md).
 const forras = (n, o) => { const a = ANGOL.oldalak[o.kulcs]?.[1], f = { szotar: 'szotar.mjs', kereses: 'kereses.html', hangolo: 'hangolo.mjs', ritmus: 'ritmus.mjs' }[o.kulon]; return `${REPO}/${o.kulcs === 'videok' ? 'tree' : 'edit'}/main/nyelvek/${n.kod}/${o.kulcs === 'index' ? 'kezdolap.html' : o.kulcs === 'videok' ? 'videok' : f || (a && n.lap[a] ? `pages/${a}.md` : 'cimek.mjs')}`; };
-const javitas = o => { const J = T.javit, elso = N === NY[0], g = (n, sz, cls) => `<a class="${cls}" href="${forras(n, o)}" rel="noopener">${esc(sz)}</a>`;      // in a translation two ways: the wording here, a wrong fact in the English original
-  return `<aside class="javit" id="correct"><h2>${esc(J.cim)}</h2><p>${esc(J.leiras)}</p><p class="jgombok">${g(N, J.gomb, 'fogomb')}${elso ? '' : g(NY[0], J.eredeti, 'masgomb')}<a href="${esc(J.hogyanLink)}" rel="noopener">${esc(J.hogyan)}</a></p></aside>`; };
+const javitas = o => { const J = T.javit, elso = N === NY[0], cimA = ANGOL.oldalak[o.kulcs]?.[1], ujabb = !elso && cimA && N.all.regi.some(k => N.all.E.get(k).fajl === `pages/${cimA}.md`), g = (n, sz, cls) => `<a class="${cls}" href="${forras(n, o)}" rel="noopener">${esc(sz)}</a>`;      // in a translation two ways: the wording here, a wrong fact in the English original
+  return `<aside class="javit" id="correct"><h2>${esc(J.cim)}</h2><p>${esc(J.leiras)}</p>${ujabb ? `<p class="ujabb">${esc(T.lap.ujabbAngol)} <a href="../en/${cimA}.html" hreflang="en">${esc(T.lap.angolLap)}</a></p>` : ''}<p class="jgombok">${g(N, J.gomb, 'fogomb')}${elso ? '' : g(NY[0], J.eredeti, 'masgomb')}<a href="${esc(J.hogyanLink)}" rel="noopener">${esc(J.hogyan)}</a></p></aside>`; };
 const oldalsav = o => { let g = null; return `<nav class="sav" aria-label="${esc(o.t.cim)}"><a class="savcim" href="${o.t.slug}.html">${esc(o.t.cim)}</a><ul>${o.t.oldalak.map(p => { const c = p.csoport && p.csoport !== g ? (g = p.csoport, `<li class="csoport">${esc(p.csoport)}</li>`) : ''; return `${c}<li><a href="${p.slug}.html"${p === o ? ' aria-current="page"' : ''}>${esc(plain(p.cim))}</a></li>`; }).join('')}</ul></nav>`; };
 // how the technique is written in koto tab, at the top of its page
 for (const k of new Set([...Object.keys(jelek), ...Object.keys(jelszovegek)])) if (!jelek[k] || !jelszovegek[k] || jelek[k].length !== (jelszovegek[k].k || []).length || !oldalak.some(o => o.kulcs === k)) warn('signs and their words do not fit: ' + k);
@@ -278,6 +280,7 @@ for (const o of oldalak) { const oss = (osszefoglalok[o.kulcs] || []).map(plain)
 for (const x of szotar) kereso.push([lapNev(N, 'szotar'), '', `${x.olv || x.szo}${x.jp ? ' ' + x.jp : ''}`, 'sz-' + slug(x.olv || x.szo), `${x.szo}. ${plain(x.leiras)}`]);
 write('js/kereso-adat.js', `window.KERESO = ${JSON.stringify({ cim: Object.fromEntries(oldalak.map(o => [o.slug, [plain(o.cim), o.t.cim]])), r: kereso })};\n`);
 
+if (N.all) { const { regi, hianyzik, kezzel } = N.all; if (regi.length + hianyzik.length + kezzel.length) console.log(`${N.kod}: ${regi.length} pieces are older than the English, ${hianyzik.length} are not translated, ${kezzel.length} corrected by hand and not recorded. See: node eszkozok/forditas.mjs ${N.kod}`); }
 console.log(`${N.kod}: ${db + 1} pages, ${videok.length} videos, ${felirattal.size} with our subtitles, ${kereso.length} search entries`);
 if (problems.length) console.log(`${problems.length} problems:\n  ` + problems.join('\n  '));
 return problems.length;

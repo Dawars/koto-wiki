@@ -36,14 +36,13 @@ export function inline(s, ctx) {
 const em = (b, ctx) => { const t = ctx.term && !/\u0001/.test(b) ? ctx.term(b) : null; return t ? `<a class="szo" href="${t.href}" title="${esc(t.title)}"><em>${b}</em></a>` : `<em>${b}</em>`; };
 function link(label, u, ctx, mark) {
   const inner = { ...ctx, term: null };
-  if (u.startsWith('@')) {
-    const a = ctx.url(+u.slice(1)); if (!a) { ctx.warn('unknown address ' + u); return esc(label); }
+  if (/^@|^https?:/.test(u)) {      // a short code, or the whole address: contributors write whole ones
+    const a = u[0] === '@' ? ctx.url(+u.slice(1)) : u; if (!a) { ctx.warn('unknown address ' + u); return esc(label); }
     if (mark || (/^(?:P|W|B)(?:, .*)?$/.test(label) && !yt(a))) return markHtml(label, a, ctx);
     const y = yt(a);
     if (y) return `<a class="yt${ctx.blocked.has(y.id) ? ' csak' : ''}" href="${esc(a)}" data-v="${y.id}"${y.t ? ` data-t="${y.t}"` : ''} rel="noopener">${inline(label, inner)}</a>`;
     return `<a class="ki" href="${esc(a)}" rel="noopener">${inline(label, inner)}</a>`;
   }
-  if (/^https?:/.test(u)) return `<a class="ki" href="${esc(u)}" rel="noopener">${inline(label, inner)}</a>`;
   const h = ctx.page(u); if (!h) { ctx.warn('page link without target: ' + u); return inline(label, inner); }
   return mark ? `<a class="jel j-b" href="${esc(h)}">${esc(label)}</a>` : `<a href="${esc(h)}">${inline(label, inner)}</a>`;
 }

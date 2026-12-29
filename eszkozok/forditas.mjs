@@ -38,12 +38,12 @@ function regen(kod, fajl, nev, u) {
   if (!fajl || !/^pages|^videok/.test(fajl)) return null; const p = `nyelvek/${kod}/${fajl}`; let l; try { l = execFileSync('git', ['-C', R, 'log', '--format=%H', '-n', '200', '--', p], { encoding: 'utf8' }).split('\n').filter(Boolean); } catch { return null; }
   for (const c of l) { let t; try { t = execFileSync('git', ['-C', R, 'show', `${c}:${p}`], { encoding: 'utf8', maxBuffer: 1e8, stdio: ['ignore', 'pipe', 'ignore'] }); } catch { continue; } const s = (fajl.startsWith('pages') ? lapDarabok(t, fajl.slice(6, -3)) : tsvDarabok(t)).get(nev); if (s !== undefined && ujj(s) === u) return s; } return null;
 }
-// what changed between two texts, word by word: [{ volt, lett, elotte, utana }]
+// what changed between two texts, word by word; changes with less than five words between them, in one sentence, are one change, so that never half of a correction is put back: [{ volt, lett, elotte, utana }]
 export function elteres(a, b) {
   const A = a.split(/(\s+)/), B = b.split(/(\s+)/), n = A.length, m = B.length; if (n * m > 6e7) return [{ volt: a, lett: b, elotte: '', utana: '' }];
   const W = m + 1, t = new Uint16Array((n + 1) * W); for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--) t[i * W + j] = A[i] === B[j] ? t[(i + 1) * W + j + 1] + 1 : Math.max(t[(i + 1) * W + j], t[i * W + j + 1]);
   const ki = []; let i = 0, j = 0, d = null; const zar = () => { if (d) { d.i2 = i; d.j2 = j; ki.push(d); d = null; } };
-  while (i < n || j < m) { if (i < n && j < m && A[i] === B[j]) { let e = 0; while (i + e < n && j + e < m && A[i + e] === B[j + e]) e++; if (d && e < 4 && i + e < n && j + e < m) { i += e; j += e; continue; } zar(); i += e; j += e; } else { d ||= { i1: i, j1: j }; if (j >= m || (i < n && t[(i + 1) * W + j] >= t[i * W + j + 1])) i++; else j++; } } zar();
+  while (i < n || j < m) { if (i < n && j < m && A[i] === B[j]) { let e = 0; while (i + e < n && j + e < m && A[i + e] === B[j + e]) e++; if (d && e < 9 && i + e < n && j + e < m && !/[.!?|\n]/.test(A.slice(i, i + e).join(''))) { i += e; j += e; continue; } zar(); i += e; j += e; } else { d ||= { i1: i, j1: j }; if (j >= m || (i < n && t[(i + 1) * W + j] >= t[i * W + j + 1])) i++; else j++; } } zar();
   return ki.map(({ i1, i2, j1, j2 }) => ({ volt: A.slice(i1, i2).join('').trim(), lett: B.slice(j1, j2).join('').trim(), elotte: A.slice(Math.max(0, i1 - 8), i1).join('').trim(), utana: A.slice(i2, i2 + 8).join('').trim() })).filter(x => x.volt !== x.lett);
 }
 /** puts one recorded correction into a new text: { s, mi: 'there' | 'done' | 'lost' } */
@@ -64,7 +64,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   if (mit === 'allapot') { console.log(`${kod}: ${S.regi.length} pieces older than the English${rovid(S.regi)}\n${S.hianyzik.length} not translated yet${rovid(S.hianyzik)}\n${S.kezzel.length} corrected by hand and not recorded${rovid(S.kezzel)}\n${S.felesleg.length} no longer in English${rovid(S.felesleg)}\n${J0.helyben.length} recorded corrections and ${J0.mindenhol.length} rules for every page`); }
   else if (mit === 'alap') { for (const [k, { s }] of E) if (F.has(k)) A[k] = [ujj(s), ujj(F.get(k).s)]; ment(); console.log(Object.keys(A).length, 'pieces are up to date'); }
   else if (mit === 'javitas') {
-    let n = 0; for (const k of S.kezzel) { const u = regen(kod, F.get(k).fajl, k, A[k][1]); const l = u === null ? [{ volt: '', lett: F.get(k).s, elotte: '', utana: '', egesz: true }] : elteres(u, F.get(k).s); for (const x of l) { J0.helyben.push({ hol: k, ...x, miert: tobbi.join(' '), mikor: new Date().toISOString().slice(0, 10) }); n++; console.log(`${k}: “${x.volt.slice(0, 70)}” → “${x.lett.slice(0, 70)}”`); } A[k][1] = ujj(F.get(k).s); }
+    let n = 0; for (const k of S.kezzel) { const u = regen(kod, F.get(k).fajl, k, A[k][1]); const l = u === null ? [{ volt: '', lett: F.get(k).s, elotte: '', utana: '', egesz: true }] : elteres(u, F.get(k).s); for (const x of l) { J0.helyben.push({ hol: k, ...x, miert: tobbi.join(' '), mikor: new Date().toLocaleDateString('sv') }); n++; console.log(`${k}: “${x.volt.slice(0, 70)}” → “${x.lett.slice(0, 70)}”`); } A[k][1] = ujj(F.get(k).s); }
     jmentes(); ment(); console.log(n, 'corrections recorded'); }
   else if (mit === 'munka') {
     if (S.kezzel.length) { console.log(`First record the corrections made by hand: node eszkozok/forditas.mjs ${kod} javitas "why"`); process.exit(1); }
