@@ -146,7 +146,7 @@ ${js.map(j => `<script src="${j.endsWith('-adat.js') ? 'js/' : G + 'js/'}${j}${V
 <nav class="fomenu" aria-label="${esc(T.fej.temak)}">${nav}</nav>
 <a class="jelgomb" href="${lap('kotokotta')}"${o.kulcs === 'kotokotta' ? ' aria-current="page"' : ''}>${esc(T.fej.kottajelek)}</a>
 <a class="nagyito" href="${lap('kereses')}">${esc(T.fej.kereses)}</a>${valaszto}
-<details class="menu"><summary>${esc(T.fej.menu)}</summary><nav aria-label="${esc(T.fej.temakTelefon)}">${nav}<a href="${lap('kereses')}">${esc(T.fej.kereses)}</a></nav></details>
+<details class="menu"><summary>${esc(T.fej.menu)}</summary><nav aria-label="${esc(T.fej.temakTelefon)}">${nav}<a href="${lap('kereses')}">${esc(T.fej.kereses)}</a>${!tobb ? '' : `<p class="menunyelv"><span>${esc(T.oldal.nyelv)}</span>${mas.map(({ n, u }) => `<a href="${u}" lang="${n.kod}" hreflang="${n.kod}"${n === N ? ' aria-current="true"' : ''}>${esc(n.nev)}</a>`).join('')}</p>`}</nav></details>
 </div></header>
 ${body}
 <footer class="lab"><p>${T.lab.figyelem}</p>
