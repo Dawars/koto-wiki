@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 480" font-family="Hiragino Mincho ProN, Yu Mincho, Noto Serif CJK JP, serif"><rect width="660" height="480" fill="#fff"/>
+<text x="110" y="38" font-size="18" text-anchor="middle" fill="#b03020" font-family="Helvetica, Arial, sans-serif">A. Boxes</text>
+<text x="450" y="38" font-size="18" text-anchor="middle" fill="#b03020" font-family="Helvetica, Arial, sans-serif">B. Lines</text>
+<text x="280" y="38" font-size="15" text-anchor="middle" fill="#555" font-family="Helvetica, Arial, sans-serif">Length</text>
+<rect x="55" y="60" width="110" height="96" fill="none" stroke="#999"/>
+<line x1="55" y1="108.0" x2="125" y2="108.0" stroke="#bbb" stroke-width="1"/>
+<text x="280" y="113.0" font-size="16" text-anchor="middle" fill="#555" font-family="Helvetica, Arial, sans-serif">1 beat</text>
+<text x="110" y="80" font-size="22" text-anchor="middle" fill="#111">七</text>
+<text x="440" y="80" font-size="22" text-anchor="middle" fill="#111">七</text>
+<rect x="55" y="156" width="110" height="96" fill="none" stroke="#999"/>
+<line x1="55" y1="204.0" x2="125" y2="204.0" stroke="#bbb" stroke-width="1"/>
+<text x="280" y="209.0" font-size="16" text-anchor="middle" fill="#555" font-family="Helvetica, Arial, sans-serif">½ + ½</text>
+<text x="110" y="176" font-size="22" text-anchor="middle" fill="#111">八</text>
+<text x="110" y="224.0" font-size="22" text-anchor="middle" fill="#111">九</text>
+<text x="440" y="176" font-size="22" text-anchor="middle" fill="#111">八</text>
+<text x="440" y="224.0" font-size="22" text-anchor="middle" fill="#111">九</text>
+<line x1="462" y1="160" x2="462" y2="230.0" stroke="#111" stroke-width="2"/>
+<rect x="55" y="252" width="110" height="96" fill="none" stroke="#999"/>
+<line x1="55" y1="300.0" x2="125" y2="300.0" stroke="#bbb" stroke-width="1"/>
+<text x="280" y="305.0" font-size="16" text-anchor="middle" fill="#555" font-family="Helvetica, Arial, sans-serif">¾ + ¼</text>
+<text x="110" y="272" font-size="22" text-anchor="middle" fill="#111">十</text>
+<text x="110" y="344.0" font-size="22" text-anchor="middle" fill="#111">九</text>
+<text x="440" y="272" font-size="22" text-anchor="middle" fill="#111">十</text>
+<text x="440" y="344.0" font-size="22" text-anchor="middle" fill="#111">九</text>
+<text x="440" y="303.68" font-size="20" text-anchor="middle" fill="#111">・</text>
+<line x1="462" y1="256" x2="462" y2="348.0" stroke="#111" stroke-width="2"/>
+<line x1="467" y1="326.0" x2="467" y2="348.0" stroke="#111" stroke-width="2"/>
+<rect x="55" y="348" width="110" height="96" fill="none" stroke="#999"/>
+<line x1="55" y1="396.0" x2="125" y2="396.0" stroke="#bbb" stroke-width="1"/>
+<text x="280" y="401.0" font-size="16" text-anchor="middle" fill="#555" font-family="Helvetica, Arial, sans-serif">¼ + ¼ + ¼ + ¼</text>
+<text x="110" y="368" font-size="22" text-anchor="middle" fill="#111">八</text>
+<text x="110" y="392.0" font-size="22" text-anchor="middle" fill="#111">七</text>
+<text x="110" y="416.0" font-size="22" text-anchor="middle" fill="#111">六</text>
+<text x="110" y="440.0" font-size="22" text-anchor="middle" fill="#111">七</text>
+<text x="440" y="368" font-size="22" text-anchor="middle" fill="#111">八</text>
+<text x="440" y="392.0" font-size="22" text-anchor="middle" fill="#111">七</text>
+<text x="440" y="416.0" font-size="22" text-anchor="middle" fill="#111">六</text>
+<text x="440" y="440.0" font-size="22" text-anchor="middle" fill="#111">七</text>
+<line x1="462" y1="352" x2="462" y2="444.0" stroke="#111" stroke-width="2"/>
+<line x1="467" y1="352" x2="467" y2="444.0" stroke="#111" stroke-width="2"/>
+<line x1="55" y1="60" x2="165" y2="60" stroke="#111" stroke-width="3"/>
+<line x1="55" y1="444" x2="165" y2="444" stroke="#111" stroke-width="3"/>
+<line x1="395" y1="60" x2="505" y2="60" stroke="#111" stroke-width="3"/>
+<line x1="395" y1="444" x2="505" y2="444" stroke="#111" stroke-width="3"/>
+<line x1="395" y1="60" x2="395" y2="444" stroke="#999" stroke-width="1"/>
+<line x1="505" y1="60" x2="505" y2="444" stroke="#999" stroke-width="1"/>
+<text x="520" y="113.0" font-size="13" text-anchor="start" fill="#b03020" font-family="Helvetica, Arial, sans-serif">no line</text>
+<text x="520" y="209.0" font-size="13" text-anchor="start" fill="#b03020" font-family="Helvetica, Arial, sans-serif">one line</text>
+<text x="520" y="305.0" font-size="13" text-anchor="start" fill="#b03020" font-family="Helvetica, Arial, sans-serif">a dot, and a short</text>
+<text x="520" y="401.0" font-size="13" text-anchor="start" fill="#b03020" font-family="Helvetica, Arial, sans-serif">two lines</text>
+<text x="520" y="322.0" font-size="13" text-anchor="start" fill="#b03020" font-family="Helvetica, Arial, sans-serif">second line</text>
+</svg>

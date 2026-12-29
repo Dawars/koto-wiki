@@ -74,7 +74,7 @@ Ez a saját javaslatunk, tanárral érdemes ellenőriztetni:
 
 | Darab | Mi történik benne |
 |---|---|
-| Miyagi Michio, *Haru no umi* 春の海 | Hirajōshiban indul, de a 6. és a 斗 húr félhanggal magasabb, az 1. húr pedig egy oktávval a 6. alatt van. Később a 9. húr egy kétütéses szünetben félhanggal feljebb megy, majd szünet nélkül vissza [[W]](@437). A [nyomtatott kotta](fourteen-pieces.md#six-more-sheets) ugyanezt mutatja: fel a 3. oldal tetején, le a 4. oldal elején |
+| Miyagi Michio, *Haru no umi* 春の海 | Hirajōshiban indul, de a 6. és a 斗 húr félhanggal magasabb, az 1. húr pedig egy oktávval a 6. alatt van. Később a 9. húr egy kétütéses szünetben félhanggal feljebb megy, majd szünet nélkül vissza [[W]](@437). A [nyomtatott kotta](fourteen-pieces.md#six-more-pieces) ugyanezt mutatja: fel a 3. oldal tetején, le a 4. oldal elején |
 | Miyagi Michio, *Seoto* 瀬音 | Négy váltás gyors zenében, percenként 144 ütésnél [W, ugyanott]. Későbbre való |
 | Yamada Kengyō, *Aoi no ue* 葵の上 | Öt váltás 35 perc alatt [[W]](@374) |
 | Koyama Kiyoshige, *San Ju Sou* | Akár 50 húrlábmozdítás [W, ugyanott] |

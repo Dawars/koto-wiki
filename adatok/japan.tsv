@@ -1,0 +1,483 @@
+# Japanese names and terms with their characters. The build puts the characters beside a word at its FIRST place on every page (rule of the author's book, 28 December 2026:
+# Latin letters alone lose a part of the meaning). Characters that already stand beside the word in the text stay as they are. One mistake here is corrected here, for all pages and languages.
+# spellings (separated by |)	characters	kind	pages
+# kind: t = term, only in italics or if it has a long vowel; T = term, everywhere; m = piece, only in italics; n = name, everywhere
+# pages: the English addresses where it applies (or, with !, does not apply); empty = everywhere
+# ---- the instrument
+ji|kotoji	柱	t
+ryūkaku	竜角	T
+unkaku	雲角	T
+ryūtō	竜頭	T
+ryūbi	竜尾	T
+iso	磯	t
+tsume	爪	t
+kakuzume	角爪	t
+maruzume	丸爪	t
+tsumekawa	爪皮	t
+kiri	桐	t
+yutan	油単	t
+jūshichigen	十七絃	T
+nijūgen	二十絃	T
+bunka-goto	文化箏	T
+kotodoro	箏ドロ	t
+kinji	巾柱	t
+koji	小柱	t
+kokoji	小々柱	t
+aiai	アイアイ柱	t
+hibari	ひばり柱	t
+jibako	柱箱	t
+kurikō	刳甲	T
+namikō	並甲	T
+ayasugi	綾杉	t
+masame	柾目	t
+itame	板目	t
+tamamoku	玉杢	t
+kashiwaba	柏葉	t
+makurazuno	枕角	t
+inketsu	音穴	t
+ura-ana	裏穴	t
+nekoashi|neko-ashi	猫足	t
+mukade-ashi	蜈蚣足	t
+torii-dai	鳥居台	t
+rissōdai	立奏台	T
+kindai	琴台	t
+tenchi-gae	天地替え	t
+tenchi-jime	天地締め	t
+ara-ito-jime	新糸締め	t
+itodama	糸玉	t
+shigoki	しごき	t
+shime-bō	締め棒	T
+kuchimae	口前	t
+kuchimae-bukuro	口前袋	t
+shinza	芯座	t
+monme	匁	t
+Tetoron	テトロン	n
+ichigenkin	一絃琴	t
+sanshin	三線	T
+kokyū	胡弓	T
+shakuhachi	尺八	T	what-is-a-koto,traditions,second-koto,play-along,first-piece,glossary
+shamisen	三味線	T	what-is-a-koto,traditions,singing,schools,second-koto,okinawa,glossary
+sangen	三絃	t
+kutu	クトゥ	t
+wagon	和琴	t
+gakusō	楽箏	T
+# ---- right hand
+migite	右手	t
+awasezume	合わせ爪	T
+kakizume	掻き爪	T
+kakite	掻き手	T
+warizume	割り爪	T
+kakezume	掛け爪	T
+han-kake-zume	半かけ爪	T
+sukuizume	スクイ爪	T
+kororin	コロリン	T
+tote-tote	トテトテ	T
+hikiren	引き連	T
+nagashizume	流し爪	T
+uraren	裏連	T
+waren	輪連	T
+chirashizume	散らし爪	T
+surizume	すり爪	T
+namigaeshi	波返し	T
+uchizume	打ち爪	T
+haraizume	払い爪	T
+soe-yubi	添え指	T
+sori-yubi	反り指	T
+mukō-yubi	向こう指	T
+oyayubi	親指	t
+nakayubi	中指	t
+sārarin|sāra-rin	サーラリン	T
+kārarin|kāra-rin	カーラリン	T
+shizugaki	閑掻	t
+hayagaki	早掻	t
+kaeshizume	返し爪	t
+kozume	小爪	t
+musubute	結ぶ手	t
+nijūren	二重連	t
+# ---- left hand
+hidarite	左手	t
+oshide|oshi-de	押し手	T
+yowa-oshi	弱押し	T
+tsuyo-oshi	強押し	T
+han-oshi	半押し	T
+saikyō-oshi	最強押し	T
+nijū-oshi	二重押し	T
+ato-oshi	後押し	T
+oshi-hanashi	押し放し	T
+tsukiiro	突き色	T
+hikiiro	引き色	T
+yuriiro	揺り色	T
+kake-oshi	掛け押し	T
+oshi-awase	押し合わせ	T
+keshizume	消し爪	T
+ito-buri	糸振り	t
+# ---- tuning
+chōgen	調弦	T
+chōshi	調子	t
+hirajōshi|hira-jōshi	平調子	T
+kumoijōshi|kumoi-jōshi	雲井調子	T
+kumoi	雲井	t
+hon-kumoi	本雲井	T
+han-kumoi	半雲井	T
+kata-kumoi	片雲井	T
+nijū-kumoi	二重雲井	T
+nakazorajōshi|nakazora-jōshi	中空調子	T
+nakazora	中空	t
+han-nakazora	半中空	T
+nogijōshi|nogi-jōshi	乃木調子	T
+nogi	乃木	t
+gaku-jōshi|gakujōshi	楽調子	T
+kokin-jōshi|kokinjōshi	古今調子	T
+kokin	古今	t
+iwato	岩戸	t
+han-iwato	半岩戸	T
+kata-iwato	片岩戸	T
+akebono	曙	t
+miyako-bushi	都節	T
+rokuagari	六上り	t
+shiku-agari	四九上り	t
+honchōshi	本調子	T
+niagari	二上り	t
+sansagari	三下り	t
+ichikotsu	壱越	T
+hyōjō	平調	T
+sōjō	双調	T
+ōshiki	黄鐘	T
+banshiki	盤渉	T
+ritsu	律	t
+ryo	呂	t
+# ---- scores and singing
+gakufu	楽譜	t
+fuyomi	譜読み	t
+shōga	唱歌	t
+ten	テン	t	shoga,signs-in-koto-tab,glossary
+ton	トン	t	shoga,signs-in-koto-tab,glossary
+shan	シャン	t	shoga,signs-in-koto-tab,glossary
+umiji	産み字	t
+rinshō	輪唱	t
+# ---- music and history
+sōkyoku	箏曲	T
+jiuta	地歌	T
+jiuta-sōkyoku	地歌箏曲	T
+sankyoku	三曲	T
+gagaku	雅楽	T
+kumiuta	組歌	T
+danmono	段物	T
+dan	段	t
+dan-awase	段合せ	t
+tegotomono	手事物	T
+tegoto	手事	T
+maeuta	前唄	t
+atouta	後唄	t
+makura	マクラ	t	forms,traditions,classical-pieces
+chirashi	チラシ	t	forms,classical-pieces
+kaede	替手	t
+honte	本手	t
+jo-ha-kyū	序破急	T
+ki-shō-ten-ketsu	起承転結	T
+min'yō	民謡	T
+jōruri	浄瑠璃	T
+kengyō	検校	t
+kōtō	勾当	t
+uchi-deshi	内弟子	t
+keiko	稽古	t
+nusumeba ii	盗めばいい	t
+merihari	メリハリ	t
+rissō	立奏	T
+zasō	座奏	T
+Meiji shinkyoku	明治新曲	T
+Ikuta-ryū	生田流	T
+Yamada-ryū	山田流	T
+# ---- schools, houses, places
+Ikuta	生田	n
+Yamada	山田	n
+Tsukushi-goto	筑紫箏	n
+Seiha	正派	n
+Tōdō	当道	n
+Hokutokai	箏曲北斗会	n
+Okinawa	沖縄	n
+Ryukyu	琉球	n
+Akita	秋田	n
+Aizu	会津	n
+Fukuyama	福山	n
+Satsuma	薩摩	n
+Koizumi archive	小泉文夫記念資料室	n	sources,left-out,interviews,shoga
+# ---- people: history
+Yatsuhashi Kengyō	八橋検校	n
+Yatsuhashi	八橋	n
+yatsuhashi	八ツ橋	t	stories
+Ikuta Kengyō	生田検校	n
+Yamada Kengyō	山田検校	n
+Kitajima Kengyō	北島検校	n
+Mitsuzaki Kengyō	光崎検校	n
+Mitsuzaki	光崎検校	n
+Yoshizawa Kengyō	吉沢検校	n
+Yaezaki Kengyō	八重崎検校	n
+Tsuguyama Kengyō	継山検校	n
+Yasumura Kengyō	安村検校	n
+Kawarazaki Kengyō	河原崎検校	n
+Kurahashi Kengyō	倉橋検校	n
+Ichiura Kengyō	市浦検校	n
+Miyahara Kengyō	宮原検校	n
+Kenjun	賢順	n
+Hossui	法水	n
+Fujiwara no Moronaga	藤原師長	n
+Miyagi Michio	宮城道雄	n
+Miyagi Kiyoko	宮城喜代子	n
+Miyagi	宮城	n
+Nakanoshima Kin'ichi	中能島欣一	n
+Nakanoshima Shōsei	中能島松声	n
+Nakashima Utashito	中島雅楽之都	n
+Hisamoto Genchi	久本玄智	n
+Imai Keishō	今井慶松	n
+Yamase Shōin	山勢松韻	n
+Hagioka Shōin	萩岡松韻	n
+Koshino Eishō	越野栄松	n
+Tomiyama Seikin	富山清琴	n
+Tomizaki Shunshō	富崎春昇	n
+Kikuhara Kotoji	菊原琴治	n
+Kikuhara Hatsuko	菊原初子	n
+Kikuue Meikin	菊植明琴	n
+Yonekawa Kin'ō	米川琴翁	n
+Yonekawa Fumiko	米川文子	n
+Yonekawa Toshiko	米川敏子	n
+Yonekawa Teruju	米川暉寿	n
+Nosaka Sōju	野坂操寿	n
+Nosaka Keiko	野坂恵子	n
+Etō Kimio	衛藤公雄	n
+Etō Kōmei	衛藤幸明	n
+Abe Keiko	阿部桂子	n
+Fujii Kunie	藤井久仁江	n
+Fujii Bondai	藤井凡大	n
+Suzuki Koson	鈴木鼓村	n
+Yamada Shōkoku	山田松黒	n
+Yamakawa Enshō	山川園松	n
+Sakamoto Gorō	坂本五郎	n
+Koizumi Fumio	小泉文夫	n
+Taki Rentarō	瀧廉太郎	n
+# ---- people: composers and players of the 20th and 21st century
+Sawai Tadao	沢井忠夫	n
+Sawai Kazue	沢井一恵	n
+Sawai Hikaru	沢井比河流	n
+Sawai	沢井	n
+Miki Minoru	三木稔	n
+Miki	三木稔	n
+Yuize Shin'ichi	唯是震一	n
+Fujikura Dai	藤倉大	n
+Matsumura Teizō	松村禎三	n
+Takahashi Yūji	高橋悠治	n
+Yamamoto Hōzan	山本邦山	n
+Ifukube Akira	伊福部昭	n
+Sakamoto Ryūichi	坂本龍一	n
+Kineya Seihō	杵屋正邦	n
+Mizuno Toshihiko	水野利彦	n
+Satō Yoshihisa	佐藤義久	n
+Satō Hachirō	サトウハチロー	n
+Kondō Miyako	近藤宮子	n
+Nakada Yoshinao	中田喜直	n
+Okamoto Toshiaki	岡本敏明	n
+Hisaishi Joe	久石譲	n
+Kajiura Yuki	梶浦由記	n
+Noda Yōjirō	野田洋次郎	n
+Uematsu Nobuo	植松伸夫	n
+Hashimoto Migiwa	橋本みぎわ	n
+Kitasato Aya	北里綾	n
+Hirano Kenji	平野健次	n
+Tanabe Hisao	田辺尚雄	n
+Kubota Toshiko	久保田敏子	n
+Tanaka Takafumi	田中隆文	n
+Hōgaku Journal	邦楽ジャーナル	n
+Hasegawa Aiko	長谷川愛子	n
+Nakamura Hitomi	中村仁美	n
+Miura Motonori	三浦元則	n
+Takushi Keiko	澤岻京子	n
+Konno Reo	今野玲央	n
+Yagi Michiyo	八木美知依	n
+Ibukuro Kiyoshi	いぶくろ聖志	n
+Yoshinaga Mana	吉永真奈	n
+Arai Chie	新井智恵	n
+Watanabe Kasumi	渡邊香澄	n
+Ōkawa Yoshiaki	大川義秋	n
+Ōhira Terumi	大平光美	n
+Ōhira	大平光美	n
+Kojima Hisashi	小嶋久	n
+Komatsu Ami	小松亜未	n
+Kobayashi Mayuko	小林真由子	n
+Fukuda Yasuko	福田恭子	n
+Okimasa Kazushi	沖政一志	n
+Okimasa	沖政一志	n
+Kotomen	箏男	n
+Wagakki Band	和楽器バンド	n
+# ---- the teachers in the lesson videos, by the short names used here
+Hasegawa	長谷川慎	n
+Yoshizaki Katsuhiko	吉崎克彦	n
+Yoshizaki	吉崎克彦	n
+Ono	小野正志	n
+Reimei	麗明佑美香	n
+Iseki	井関一博	n
+Hitori-goto	ひとり箏	n
+Kajigano	梶ヶ野亜生	n
+Kirinone	桐の音楽院	n
+Obina	帯名久仁子	n
+Koto Laboratory	ことらぼ	n
+Shigenari	重成礼子	n
+Chūbu High	宙舞高校	n
+Yoshihara Sachiko	吉原佐知子	n
+Yoshihara	吉原佐知子	n
+Rena	礼奈	n
+Asami	阿佐美穂芽	n
+Kaneko Sayaka	金子さやか	n
+Kaneko	金子さやか	n	!restringing
+Nakai Tomoya	中井智弥	n
+Nakai	中井智弥	n
+Okkun	おっくん	n
+Shimamura	島村楽器	n
+Asuka	明日佳	n
+Motoi	元井美智子	n
+Fukuda	福田恭子	n
+Shōjinaga	小路永こずえ	n
+Suzuki Hajime	鈴木創	n
+Matsumoto Atsuko	松本敦子	n
+Matsumoto	松元宏樹	n
+Matsuoka	松岡由子	n
+Takahashi	高橋てるみ	n
+Kudo	工藤琴音	n
+Sohgakusha	箏楽舎	n
+Koto Sangen	箏三絃	n
+# ---- pieces
+Sakura|Sakura sakura|Sakura Sakura	さくら	m
+Rokudan no shirabe	六段の調	m
+Rokudan	六段	m
+Midare	乱	m
+Hachidan	八段	m
+Shichidan	七段	m
+Kudan	九段	m
+Godan-ginuta	五段砧	m
+Kumoi Rokudan	雲井六段	m
+Akikaze no kyoku	秋風の曲	m
+Chidori no kyoku	千鳥の曲	m
+Chidori	千鳥	m
+Haru no kyoku	春の曲	m
+Yachiyo-jishi	八千代獅子	m
+Yaegoromo	八重衣	m
+Yūgao	夕顔	m
+Kurokami	黒髪	m
+Aoi no ue	葵の上	m
+Sugomori	巣籠	m
+Zangetsu	残月	m
+Cha ondo	茶音頭	m
+Fuki	菜蕗	m
+Matsukaze	松風	m
+Karaginuta	唐砧	m
+Etenraku	越天楽	m
+Shukoshi	酒胡子	m
+Haru no umi	春の海	m
+Mizu no hentai	水の変態	m
+Seoto	瀬音	m
+Sakura hensōkyoku	さくら変奏曲	m
+Ochiba no odori	落葉の踊	m
+Haru no yo	春の夜	m
+Mushi no Musashino	虫の武蔵野	m
+Tegoto	手事	m
+Tori no yō ni	鳥のように	m
+Sanka	讃歌	m
+Gaku	楽	m
+Haru no hi	春の日	m
+Natsu no hi	夏の日	m
+Aki no hi	秋の日	m
+Fuyu no hi	冬の日	m
+Haru no hikari	春の光	m
+Hana ikada	花筏	m
+Taka	鷹	m
+Tennyo	天如	m
+Hyakkafu	百花譜	m
+Ryūseigun	龍星群	m
+Tenkyū	天泣	m
+Setsugekka ni yosete	雪月花によせて	m
+Meguri meguru	めぐりめぐる	m
+Zaneri	ザネリ	m
+Itoguruma	糸車	m
+Maritsuki	まりつき	m
+Shiki no hibi	四季の日々	m
+Sakura bukyoku	さくら舞曲	m
+Kisha-gokko	汽車ごっこ	m
+Kōjō no tsuki	荒城の月	m
+Furusato	ふるさと	m
+Aka tonbo	赤とんぼ	m
+Usagi	うさぎ	m
+Chūrippu	チューリップ	m
+Kaeru no gasshō	かえるの合唱	m
+Komori uta	こもりうた	m
+Suisha	すいしゃ	m
+Chiisai aki mitsuketa	ちいさい秋みつけた	m
+Hotaru no hikari	蛍の光	m
+Mushi no koe	虫のこえ	m
+Tetsudō shōka	鉄道唱歌	m
+Sōran bushi	ソーラン節	m
+Zui zui zukkorobashi	ずいずいずっころばし	m
+Kagome kagome	かごめかごめ	m
+Tōryanse	通りゃんせ	m
+Yūhi	夕日	m
+Homura	炎	m
+Gurenge	紅蓮華	m
+Sanpo	さんぽ	m
+Inochi no namae	いのちの名前	m
+Kono Oto Tomare!	この音とまれ!	m
+Kajadifū	かぎやで風	m
+Tinsagu nu hana	てぃんさぐぬ花	m
+Asadoya yunta	安里屋ユンタ	m
+Kanayō	加那よー	m
+Kokinshū	古今集	m
+Kin'yōshū	金葉集	m
+Rinzetsu	輪舌	m	traditions,classical-pieces
+Kokin-gumi	古今組	T
+Meiji	明治	n	traditions,forms,schools
+Edo	江戸	n	traditions,schools
+Hana hensōkyoku	花変想曲	m
+Kotori no uta	小鳥の歌	m
+Kumiuta-fū	組歌風	m
+Jōkei sanshō	情景三章	m
+Etenraku hensōkyoku	越天楽変奏曲	m
+Hanakage	花かげ	m
+Satogokoro	里ごころ	m
+Ajisai	あじさい	m
+Gajumaru	ガジュマル	m
+Roba-san	ロバサン	m
+Tenten temari	てんてまり	m
+Namioto	波音	m
+Gekka bijin	月下美人	m
+Kodemari	こ手鞠	m
+Natsu no arashi	夏の嵐	m
+Sasa no tsuyu	笹の露	m
+Shin Takasago	新高砂	m
+Shirabe sanshō	調べ三章	m
+Shiraume	白梅	m
+Ashitaka sekki	アシタカせっ記	m
+Abare	暴	m
+enka	演歌	t
+Nami	波	m	players-today
+Takabatake Ichirō	高畠一郎	n
+Hagiwara Seigin	萩原正吟	n
+Nagatani Yukiteru	長谷幸輝	n
+Kawase Satoko	川瀬里子	n
+Fukuda Eika	福田栄香	n
+Tominaga Keikin	富永敬琴	n
+Tsukushi Utako	筑紫歌都子	n
+Chikushi Katsuko	筑紫歌都子	n
+Ishigure Masayo	石榑雅代	n
+Aoki Reibo	青木鈴慕	n
+Tsuchi ningyō|Tsuchi Ningyō	つち人形	m
+kinuta	砧	t
+Sarashi-fū tegoto	さらし風手事	m
+Mittsu no asobi	三つの遊び	m
+Sandan no shirabe	三段の調	m
+Hototogisu no kyoku	時鳥の曲	m
+fuene	笛音	t
+Kazoe-uta hensōkyoku	数え唄変奏曲	m
+Rokudan sugagaki	六段菅撹	m
+tenugui	手拭い	t
+heike	平家	t	traditions
+kin no koto	琴の琴	t
+sō no koto	箏の琴	t
+Kamimu	上無	m
+Nara	奈良	m	stories

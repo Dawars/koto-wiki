@@ -3,15 +3,15 @@
 
 // areas: title, one line about it, address
 export const teruletek = {
-  ismerkedes: ['Getting to know it', 'What is a koto, what is it made of, and how does it sound?', 'getting-to-know'],
+  ismerkedes: ['Introduction', 'What is a koto, what is it made of, and how does it sound?', 'introduction'],
   tanulas: ['Learning', 'From the first note to Sakura and the stage, even without a teacher.', 'learning'],
   technikak: ['Techniques', 'Every movement on a page of its own: what the teachers say, what tends to go wrong, how to practise it.', 'techniques'],
   hangolas: ['Tuning', 'Tuning by ear and with a tuner, the traditional scales, and a tuning of your own.', 'tuning'],
-  hangszer: ['Care of the instrument', 'Bridges, strings, picks, storage, and what the koto is made of: the wood.', 'instrument'],
+  hangszer: ['Instrument care', 'Bridges, strings, picks, storage, and what the koto is made of: the wood.', 'instrument'],
   zene: ['Music, history, players', 'Traditions, schools, pieces, and what the recordings give away.', 'music'],
-  'komponalas-es-atirat': ['Arranging and composing', 'Film music, anime, pop and your own pieces on the koto: what sounds good, where to find scores, what is allowed.', 'arranging'],
+  'komponalas-es-atirat': ['Arranging, composing', 'Film music, anime, pop and your own pieces on the koto: what sounds good, where to find scores, what is allowed.', 'arranging'],
   videok: ['Videos', 'More than thirteen hundred videos in a list you can filter, and where to begin.', 'videos'],
-  segedlet: ['Glossary and sources', 'Words, signs, doubts, and what was left out.', 'reference'],
+  segedlet: ['Reference', 'Words, signs, doubts, and what was left out.', 'reference'],
 };
 
 // groups of pages inside an area
