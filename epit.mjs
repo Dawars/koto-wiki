@@ -45,6 +45,7 @@ const lapNev = (n, k) => k === 'index' ? 'index' : cimOf(n, k)[1];
 
 rmSync(DOCS, { recursive: true, force: true }); mkdirSync(DOCS, { recursive: true });
 cpSync(join(ROOT, 'sablon'), DOCS, { recursive: true }); writeFileSync(join(DOCS, '.nojekyll'), '');
+writeFileSync(join(DOCS, 'CNAME'), new URL(CIM).hostname);      // without this file GitHub Pages lets go of the domain
 let hiba = 0; for (const n of NY) hiba += build(n);
 fooldal(); for (const E of Object.values(ESZKOZOK)) eszkozLapok(E);
 process.exitCode = hiba ? 1 : 0;
@@ -332,6 +333,6 @@ function fooldal() {
   // one language: go there at once. Several: the browser's language if we have it, otherwise the list
   const ugras = `<script>(function(){var k=${JSON.stringify(NY.map(n => n.kod))},l=k.length===1?k[0]:(navigator.languages||[navigator.language]).map(function(x){return x.slice(0,2)}).filter(function(x){return k.indexOf(x)>=0})[0];if(l)location.replace(l+'/index.html'+location.hash)})()</script>\n`;
   writeFileSync(join(DOCS, 'index.html'), keret('Koto-wiki', `<h1>Koto-wiki</h1>\n<ul>\n${lista}\n</ul>`, elonezet(e, { cim: e.T.oldal.cim, leiras: e.T.oldal.leiras }) + (NY.length === 1 ? `<meta http-equiv="refresh" content="0; url=${e.kod}/index.html">\n` : '') + ugras));
-  // GitHub shows this page at any depth, so its links are worked out from the address: the first part is the name of the repository
-  writeFileSync(join(DOCS, '404.html'), keret('404 – Koto-wiki', `<h1>404</h1>\n<p>${NY.map(n => `<a class="k" data-k="${n.kod}" href="${CIM}${n.kod}/" lang="${n.kod}">${esc(n.T.oldal.cim)}</a>`).join('<br>')}</p>\n<script>(function(){var m=/\\/(${Object.values(ESZKOZOK).map(E => E.rovid).join('|')})[\\/.]*$/i.exec(location.pathname);if(m)location.replace('/'+location.pathname.split('/')[1]+'/'+m[1].toLowerCase()+location.hash)})();document.querySelectorAll('.k').forEach(function(a){a.href='/'+location.pathname.split('/')[1]+'/'+a.dataset.k+'/index.html'})</script>`));
+  // GitHub shows this page at any depth, so its links are worked out from the address: the site stands at the top of its domain, or under /koto-wiki/ (szolgal.mjs)
+  writeFileSync(join(DOCS, '404.html'), keret('404 – Koto-wiki', `<h1>404</h1>\n<p>${NY.map(n => `<a class="k" data-k="${n.kod}" href="${CIM}${n.kod}/" lang="${n.kod}">${esc(n.T.oldal.cim)}</a>`).join('<br>')}</p>\n<script>(function(){var t=/^\\/koto-wiki\\//.test(location.pathname)?'/koto-wiki/':'/',m=/\\/(${Object.values(ESZKOZOK).map(E => E.rovid).join('|')})[\\/.]*$/i.exec(location.pathname);if(m&&location.pathname!==t+m[1].toLowerCase())location.replace(t+m[1].toLowerCase()+location.hash);document.querySelectorAll('.k').forEach(function(a){a.href=t+a.dataset.k+'/index.html'})})()</script>`));
 }

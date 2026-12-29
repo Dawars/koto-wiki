@@ -9,7 +9,7 @@
 </head>
 <body>
 <h1>404</h1>
-<p><a class="k" data-k="hu" href="https://dawars.me/koto-wiki/hu/" lang="hu">Koto-wiki: a japán koto magyarul</a></p>
-<script>(function(){var m=/\/(tuner|rhythm)[\/.]*$/i.exec(location.pathname);if(m)location.replace('/'+location.pathname.split('/')[1]+'/'+m[1].toLowerCase()+location.hash)})();document.querySelectorAll('.k').forEach(function(a){a.href='/'+location.pathname.split('/')[1]+'/'+a.dataset.k+'/index.html'})</script>
+<p><a class="k" data-k="hu" href="https://koto-wiki.org/hu/" lang="hu">Koto-wiki: a japán koto magyarul</a></p>
+<script>(function(){var t=/^\/koto-wiki\//.test(location.pathname)?'/koto-wiki/':'/',m=/\/(tuner|rhythm)[\/.]*$/i.exec(location.pathname);if(m&&location.pathname!==t+m[1].toLowerCase())location.replace(t+m[1].toLowerCase()+location.hash);document.querySelectorAll('.k').forEach(function(a){a.href=t+a.dataset.k+'/index.html'})})()</script>
 </body>
 </html>

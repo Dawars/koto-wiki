@@ -1,6 +1,6 @@
 # Koto-wiki
 
-A website about the Japanese koto: techniques, tunings, history and more than a thousand videos. Plain HTML, CSS and JS with relative links, no outside fonts, no tracking. Each language has a folder of its own; for now there is one, Hungarian: **[dawars.me/koto-wiki/hu](https://dawars.me/koto-wiki/hu/)**.
+A website about the Japanese koto: techniques, tunings, history and more than a thousand videos. Plain HTML, CSS and JS with relative links, no outside fonts, no tracking. Each language has a folder of its own; for now there is one, Hungarian: **[koto-wiki.org/hu](https://koto-wiki.org/hu/)**.
 
 *An experiment: the Hungarian text is a machine translation of English notes, and nobody has checked it yet. The same is true of the subtitles under some of the videos.*
 
@@ -20,7 +20,7 @@ A website about the Japanese koto: techniques, tunings, history and more than a 
 
 ## The tuner
 
-`koto-wiki/tuner` is **printed in a book and coded into its QR code, so this address must never change**. It leads to the tuner in the visitor's language (Hungarian, English, German; English for everybody else) and remembers the language somebody chose. `tuner#koto` opens the koto side at once.
+`koto-wiki.org/tuner` is **printed in a book and coded into its QR code, so this address must never change**. It leads to the tuner in the visitor's language (Hungarian, English, German; English for everybody else) and remembers the language somebody chose. `tuner#koto` opens the koto side at once.
 
 - `eszkozok/hangolo.mjs` makes the panel and holds the ten tunings, `nyelvek/<code>/hangolo.mjs` the words and the names of the notes (H and B in Hungarian and German). A language with `hangolo: true` in `nyelvek.mjs` has the tuner online although the rest of its wiki is not.
 - `sablon/js/hangmagassag.js` is the ear, `sablon/js/hangolo.js` the page. Everything is worked out in the browser; nothing is recorded or sent.
