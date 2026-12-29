@@ -15,12 +15,17 @@
 <!-- teachers_pieces#17 -->
 ## Practice recordings without talking: *Haru no hi* and *Hana ikada*
 
-Both pieces are by Sawai Tadao. For each there is the full piece and one practice version for each koto part (labelled "for 1st koto" and "for 2nd koto"). None of them explains anything.
+The first two pieces are by Sawai Tadao. For each piece there is the full version and one practice version for each koto part (labelled "for 1st koto" and "for 2nd koto"). None of them explains anything.
 
 | Piece | Full piece | For 1st koto | For 2nd koto |
 |---|---|---|---|
 | *Haru no hi* 春の日 | [video](@1521) | [video](@1522) | [video](@1523) |
 | *Hana ikada* 花筏 | [video](@1524) | [video](@1525) | [video](@1526) |
+| *Mori e* 杜へ, by Iseki | [video](https://www.youtube.com/watch?v=0yB6n8eqCas) | [video](https://www.youtube.com/watch?v=sQrmMhMhBFk) | [video](https://www.youtube.com/watch?v=QcuuYlQTnIw) |
+
+*Mori e* is played a little slower than written, so that all levels can join in. Both kotos have the same tuning and the same level. The part you play is there too, very softly.
+
+**For a partner on shakuhachi or flute:** [Asami](https://www.youtube.com/channel/UC1rWThq_vDy34QriXb0AAfw) plays only the koto part of seven pieces, among them the whole of *Haru no umi*. The koto is usually tuned to A = 442, so tune the flute to the video.
 
 <!-- teachers_pieces#18 -->
 ### Play-alongs by Ibukuro

@@ -20,6 +20,7 @@
 | A mély „shan” az 1. és a 2. húron (かき手 *kakite*) kétféle mozdulattal szól: vagy leejted a kezed, vagy utána felemeled. Az 1–3. szakaszban leejted, a 4., 5. és 6. nagy részében felemeled, az 5. szakasz utolsó „shan”-jánál megint leejted. [V] | [Kudo, leejtés 0:06](@1247), [emelés 0:01](@1248), [emelés 0:07](@1249), [emelés 0:08](@1250), [leejtés 0:34](@1244) |
 | *Warizume* 割り爪, „sha-sha” (két szomszédos húr kétszer egymás után, két különböző ujjal): közben ne hajoljon hátra a hüvelykujjad. [V] | [Kudo 0:09](@1251), [újra 0:06](@1252) |
 | Halk, magányos hangok a figurák között: egyenként, gonddal játszd őket. [V] | [Kudo 1:52](@1253), [Kudo 0:23](@1254) |
+| A régi darabokban nincs 4/4 vagy 3/4: a lüktetés a frázisokból jön, és a *jo-ha-kyūval* együtt változik. Hogy ez hallható legyen, Asuka az 1. szakaszt úgy játssza, ahogy van, a többi alá pedig ütemet tesz. Kísérlet, nem hagyomány. [D] | [Asuka](https://www.youtube.com/watch?v=aCaVccA4cZk) |
 | Forma: szólódarab, ének nélkül. Minden szakasz 104 ütés, az első 4 ütéssel hosszabb. | [Iskolai videó 5:15](@1255) |
 | Együttesben is játszható: két kotóval és shakuhachival. | [Trió 2:48](@1256) |
 

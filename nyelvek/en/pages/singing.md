@@ -25,6 +25,10 @@
 
 **Performances in the same video:** [Chidori no kyoku, two kotos 0:42](@1370), [Hototogisu, koto and shamisen 14:42](@1371), [Yuya, koto and shamisen 49:21](@1372). No words or score on the screen in the frames looked at.
 
+**About 100 videos to practise with:** the channel [Koto Sangen](https://www.youtube.com/channel/UC0Vrd-E-wmkfaIA2xA3nRCg) plays and sings pieces of the Yamada school part by part, with the right hand close up. Start with the short [*Aki no nanakusa*](https://www.youtube.com/watch?v=yEW8FHisi_o) in *hirajōshi*.
+
+**If the song is too high for you,** tune lower. Players do this too: a trio plays *Saga no aki* a whole step down for the voice, and the shakuhachi player takes a longer flute [3:44](https://www.youtube.com/watch?v=eQBSnqCpkm0&t=224s), [20:04](https://www.youtube.com/watch?v=eQBSnqCpkm0&t=1204s) [T].
+
 <!-- teachers_pieces#13 -->
 ## Singing jiuta: the first five syllables of Kurokami 地歌の歌い方
 
@@ -34,6 +38,7 @@
 - The screen says that singing differs between schools and lines, and that *jiuta* singing is fixed strictly, down to small details. [V] [0:06](@1492)
 - Two views at once: whole player and face. Watch the mouth. [normal speed, about 0:24](@1493), [slow motion, about 0:54](@1494), [another take, whole first line, about 2:00](@1495)
 - One player's advice in English fits here: in old and new pieces alike the voice goes with the koto as an important part. The player then sings and plays. [Sawai Koto Berlin 0:00](@1496)
+- **The whole piece, with koto and shakuhachi:** [video](https://www.youtube.com/watch?v=2B53l9Hbk44&t=150s). The players say that the koto is rarely heard in it on stage, and that the calm is the hard part [11:40](https://www.youtube.com/watch?v=2B53l9Hbk44&t=700s) [T].
 
 <!-- teachers_pieces#16 -->
 ## The song Zaneri ザネリ on the koto

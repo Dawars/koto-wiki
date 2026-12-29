@@ -28,7 +28,7 @@ There is also a page of [court notation](@140) for *Shukoshi*: brush-written col
 2. **Kyushu, 16th century.** The monk Kenjun (賢順) is said to have made koto song into an art of its own, Tsukushi-goto (筑紫箏), linked to the temple Zendō-ji in Kurume [[W]](@3212). The dates are disputed (1534 to 1623, or 1547 to 1636), and the early life is mostly later tradition. From Kenjun's time the centre was the temple Shōjō-ji (正定寺, our reading [K]) in Saga, and samurai and scholars there kept the music alive. The last licensed player, Inoue Mina (井上ミナ), died in 1995 [[W]](@350).
 3. **Yatsuhashi Kengyō (八橋検校), 17th century.** A blind shamisen master who learned Tsukushi-goto in Edo from Kenjun's pupil Hossui (法水). Yatsuhashi is credited with *hirajōshi*, 13 song suites (組歌, *kumiuta*) and instrumental pieces in sections (段物, *danmono*) [[W]](@3213). Not all of this is certain: some of the suites may have been added by pupils or other schools [[W]](@3214), and some old texts give *Rokudan* to Yatsuhashi's pupil Kitajima [[W]](@3215). *Rokudan* is said to be first named in a book of 1755, 70 years after Yatsuhashi's death ([article](@3216), not re-checked in December 2026 because the site blocks automatic reading).
 4. **The blind musicians' guild.** The koto became the guild's profession. Its organisation was called Tōdō (当道), and *kengyō* (検校) is a rank in it [[W]](@3213).
-5. **Schools.** Ikuta (生田流) grew in the Kyoto and Osaka area, close to shamisen song. Yamada Kengyō (山田検校) founded Yamada (山田流) in Edo, drawing on *jōruri* storytelling, with more weight on the voice. Its song leads with the koto, and the shamisen follows [[W]](@3213), [[W]](@3217).
+5. **Schools.** Ikuta (生田流) grew in the Kyoto and Osaka area, close to shamisen song. Yamada Kengyō (山田検校) founded Yamada (山田流) in Edo, drawing on *jōruri* storytelling, with more weight on the voice. Its song leads with the koto, and the shamisen follows [[W]](@3213), [[W]](@3217). In the Meiji period songs about love and courtesans were found improper: words and titles were changed, and some pieces were dropped. Today the old words are sung again [[D]](https://www.youtube.com/watch?v=xfBgGqvV06E), [[D]](https://www.youtube.com/watch?v=8RI_SLpePAE).
 
 <!-- traditions#04 -->
 ## Regional schools on the mainland
@@ -36,7 +36,7 @@ There is also a page of [court notation](@140) for *Shukoshi*: brush-written col
 - **Tsugaru (Aomori):** the Ikuta school written 郁田流, brought to Hirosaki between about 1764 and 1788 by Sorotsu (曽呂都, our reading [K]), said to be a pupil of Ikuta Kengyō. It keeps 16 song suites and 9 *danmono*. Pieces with the same names as in Edo or Kyoto differ in content and playing, and some exist only there [[W]](@3227).
 - **Matsushiro (Nagano):** a Yatsuhashi line (八橋流) survives there. The national record of 1969 lists 16 pieces: 13 song suites and three more, among them *Kudan* and *Rinzetsu* [[W]](@3228). It isn't clear how the line got there, or if it is the old form or a changed one [[W]](@3221). The 57th regular concert is announced for 2 October 2027 [[W]](@3229).
 - **Nagoya, Kyoto, Osaka, Kyushu:** these differ mostly by teaching line rather than by place. Nagoya players kept the old habit of learning *heike* narration as well as koto [[W]](@3230); Kyushu leans on the shamisen, and players there rebuilt the instrument and its plectrum [[W]](@3231).
-- Sources and details: regional notes [J].
+- More about the regions, and about the koto abroad: [The koto around Japan, and beyond](regions.md).
 
 <!-- traditions#05 -->
 ## Players in the clips

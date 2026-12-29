@@ -3,6 +3,7 @@
 <!-- summary -->
 - The body is made of paulownia: light, stiff, and slow to fall silent.
 - The two lowest notes of a koto belong to its body: the air inside sounds at about 85 Hz, the wood at about 100 Hz.
+- The shorter the koto, the sooner its notes die away.
 - The sound holes are underneath, so what is below the koto matters too.
 
 <!-- instrument#02 -->
@@ -29,3 +30,18 @@ From Coaldrake's study of a real koto with a CT scan, a laser and an acoustic ca
 - **First it bends, then it twists.** At 100 Hz the whole koto bends like a plank, at about 185 to 195 Hz it twists. Higher up, patches of the top move by themselves.
 - **The top is very thick,** about 3 to 4 cm along the middle, against 8 mm on one Chinese guzheng. The back is only about 11 mm and gives off more of the high sound than the top.
 - **So the space underneath matters.** The sound holes face down, and part of the sound comes from there [our conclusion].
+
+<!-- instrument#08 -->
+## Shorter kotos
+
+A koto maker plays the same song on [three kotos](https://www.youtube.com/watch?v=K1ZNyPpRql4) of 182, 136 and 121 cm, with the same bridges and in the same key. We measured the sound [M]:
+
+| Length | The sound falls by | Share of the sound between 1000 and 3000 Hz |
+|---|---|---|
+| 182 cm, full size | about 23 dB a second | 46 % |
+| 136 cm | about 26 dB a second | 43 % |
+| 121 cm | about 28 dB a second | 40 % |
+
+So the shorter the koto, the sooner the notes die away, and the less bright they are. The differences are small. **This is one recording of three instruments,** and the player may have plucked a little differently each time, so take it as a hint.
+
+**What a maker does with this:** in [another video](https://www.youtube.com/watch?v=hSutTUktFFA) a 150 cm koto plays the tune, for its clear high notes, and a full-size koto with wooden bridges plays the softer chords [D].

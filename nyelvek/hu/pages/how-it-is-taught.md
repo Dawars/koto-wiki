@@ -3,6 +3,7 @@
 <!-- summary -->
 - A hagyományos órán tanár és tanítvány együtt játszik. Magyarázat alig van.
 - Előbb a hallás, aztán az olvasás: a kotta csak emlékeztet arra, amit már ismersz.
+- Egy zenészcsalád is elmondja, hogyan tanították, a háború előtt és azóta.
 - Egy kísérletben a húrokra vetített fények segítettek a kezdőknek, a gyakorlott játékosnak nem.
 
 <!-- learning#00 -->
@@ -83,3 +84,28 @@ Doi és Miyashita színes vonalakat és nyilakat vetített a húrokra: melyik h�
 - **Egy kilenc éve játszó kotósnak nem segített:** a szemével a fényeket követte, és így nem maradt figyelme arra, hogy megjegyezze a darabot.
 - **Nagyon kicsi kísérlet:** hat kezdő egy hétig, és egyetlen tapasztalt játékos, aki a tanulmány egyik szerzője volt. Vedd jelzésnek, ne bizonyítéknak.
 - **A jelzővonal 3 cm-re balra volt a *ryūkakutól* (a jobb oldali rögzített húrtartótól).** A tanulmány szerint a játékosok a *ryūkakutól* 2–4 cm-re pengetnek, és ez egybevág [Okimasa leckéjével](okimasa-and-kotomen.md#what-the-okimasa-lessons-teach) (2–3 cm).
+
+<!-- learning#09 -->
+## Ugyanaz a család, belülről
+
+Halliwell tanára, Fujii Kunie 藤井久仁江 Fujimoto Akiko 藤本昭子 édesanyja volt. Így [Fujimotótól](https://www.youtube.com/channel/UCpBbe1CoFWeSUzRDKVkVcbQ) magát a családot is hallhatjuk: Fujii Kuniét egy 2006-os beszélgetésben [T], Fujimotót a videók alatti szövegekben [D].
+
+**Fujii Kunie a háború előtti tanulásról:**
+
+- **Gyors fül.** Egy darab pár óra alatt megvolt. Az öreg mester, Tomizaki Shunshō 富崎春昇 azzal tréfált, hogy ez lopás [0:28](https://www.youtube.com/watch?v=iIrofDK3S_M&t=28s).
+- **Soha ne mondd, hogy „elfelejtettem”.** Semmi sem fáj jobban egy tanárnak. Mondd azt, hogy „még nem tanultam meg”: akkor senki sem kéri, hogy játszd el [1:52](https://www.youtube.com/watch?v=iIrofDK3S_M&t=112s), [2:48](https://www.youtube.com/watch?v=iIrofDK3S_M&t=168s).
+- **A lassúság nem szégyen.** A később híres nagyanyának, Abe Keikónak 阿部桂子 hónapok vagy évek kellettek egy darabhoz [3:16](https://www.youtube.com/watch?v=iIrofDK3S_M&t=196s).
+- **Tanárválasztás:** Abe elemózsiával járt nap mint nap koncertre, amíg meg nem találta a legjobbat, Kawase Satokót 川瀬里子 [4:12](https://www.youtube.com/watch?v=iIrofDK3S_M&t=252s), [4:40](https://www.youtube.com/watch?v=iIrofDK3S_M&t=280s).
+- **Újra elölről:** Abének már volt tanári engedélye Nagoyából. A kyushui stílushoz fel kellett törnie a régit, „mint a megkötött betont” [5:36](https://www.youtube.com/watch?v=iIrofDK3S_M&t=336s), [6:04](https://www.youtube.com/watch?v=iIrofDK3S_M&t=364s).
+- **Gyerek mint segéd:** Fujii hét-nyolc évesen Kawase felnőtt tanítványaival játszott együtt, újra meg újra, amíg a tanár elégedett nem lett [10:16](https://www.youtube.com/watch?v=iIrofDK3S_M&t=616s), [12:36](https://www.youtube.com/watch?v=iIrofDK3S_M&t=756s).
+- **Akkor természetes volt a türelem.** A mai tanítványok elszaladnának, mondja Fujii [13:04](https://www.youtube.com/watch?v=iIrofDK3S_M&t=784s).
+
+**Fujimoto arról, hogyan tanították őt:**
+
+- **A családnak sem járt kivétel.** A nagyanya kipirult arccal felállt, és elénekelte a sort úgy, ahogy kell [videó](https://www.youtube.com/watch?v=fvxaD_M8YuA).
+- **Egyszerre egy sor.** Némelyik dalban addig nem lehetett továbbmenni, amíg az első szó nem volt jó [videó](https://www.youtube.com/watch?v=gkOYLg3NTPw).
+- **Minden koncert kotta nélkül** [videó](https://www.youtube.com/watch?v=3klEOrEU-yk).
+- **A tanár halála után:** Fujimoto egy elveszett darabot csak a nagyanya felvételeiről tanult meg, éjjel-nappal [videó](https://www.youtube.com/watch?v=vVV00xlTVF0), másokat ugyanennek a vonalnak a játékosaitól [videó](https://www.youtube.com/watch?v=WfqU3dyN-qE).
+- **Továbbadni:** Fujimoto a 2026-os koncerteken fiatal zenészekkel játszik, akik többnyire modern zenét játszanak, és három évre tervez velük [videó](https://www.youtube.com/watch?v=O169xNCwzrU), [videó](https://www.youtube.com/watch?v=U8uJ8JLpuZE) [T].
+
+Amit a család az egyes darabokról mond, annak saját oldala van: [Régi énekes darabok](old-songs.md).

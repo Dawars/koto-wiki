@@ -54,9 +54,14 @@ Az ének idejét onnan tudjuk, hogy hol írt le szavakat a beszédfelismerő, ne
 
 **A *Godan-ginutáról* a leírás ezt mondja:** szerzője Mitsuzaki Kengyō, aki az *Akikaze no kyokut* is írta; duett egy magas és egy mély kotóra, a maga korában újdonság. A mély szólam a kelmesulykoló tőke (*kinuta*) kopogása, a magas az ősz színei. A nyitó dal a kor kurtizánjainak nevét (Yoshino, Takao, Toyama, Tokiwa) híres helyekkel kapcsolja össze. [honte](@1487), [kaede](@1489)
 
+***Midare* két kotóval és shakuhachival,** alul a fő szólam, fölötte a *Kumoi Midare*: [videó](https://www.youtube.com/watch?v=_sg-u6ZRz0g&t=175s). Előtte a játékosok elmondják, hogy a név a szakaszok egyenetlen ütésszámából jön [1:24](https://www.youtube.com/watch?v=_sg-u6ZRz0g&t=84s) [T].
+
 <!-- teachers_pieces#12 -->
 ## *Chidori no kyoku* 千鳥の曲: egy előadás és a tudnivalók
 
 - Yoshihara, koto és ének, 7:51, közeli és távoli képek, kotta és felirat nélkül [V]. [videó](@1491)
 - A leírás szerint: hangolása *kokin-jōshi*; szerzője Yoshizawa Kengyō, az Edo-kor végéről; a Meiji-korban terjedt el az egész országban; formája hangszeres bevezetés (*maebiki* 前弾), első dal, *tegoto*, második dal. Többnyire shakuhachival hallani, de **eredetileg a kokyū** (vonós lant) **volt a társa**. [D]
 - A szakaszok kezdete nem látszik. A beszédfelismerő kb. 1:03 és 3:30 között írt le énekelt szavakat.
+- **Hosszabb előadás, 13:55:** [Asuka](https://www.youtube.com/watch?v=vAomxUAe0S0), csak ének és koto, a kezek közelről.
+- **Két kotóval és shakuhachival:** az egész darab [4:30-tól](https://www.youtube.com/watch?v=TZ60fKWAvzw&t=270s). A két koto csak a *tegotóban* válik szét. Az énekekben ugyanazt játsszák, és a játékosok éppen attól idegesek, hogy ezt együtt tartsák [18:45](https://www.youtube.com/watch?v=TZ60fKWAvzw&t=1125s) [T].
+- **A két szólam külön, hogy hozzájátszhass:** [fő szólam](https://www.youtube.com/watch?v=nqPQxDtySbU) és [második szólam](https://www.youtube.com/watch?v=boaTHen44ik), a Yamada-iskolában. A másodikban olyan hangok is vannak, amelyek nincsenek a kottában [D].

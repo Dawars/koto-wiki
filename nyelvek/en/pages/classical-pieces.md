@@ -54,9 +54,14 @@ The singing times come from where the recognizer wrote words, not from listening
 
 **About *Godan-ginuta*, says the description:** by Mitsuzaki Kengyō, also composer of *Akikaze no kyoku*; a duet for a high and a low koto, new for its time. The low part is the beating of the fulling block (*kinuta*); the high part is the colours of autumn. The opening song joins the names of courtesans of the time (Yoshino, Takao, Toyama, Tokiwa) with famous places. [honte](@1487), [kaede](@1489)
 
+***Midare* with two kotos and shakuhachi,** the main part low and *Kumoi Midare* above it: [video](https://www.youtube.com/watch?v=_sg-u6ZRz0g&t=175s). Before it the players explain that the name comes from the uneven number of beats in its sections [1:24](https://www.youtube.com/watch?v=_sg-u6ZRz0g&t=84s) [T].
+
 <!-- teachers_pieces#12 -->
 ## Chidori no kyoku 千鳥の曲: one performance, with facts
 
 - Yoshihara, koto and voice, 7:51, close and wide views, no score, no captions [V]. [video](@1491)
 - The description says: tuning *kokin-jōshi*; by Yoshizawa Kengyō, end of the Edo period; spread through the country in the Meiji period; form = instrumental opening (maebiki 前弾), first song, *tegoto*, second song. Usually heard with shakuhachi, but **the original partner was the kokyū** (bowed lute). [D]
 - Section starts are not shown. The recognizer has words of a song between about 1:03 and 3:30.
+- **A longer performance, 13:55:** [Asuka](https://www.youtube.com/watch?v=vAomxUAe0S0), voice and koto alone, hands close up.
+- **With two kotos and shakuhachi:** the whole piece from [4:30](https://www.youtube.com/watch?v=TZ60fKWAvzw&t=270s). The two kotos part only in the *tegoto*. In the songs they play the same line, and keeping that together is what makes the players nervous [18:45](https://www.youtube.com/watch?v=TZ60fKWAvzw&t=1125s) [T].
+- **Each part alone, to play against:** [main part](https://www.youtube.com/watch?v=nqPQxDtySbU) and [second part](https://www.youtube.com/watch?v=boaTHen44ik), Yamada school. The second one has extra notes that are not in the score [D].

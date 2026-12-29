@@ -26,11 +26,11 @@ export async function darabok(kod) {
 }
 const J = (kod, f, alap) => { const p = join(R, 'nyelvek', kod, f); return existsSync(p) ? JSON.parse(readFileSync(p, 'utf8')) : alap; };
 const sorok = o => '{\n' + Object.entries(o).map(([k, v]) => `${JSON.stringify(k)}: ${JSON.stringify(v)}`).join(',\n') + '\n}\n';
-/** { regi, hianyzik, kezzel, felesleg }: names of pieces */
+/** names of pieces. regi: the English changed; hianyzik: no translation; kezzel: only the translation changed, so somebody corrected it; mindketto: both changed, so it is being translated, or a correction was not recorded in time */
 export async function allapot(kod) {
-  const E = await darabok(ELSO), F = await darabok(kod), A = J(kod, 'forditas.json', {}), v = { regi: [], hianyzik: [], kezzel: [], felesleg: [] };
-  for (const [k, { s }] of E) { const f = F.get(k), a = A[k]; if (!f) { if (!/^(cimek|felulet)\//.test(k)) v.hianyzik.push(k); continue; } if (!a || a[0] !== ujj(s)) v.regi.push(k); if (a && a[1] !== ujj(f.s)) v.kezzel.push(k); }
-  for (const k of F.keys()) if (!E.has(k) && !/^(cimek|felulet)\//.test(k)) v.felesleg.push(k);
+  const E = await darabok(ELSO), F = await darabok(kod), A = J(kod, 'forditas.json', {}), v = { regi: [], hianyzik: [], kezzel: [], mindketto: [], felesleg: [] };
+  for (const [k, { s }] of E) { const f = F.get(k), a = A[k]; if (!f) { if (!/^(cimek|felulet)\//.test(k)) v.hianyzik.push(k); continue; } const r = !a || a[0] !== ujj(s); if (r) v.regi.push(k); if (a && a[1] !== ujj(f.s)) (r ? v.mindketto : v.kezzel).push(k); }
+  for (const k of F.keys()) if (!E.has(k) && !/^(cimek|felulet|hangolo|ritmus)\b/.test(k)) v.felesleg.push(k);
   return { ...v, E, F, A };
 }
 // an older version of a piece, found in git by its fingerprint
@@ -61,13 +61,13 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const S = await allapot(kod), { E, F, A } = S, nyers = readFileSync, D = join(R, 'nyelvek', kod), J0 = J(kod, 'javitasok.json', { mindenhol: [], helyben: [] }), ment = () => writeFileSync(join(D, 'forditas.json'), sorok(Object.fromEntries(Object.entries(A).sort(([a], [b]) => a < b ? -1 : 1))));
   const lapja = k => (E.get(k) || F.get(k)).fajl.replace(/^pages\/|\.md$/g, ''), kell = k => !tobbi.length || tobbi.includes(lapja(k)), rovid = l => l.length ? `: ${[...new Set(l.map(lapja))].slice(0, 12).join(', ')}` : '';
   const jmentes = () => writeFileSync(join(D, 'javitasok.json'), JSON.stringify(J0, null, 1) + '\n');
-  if (mit === 'allapot') { console.log(`${kod}: ${S.regi.length} pieces older than the English${rovid(S.regi)}\n${S.hianyzik.length} not translated yet${rovid(S.hianyzik)}\n${S.kezzel.length} corrected by hand and not recorded${rovid(S.kezzel)}\n${S.felesleg.length} no longer in English${rovid(S.felesleg)}\n${J0.helyben.length} recorded corrections and ${J0.mindenhol.length} rules for every page`); }
+  if (mit === 'allapot') { console.log(`${kod}: ${S.regi.length} pieces older than the English${rovid(S.regi)}\n${S.hianyzik.length} not translated yet${rovid(S.hianyzik)}\n${S.kezzel.length} corrected by hand and not recorded${rovid(S.kezzel)}\n${S.mindketto.length} changed in both languages: being translated, or a correction not recorded yet${rovid(S.mindketto)}\n${S.felesleg.length} no longer in English${rovid(S.felesleg)}\n${J0.helyben.length} recorded corrections and ${J0.mindenhol.length} rules for every page`); }
   else if (mit === 'alap') { for (const [k, { s }] of E) if (F.has(k)) A[k] = [ujj(s), ujj(F.get(k).s)]; ment(); console.log(Object.keys(A).length, 'pieces are up to date'); }
   else if (mit === 'javitas') {
-    let n = 0; for (const k of S.kezzel) { const u = regen(kod, F.get(k).fajl, k, A[k][1]); const l = u === null ? [{ volt: '', lett: F.get(k).s, elotte: '', utana: '', egesz: true }] : elteres(u, F.get(k).s); for (const x of l) { J0.helyben.push({ hol: k, ...x, miert: tobbi.join(' '), mikor: new Date().toLocaleDateString('sv') }); n++; console.log(`${k}: “${x.volt.slice(0, 70)}” → “${x.lett.slice(0, 70)}”`); } A[k][1] = ujj(F.get(k).s); }
+    let n = 0; for (const k of [...S.kezzel, ...S.mindketto]) { const u = regen(kod, F.get(k).fajl, k, A[k][1]); const l = u === null ? [{ volt: '', lett: F.get(k).s, elotte: '', utana: '', egesz: true }] : elteres(u, F.get(k).s); for (const x of l) { J0.helyben.push({ hol: k, ...x, miert: tobbi.join(' '), mikor: new Date().toLocaleDateString('sv') }); n++; console.log(`${k}: “${x.volt.slice(0, 70)}” → “${x.lett.slice(0, 70)}”`); } A[k][1] = ujj(F.get(k).s); }
     jmentes(); ment(); console.log(n, 'corrections recorded'); }
   else if (mit === 'munka') {
-    if (S.kezzel.length) { console.log(`First record the corrections made by hand: node eszkozok/forditas.mjs ${kod} javitas "why"`); process.exit(1); }
+    if (S.kezzel.length + S.mindketto.length) { console.log(`First record the corrections made by hand: node eszkozok/forditas.mjs ${kod} javitas "why"`); process.exit(1); }
     let t = `# To translate into ${kod}\n\nChange only what the English change asks for, and leave the rest of the translation as it is. Keep markers, (@numbers), links and marks. Keep the corrections listed with a piece.\n\nRules for every page:\n${J0.mindenhol.map(x => `- never \`${x.nem}\`, always \`${x.hanem}\`. ${x.miert || ''}`).join('\n')}\n`, n = 0;
     for (const k of [...S.regi, ...S.hianyzik].filter(kell)) { n++; const e = E.get(k), f = F.get(k), o = A[k] && regen(ELSO, e.fajl, k, A[k][0]), j = J0.helyben.filter(x => x.hol === k); t += `\n\n---\n## ${k}  (nyelvek/${kod}/${(f || e).fajl})\n\n### English now\n${e.s}\n`; if (o) t += `\n### What changed in the English\n${elteres(o, e.s).map(x => `- “${x.volt}” → “${x.lett}”   (after: …${x.elotte.slice(-60)})`).join('\n')}\n`; t += f ? `\n### Translation so far\n${f.s}\n` : '\n### No translation yet\n'; if (j.length) t += `\n### Corrections to keep\n${j.map(x => `- “${x.volt}” → “${x.lett}”${x.miert ? `. ${x.miert}` : ''}`).join('\n')}\n`; }
     mkdirSync(join(R, 'munka'), { recursive: true }); writeFileSync(join(R, 'munka', `forditas-${kod}.md`), t); console.log(`${n} pieces in munka/forditas-${kod}.md`); }

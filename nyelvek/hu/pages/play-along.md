@@ -15,12 +15,17 @@
 <!-- teachers_pieces#17 -->
 ## Gyakorlófelvételek beszéd nélkül: *Haru no hi* és *Hana ikada*
 
-Mindkét darab szerzője Sawai Tadao. Mindkettőből van egy teljes felvétel, és mindkét kotószólamhoz egy-egy gyakorlóváltozat („az 1. kotónak” és „a 2. kotónak” felirattal). Magyarázat egyikben sincs.
+Az első két darab szerzője Sawai Tadao. Mindegyikből van egy teljes felvétel, és mindkét kotószólamhoz egy-egy gyakorlóváltozat („az 1. kotónak” és „a 2. kotónak” felirattal). Magyarázat egyikben sincs.
 
 | Darab | Teljes darab | Az 1. kotónak | A 2. kotónak |
 |---|---|---|---|
 | *Haru no hi* 春の日 | [videó](@1521) | [videó](@1522) | [videó](@1523) |
 | *Hana ikada* 花筏 | [videó](@1524) | [videó](@1525) | [videó](@1526) |
+| *Mori e* 杜へ, Iseki darabja | [videó](https://www.youtube.com/watch?v=0yB6n8eqCas) | [videó](https://www.youtube.com/watch?v=sQrmMhMhBFk) | [videó](https://www.youtube.com/watch?v=QcuuYlQTnIw) |
+
+A *Mori e* kicsit lassabban szól, mint ahogy le van írva, hogy minden szinten be lehessen szállni. A két koto hangolása és nehézsége egyforma. A te szólamod is ott van, nagyon halkan.
+
+**Ha shakuhachis vagy fuvolás társad van:** [Asami](https://www.youtube.com/channel/UC1rWThq_vDy34QriXb0AAfw) hét darabnak csak a kotószólamát játssza el, köztük a teljes *Haru no umit*. A koto többnyire A = 442-re van hangolva, a fuvolát ehhez igazítsátok.
 
 <!-- teachers_pieces#18 -->
 ### Ibukuro együttjátszós felvételei

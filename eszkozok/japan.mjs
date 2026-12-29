@@ -15,8 +15,8 @@ export function kanjik(html, cim) {
   const T = html.split(/(<[^>]*>)/); let s = ''; const db = [], v = [];      // db: one entry for every piece of text; v: the open elements
   for (let i = 0; i < T.length; i++) {
     if (i % 2) { const t = T[i]; if (/^<(td|th)\b/.test(t)) s += '\t'; else if (BLOKK.test(t)) s += '\n';
-      if (/^<\//.test(t)) v.pop(); else if (!URES.test(t) && t[1] !== '!') { const n = t.match(/^<([\w-]+)/)[1], sz = v[v.length - 1] || {}; v.push({ n, ki: sz.ki || KIHAGY.test(t), em: sz.em || n === 'em', yt: sz.yt || /^<a class="yt/.test(t), csupasz: sz.csupasz || /^(td|th|h[1-6]|summary|b)$/.test(n) }); if (v[v.length - 1].ki && !sz.ki) s += '\u0003'; } continue; }
-    const c = v[v.length - 1] || {}; if (!T[i]) continue; const szo = T[i].replace(/&(\w+|#\d+);/g, m => '\u0004'.repeat(m.length)); if (c.ki) { continue; } db.push({ i, a: s.length, z: s.length + szo.length, em: !!c.em, yt: !!c.yt, csupasz: !!c.csupasz }); s += szo;
+      if (/^<\//.test(t)) v.pop(); else if (!URES.test(t) && t[1] !== '!') { const n = t.match(/^<([\w-]+)/)[1], sz = v[v.length - 1] || {}; v.push({ n, ki: sz.ki || KIHAGY.test(t), em: sz.em || n === 'em', jp: /class="jp"/.test(t), yt: sz.yt || /^<a class="yt/.test(t), csupasz: sz.csupasz || /^(td|th|h[1-6]|summary|b)$/.test(n) }); if (v[v.length - 1].ki && !sz.ki) s += '\u0003'; } continue; }
+    const c = v[v.length - 1] || {}; if (!T[i]) continue; const szo = T[i].replace(/&(\w+|#\d+);/g, m => '\u0004'.repeat(m.length)); if (c.ki) { continue; } if (c.jp) s += '\u0005'; db.push({ i, a: s.length, z: s.length + szo.length, em: !!c.em, yt: !!c.yt, csupasz: !!c.csupasz }); s += szo;
   }
   const hol = p => db.find(d => p >= d.a && p < d.z), zarojelben = p => { let n = 0; for (let k = p - 1; k >= 0 && s[k] !== '\n' && s[k] !== '\t'; k--) { if (s[k] === ')') n--; else if (s[k] === '(' && ++n > 0) return true; } return false; };
   // every place of every word, the longer ones first; on a link to a video only the name of a piece counts, not the teacher
@@ -24,7 +24,8 @@ export function kanjik(html, cim) {
   for (const { e, r } of SZAVAK) { if (e.hol.length && e.hol.includes(cim) === e.nem) continue; for (const m of s.matchAll(r)) { const a = m.index, z = a + m[0].length; if (foglalt.some(([x, y]) => a < y && z > x)) continue; const d = hol(a); if (!d || d !== hol(z - 1)) continue; if ((e.f === 't' || e.f === 'm' || d.yt) && !d.em) continue; foglalt.push([a, z]); (elso.get(e) || elso.set(e, []).get(e)).push([a, z, d]); } }
   const be = [], vanMar = [], kozos = (x, y) => [...x].some(c => y.includes(c) && /[\u3400-\u9fff\u30a0-\u30ff\u3040-\u309f]/.test(c)), utan = new RegExp(`^(?:[’']s)?[”"\\]]?,?[ \\t]?[(（]?[ \\t]*(${RUN})`), elott = new RegExp(`(${RUN})[”"]?[,:]?[ \\t]?[(（]?[ \\t]*$`);
   for (const [e, h] of [...elso].map(([e, h]) => [e, h.sort((x, y) => x[0] - y[0])]).sort((x, y) => x[1][0][0] - y[1][0][0])) {
-    if (vanMar.some(j => j.includes(e.jp))) continue; const [a, z, d] = h[0]; vanMar.push(e.jp);
+    if (vanMar.some(j => j.includes(e.jp))) continue; const elso = h.find(([a]) => !/^[^\n]*\u0005/.test(s.slice(s.lastIndexOf('\n', a) + 1))); if (!elso) continue; const [a, z, d] = elso; vanMar.push(e.jp);
+    // (a title that has its characters already, \u0005, gets no more)
     const u = s.slice(z, z + 40).match(utan), l = s.slice(Math.max(0, a - 40), a).match(elott); if ((u && kozos(u[1], e.jp)) || (l && kozos(l[1], e.jp)) || s.slice(s.lastIndexOf('\n', a) + 1, (s.indexOf('\n', z) + 1 || s.length + 1) - 1).includes(e.jp)) continue;      // they are there, beside it or in the same line
     let p = z; const birt = s.slice(z).match(/^(?:\u0004{5}|[’'])s(?![A-Za-z])/); if (birt && z + birt[0].length <= d.z) p = z + birt[0].length;
     be.push([p, d, d.csupasz || zarojelben(a) || /^[^\S\n\t]*\(/.test(s.slice(p, p + 3)) ? ` ${e.jp}` : ` (${e.jp})`]);

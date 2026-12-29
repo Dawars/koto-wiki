@@ -3,6 +3,7 @@
 <!-- summary -->
 - In a traditional lesson, teacher and pupil play together. There is hardly any explanation.
 - Hearing first, then reading: the score only reminds you of what you already know.
+- One family of players also tells how it was taught, before the war and since.
 - In one experiment, lights projected onto the strings helped beginners but not an experienced player.
 
 <!-- learning#00 -->
@@ -83,3 +84,28 @@ Doi and Miyashita projected coloured lines and arrows onto the strings: which st
 - **For a player with nine years' experience it didn't help:** following the lights with the eyes left no room to memorise.
 - **Very small test:** six beginners for a week, one experienced player, who was an author of the paper. Take it as a hint, not as proof.
 - **The marker line was 3 cm left of the *ryūkaku*.** The paper says players pluck 2 to 4 cm from it, which fits [Okimasa's lesson](okimasa-and-kotomen.md#what-the-okimasa-lessons-teach) (2 to 3 cm).
+
+<!-- learning#09 -->
+## The same family, seen from inside
+
+Halliwell's teacher Fujii Kunie was the mother of [Fujimoto Akiko](https://www.youtube.com/channel/UCpBbe1CoFWeSUzRDKVkVcbQ). So we can also hear the family itself: Fujii Kunie in a talk of 2006 [T], and Fujimoto in the texts under the videos [D].
+
+**Fujii Kunie on learning before the war:**
+
+- **Fast ears.** A piece went in after a few lessons. The old master Tomizaki Shunshō joked that this was theft [0:28](https://www.youtube.com/watch?v=iIrofDK3S_M&t=28s).
+- **Never say "I have forgotten it".** Nothing hurts a teacher more. Say "I have not learned it yet": then nobody will ask you to play it [1:52](https://www.youtube.com/watch?v=iIrofDK3S_M&t=112s), [2:48](https://www.youtube.com/watch?v=iIrofDK3S_M&t=168s).
+- **Slow is no shame.** The grandmother Abe Keiko, later famous, needed months or years for a piece [3:16](https://www.youtube.com/watch?v=iIrofDK3S_M&t=196s).
+- **Choosing a teacher:** Abe went to concerts day after day with a lunch box until she had found the best one, Kawase Satoko [4:12](https://www.youtube.com/watch?v=iIrofDK3S_M&t=252s), [4:40](https://www.youtube.com/watch?v=iIrofDK3S_M&t=280s).
+- **Learning again from zero:** Abe already had a teacher's licence from Nagoya. To learn the Kyushu style Abe had to break up the old one "like finished concrete" [5:36](https://www.youtube.com/watch?v=iIrofDK3S_M&t=336s), [6:04](https://www.youtube.com/watch?v=iIrofDK3S_M&t=364s).
+- **A child as assistant:** at seven or eight, Fujii played along with Kawase's adult pupils, again and again, until the teacher was content [10:16](https://www.youtube.com/watch?v=iIrofDK3S_M&t=616s), [12:36](https://www.youtube.com/watch?v=iIrofDK3S_M&t=756s).
+- **Patience was normal then.** Today pupils would run away, says Fujii [13:04](https://www.youtube.com/watch?v=iIrofDK3S_M&t=784s).
+
+**Fujimoto on being taught by them:**
+
+- **No exceptions for family.** The grandmother stood up, red in the face, and sang the line the way it should be [video](https://www.youtube.com/watch?v=fvxaD_M8YuA).
+- **One line at a time.** With some songs a pupil could not go on before the first word was right [video](https://www.youtube.com/watch?v=gkOYLg3NTPw).
+- **All concerts by heart** [video](https://www.youtube.com/watch?v=3klEOrEU-yk).
+- **After a teacher's death:** Fujimoto learned one lost piece from the grandmother's recordings alone, day and night [video](https://www.youtube.com/watch?v=vVV00xlTVF0), and others from players of the same line [video](https://www.youtube.com/watch?v=WfqU3dyN-qE).
+- **Passing it on:** in the concerts of 2026 Fujimoto plays with young musicians who mostly play modern music, and has planned three years with them [video](https://www.youtube.com/watch?v=O169xNCwzrU), [video](https://www.youtube.com/watch?v=U8uJ8JLpuZE) [T].
+
+What the family says about single pieces is on a page of its own: [Old pieces with song](old-songs.md).

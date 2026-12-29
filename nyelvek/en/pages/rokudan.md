@@ -20,6 +20,7 @@
 | The low "shan" on 1 and 2 (かき手 kaki-te) has two movements: let the hand drop down, or lift it up afterwards. Sections 1 to 3 drop; much of 4, 5 and 6 lifts; the last one of section 5 drops again. [V] | [Kudo, drop 0:06](@1247), [lift 0:01](@1248), [lift 0:07](@1249), [lift 0:08](@1250), [drop 0:34](@1244) |
 | Split scratch "sha-sha" (割り爪 wari-zume): do not let the thumb bend back. [V] | [Kudo 0:09](@1251), [again 0:06](@1252) |
 | Quiet single notes between the figures: play them one by one, with care. [V] | [Kudo 1:52](@1253), [Kudo 0:23](@1254) |
+| The old pieces have no 4/4 or 3/4; the pulse comes out of the phrases and changes with *jo-ha-kyū*. To make that audible, Asuka plays section 1 as it is and lays a beat under the rest. An experiment, not a tradition. [D] | [Asuka](https://www.youtube.com/watch?v=aCaVccA4cZk) |
 | Form: a solo without singing. Each section has 104 beats; the first has 4 more. | [School video 5:15](@1255) |
 | It can also be played together: two kotos and shakuhachi. | [Trio 2:48](@1256) |
 

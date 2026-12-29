@@ -3,6 +3,7 @@
 <!-- summary -->
 - A test paulowniából készül: könnyű, merev, és sokáig zeng.
 - A koto két legmélyebb hangja a testéé: a belsejében lévő levegőé kb. 85 Hz-en, a fáé kb. 100 Hz-en szól.
+- Minél rövidebb a koto, annál hamarabb elhal a hangja.
 - A hangnyílások alul vannak, ezért az is számít, mi van a koto alatt.
 
 <!-- instrument#02 -->
@@ -29,3 +30,18 @@ Coaldrake egy valódi kotót vizsgált CT-vel, lézerrel és akusztikus kameráv
 - **Először hajlik, aztán csavarodik.** 100 Hz-en az egész koto úgy hajlik, mint egy palló, kb. 185–195 Hz-en csavarodik. Feljebb a tetőlap egyes foltjai külön mozognak.
 - **A tetőlap nagyon vastag,** középen végig kb. 3–4 cm, míg egy kínai *guzhengen* 8 mm-t mértek. A hátlap csak kb. 11 mm, és több magas hangot sugároz, mint a tetőlap.
 - **Ezért számít a koto alatti tér.** A hangnyílások lefelé néznek, és a hang egy része onnan jön [saját következtetés].
+
+<!-- instrument#08 -->
+## Rövidebb kotók
+
+Egy kotokészítő ugyanazt a dalt játssza el [három kotón](https://www.youtube.com/watch?v=K1ZNyPpRql4): 182, 136 és 121 cm hosszún, ugyanazokkal a húrlábakkal és ugyanabban a hangnemben. A hangjukat megmértük [M]:
+
+| Hossz | Ennyivel halkul a hang | Ennyi jut a hangból 1000 és 3000 Hz közé |
+|---|---|---|
+| 182 cm, teljes méret | másodpercenként kb. 23 dB | 46% |
+| 136 cm | kb. 26 dB | 43% |
+| 121 cm | kb. 28 dB | 40% |
+
+Vagyis minél rövidebb a koto, annál hamarabb elhal a hang, és annál kevésbé fényes. A különbségek kicsik. **Ez három hangszer egyetlen felvétele,** és a játékos talán minden alkalommal egy kicsit másképp pengetett, ezért csak jelzésnek vedd.
+
+**Mire használja ezt egy készítő?** Egy [másik videóban](https://www.youtube.com/watch?v=hSutTUktFFA) 150 cm-es koto játssza a dallamot, mert magasan tisztán szól, a lágyabb akkordokat pedig egy teljes méretű, fa húrlábakkal [D].

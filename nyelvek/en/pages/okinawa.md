@@ -16,6 +16,16 @@
 - It has been a protected prefectural art since 1972, and in 2016 the ten old pieces were also put on a national list of arts to be recorded [[W]](@3223). In August 2024 twenty holders were added, making 87. One of them is Takushi Keiko (澤岻京子), very probably the player in our clips [[W]](@3225).
 - Some pages say the koto first reached Japan through Ryukyu, for example a [players' site](@3226). It gives no evidence, and that contradicts the history above.
 
+<!-- regional#08 -->
+## The instrument, the picks and the players
+
+- **The koto itself comes from the mainland.** Nobody makes kotos on Okinawa. Most players use the size of the Yamada school, about 180 cm, some that of the Ikuta school, about 191 cm [[W]](https://ryukatsutyu.ryukyucp.com/kotonote03/).
+- **Three things make the sound different:** oval picks without corners, strings that are less tight (17 or 17.5), and the tunings [W, same].
+- **The ten old pieces:** seven without song, called *sugagachi*, and three songs, *Sendō-bushi*, *Tsushima-bushi* and *Genji-bushi* [[W]](https://note.com/shigetaka_takada/n/n840cbd3fa039). (From this essay we take only the list.)
+- **Singing came into the scores late.** Until the 1960s koto lessons hardly taught the song. Then newspaper competitions asked koto players to sing alone, and since 1974 the tune stands in the koto scores [[W]](https://ryukatsutyu.ryukyucp.com/sokyokunote03/).
+- **Fewer players.** The two largest associations had nearly 5,000 members at their peak and about 1,600 in 2016 [[W]](https://ryukyushimpo.jp/editorial/entry-318098.html).
+- **A day of its own:** 10 September is Koto Day, *kutu nu hī*, since 2001. In 2017 about 300 players came together for it [[W]](https://ryukyushimpo.jp/news/entry-573192.html).
+
 <!-- techniques#12 -->
 ## Its techniques
 

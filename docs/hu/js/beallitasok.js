@@ -3,7 +3,7 @@ window.KOTO = {
  "feliratok": true,
  "nyelv": "hu",
  "nyelvnev": "Magyar",
- "v": "e669d29e",
+ "v": "7aa3e75f",
  "hangv": "4ccbfe96",
  "feliratosak": [
   "1bZ8uiHknHI",
@@ -323,7 +323,9 @@ window.KOTO = {
  ],
  "tiltott": [
   "V8iYERKeafQ",
-  "1C2PpD3c5-E"
+  "1C2PpD3c5-E",
+  "K1ZNyPpRql4",
+  "hSutTUktFFA"
  ],
  "t": {
   "feliratBe": "Felirat: be",

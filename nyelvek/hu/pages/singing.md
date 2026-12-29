@@ -25,6 +25,10 @@
 
 **Előadások ugyanebben a videóban:** [*Chidori no kyoku*, két koto 0:42](@1370), [*Hototogisu*, koto és shamisen 14:42](@1371), [*Yuya*, koto és shamisen 49:21](@1372). Az általunk megnézett képkockákon se szöveg, se kotta nem látszik a képernyőn.
 
+**Kb. 100 videó gyakorláshoz:** a [Koto Sangen](https://www.youtube.com/channel/UC0Vrd-E-wmkfaIA2xA3nRCg) 箏三絃 csatornán a Yamada-iskola darabjai szólnak énekkel, szólamonként, a jobb kézzel közelről. Kezdd a rövid [*Aki no nanakusával*](https://www.youtube.com/watch?v=yEW8FHisi_o) 秋の七草, *hirajōshiban*.
+
+**Ha túl magas neked az ének,** hangolj mélyebbre. A játékosok is ezt teszik: egy trió az ének miatt egész hanggal mélyebben játssza a *Saga no akit* 嵯峨の秋, és a shakuhachis hosszabb fuvolát vesz elő [3:44](https://www.youtube.com/watch?v=eQBSnqCpkm0&t=224s), [20:04](https://www.youtube.com/watch?v=eQBSnqCpkm0&t=1204s) [T].
+
 <!-- teachers_pieces#13 -->
 ## *Jiuta*-ének: a *Kurokami* első öt szótagja 地歌の歌い方
 
@@ -34,6 +38,7 @@
 - A képernyőn az áll, hogy az ének iskolánként és tanítási vonalanként különbözik, és hogy a *jiuta* éneklése szigorúan rögzített, az apró részletekig. [V] [0:06](@1492)
 - Egyszerre két kép látszik: az egész játékos és az arca. A száját figyeld. [rendes sebességgel, kb. 0:24](@1493), [lassítva, kb. 0:54](@1494), [másik felvétel, az egész első sor, kb. 2:00](@1495)
 - Ide illik egy játékos angol nyelvű tanácsa: régi és új darabokban egyaránt fontos rész a kotóval együtt haladó énekhang. A játékos utána énekel és játszik. [Sawai Koto Berlin 0:00](@1496)
+- **Az egész darab, kotóval és shakuhachival:** [videó](https://www.youtube.com/watch?v=2B53l9Hbk44&t=150s). A játékosok szerint színpadon ritkán hallani kotóval, és a nyugalma a nehéz [11:40](https://www.youtube.com/watch?v=2B53l9Hbk44&t=700s) [T].
 
 <!-- teachers_pieces#16 -->
 ## A *Zaneri* ザネリ című dal kotón

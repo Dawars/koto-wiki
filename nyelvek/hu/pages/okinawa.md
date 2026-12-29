@@ -16,6 +16,16 @@
 - 1972 óta védett prefekturális művészet, és 2016-ban a tíz régi darab felkerült a rögzítendő művészetek országos listájára is [[W]](@3223). 2024 augusztusában húsz új hagyományőrzőt vettek fel, így 87-en vannak. Egyikük Takushi Keiko (澤岻京子), nagyon valószínűleg a mi felvételeink játékosa [[W]](@3225).
 - Néhány oldal szerint a koto először Ryukyun keresztül jutott el Japánba, ilyen például egy [játékosok által készített honlap](@3226). Bizonyítékot nem ad, és ez ellentmond a fenti történetnek.
 
+<!-- regional#08 -->
+## A hangszer, a pengetők és a játékosok
+
+- **Maga a koto a főszigetekről jön.** Okinawán senki sem készít kotót. A legtöbben a Yamada-iskola méretét használják (kb. 180 cm), néhányan az Ikutáét (kb. 191 cm) [[W]](https://ryukatsutyu.ryukyucp.com/kotonote03/).
+- **Három dologtól szól másképp:** ovális pengetők sarok nélkül, kevésbé feszes húrok (17 vagy 17,5), és a hangolások [W, ugyanott].
+- **A tíz régi darab:** hét ének nélküli, ezek neve *sugagachi* 菅攪, és három dal, a *Sendō-bushi* 船頭節, a *Tsushima-bushi* 対馬節 és a *Genji-bushi* 源氏節 [[W]](https://note.com/shigetaka_takada/n/n840cbd3fa039). (Ebből az esszéből csak a listát vesszük át.)
+- **Az ének későn került a kottába.** Az 1960-as évekig a kotoórákon alig tanították az éneket. Aztán újságok versenyei kérték, hogy a kotós egyedül énekeljen, és 1974 óta a dallam is ott áll a kotokottában [[W]](https://ryukatsutyu.ryukyucp.com/sokyokunote03/).
+- **Kevesebb a játékos.** A két legnagyobb egyesületnek fénykorában majdnem 5000 tagja volt, 2016-ban kb. 1600 [[W]](https://ryukyushimpo.jp/editorial/entry-318098.html).
+- **Saját napja is van:** szeptember 10. a koto napja, *kutu nu hī*, 2001 óta. 2017-ben kb. 300 játékos jött össze ilyenkor [[W]](https://ryukyushimpo.jp/news/entry-573192.html).
+
 <!-- techniques#12 -->
 ## Technikái
 
