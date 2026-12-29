@@ -1,0 +1,11 @@
+{
+ "mindenhol": [
+  { "nem": "\\b([Ss])zamiszen", "hanem": "$1hamisen", "miert": "Japanese words always in Hepburn, never in Hungarian spelling (the site's owner, December 2026)." },
+  { "nem": "\\b([Ss])akuhacsi", "hanem": "$1hakuhachi", "miert": "the same" },
+  { "nem": "\\bKiotó", "hanem": "Kyoto", "miert": "the same" },
+  { "nem": "\\bOszaka", "hanem": "Osaka", "miert": "the same" },
+  { "nem": "\\b([Oo])kinava", "hanem": "$1kinawa", "miert": "the same" },
+  { "nem": "\\bKjúsú", "hanem": "Kyushu", "miert": "the same" }
+ ],
+ "helyben": []
+}
