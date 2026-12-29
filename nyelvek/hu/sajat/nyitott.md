@@ -1,1 +1,0 @@
-Ezek a kérdések a leckék gépi leiratából maradtak nyitva: rosszul felismert szavak, bizonytalan nevek, félreérthető mozdulatok. Aki tud japánul és ismeri a kotót, az itt segíthet a legtöbbet. A linkek a kérdéses pillanathoz visznek.

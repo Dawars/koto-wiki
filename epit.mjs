@@ -8,7 +8,8 @@ import { createHash } from 'node:crypto';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { block, inline, plain, slug, fold, esc, yt, nyelv } from './eszkozok/md.mjs';
-import { teruletek as TERV, ures, kimarad } from './terv.mjs';
+import { teruletek as TERV } from './terv.mjs';
+import { olvas, lista, horgonyok } from './eszkozok/lapok.mjs';
 import { nyelvek, CIM } from './nyelvek.mjs';
 import { videolista, CSATORNANEV } from './eszkozok/videolista.mjs';
 import { kotoRajz } from './eszkozok/rajz.mjs';
@@ -24,11 +25,18 @@ const files = d => readdirSync(d, { withFileTypes: true }).filter(e => e.name[0]
 const BELYEG = (() => { const h = createHash('sha1'); for (const f of [join(ROOT, 'epit.mjs'), join(ROOT, 'terv.mjs'), join(ROOT, 'jelek.mjs'), ...['sablon', 'adatok', 'eszkozok', 'nyelvek'].flatMap(d => files(join(ROOT, d)))].sort()) h.update(readFileSync(f)); return h.digest('hex').slice(0, 8); })();
 const HANGBELYEG = (() => { const h = createHash('sha1'); for (const f of files(join(ROOT, 'sablon/hang')).sort()) h.update(readFileSync(f)); return h.digest('hex').slice(0, 8); })();
 const adat = p => JSON.parse(readFileSync(join(ROOT, 'adatok', p), 'utf8'));
-const cimek = adat('cimek.json'), horgony = adat('horgonyok.json'), youtube = adat('youtube.json'), videoAlap = adat('videok_alap.json');
+const cimek = adat('cimek.json'), youtube = adat('youtube.json'), videoAlap = adat('videok_alap.json');
 const tiltott = new Set(Object.entries(youtube).filter(([, v]) => v[2] !== 200).map(([k]) => k));
 
+// ---- English: the source of every other language. The English address of a page is the name of its file, and links between the texts are written with it ----
+const ANGOL = await (async () => { const c = await import(join(ROOT, 'nyelvek/en/cimek.mjs')), oldalak = Object.fromEntries(Object.entries(c.oldalak).map(([k, v]) => [k, Array.isArray(v) ? v : ['', v]])), kulcs = new Map([...Object.entries(oldalak).map(([k, v]) => [v[1], k]), ...Object.entries(c.teruletek).map(([k, v]) => [v[2], k])]), l = olvas(join(ROOT, 'nyelvek/en')); return { oldalak, kulcs, ...l, horgony: horgonyok(l.lap).m }; })();
+
 // ---- the words of every language that is built ----
-const NY = []; for (const n of epul) { const D = join(ROOT, 'nyelvek', n.kod), m = async f => import(join(D, f)); NY.push({ ...n, D, T: (await m('felulet.mjs')).default, cim: await m('cimek.mjs'), ...(await m('osszefoglalok.mjs')), ...(await m('jelek.mjs')), ...(await m('szotar.mjs')) }); }
+const NY = []; for (const n of epul) { const D = join(ROOT, 'nyelvek', n.kod), m = async f => import(join(D, f)); NY.push(szavak({ ...n, D, T: (await m('felulet.mjs')).default, cim: { ...(await m('cimek.mjs')) }, ...(await m('jelek.mjs')), ...(await m('szotar.mjs')), ...olvas(D) })); }
+// the title and the summary of a page come from its text file; its address from cimek.mjs, or it is the key of the page
+function szavak(N) { const o = N.cim.oldalak || {}; N.cim.oldalak = {}; N.osszefoglalok = {};
+  for (const { kulcs: k } of TERV.flatMap(t => t.oldalak)) { const f = N.lap[ANGOL.oldalak[k]?.[1]], v = o[k]; N.cim.oldalak[k] = [f?.cim || (Array.isArray(v) ? v[0] : ''), (Array.isArray(v) ? v[1] : v) || k]; if (f?.reszek.has('summary')) N.osszefoglalok[k] = lista(f.reszek.get('summary')); }
+  return N; }
 // The two tools, the tuner and the rhythm page. rovid is the short address that is PRINTED IN A BOOK (koto-wiki/tuner, koto-wiki/rhythm), so it must never change.
 const ESZKOZOK = {
   hangolo: { rovid: 'tuner', js: ['hang-terkep', 'hang', 'hangmagassag', 'hangolo'], fej: (H, k) => hangoloFej(H, k), test: (H, k, lap) => panel(H, k) + mentes(H, lap), szoveg: hangoloSzoveg, kesz: (h, H, k, lap, ki) => { ki('hangolo.webmanifest', manifest(H, k, lap)); return fajllista(h, '../hang/hangok.mp3?v=' + HANGBELYEG); } },
@@ -51,18 +59,15 @@ fooldal(); for (const E of Object.values(ESZKOZOK)) eszkozLapok(E);
 process.exitCode = hiba ? 1 : 0;
 
 function build(N) {
-const { T, D, osszefoglalok, jelszovegek, rovidek, mozdulatok = {}, szotar, cim: C } = N, F = join(D, 'forras'), OUT = join(DOCS, N.kod); nyelv(T); mkdirSync(OUT, { recursive: true });
-const read = p => readFileSync(join(F, p), 'utf8');
+const { T, D, osszefoglalok, jelszovegek, rovidek, mozdulatok = {}, szotar, cim: C, resz } = N, OUT = join(DOCS, N.kod); nyelv(T); mkdirSync(OUT, { recursive: true });
 const problems = [], warn = m => { if (!problems.includes(m)) problems.push(m); };
 // the plan with the titles of this language
 const teruletek = TERV.map(t => { const [cim, sl] = cimOf(N, t.kulcs); if (!cim) warn('no title for the area ' + t.kulcs); let g; const o = { ...t, cim, slug: sl, rovid: C.teruletek[t.kulcs]?.[1] || '' };
   o.oldalak = t.oldalak.map(p => { const [cim, sl] = cimOf(N, p.kulcs); if (!cim) warn('no title for the page ' + p.kulcs); if (p.csoport) { g = C.csoportok[p.csoport]; if (!g) warn('no name for the group ' + p.csoport); }
-    return { ...p, cim: cim || p.kulcs, slug: sl, csoport: g, resz: p.resz.map(r => { const x = typeof r === 'string' ? { f: r } : { ...r }; if (x.f?.[0] === '@' || x.sor) return x.sor ? x : { sajat: x.f.slice(1) }; if (C.fejek[x.f]) x.cim = C.fejek[x.f]; if (x.zart) { x.cimke = C.cimkek[x.f]; if (!x.cimke) warn('no label for the folded section ' + x.f); } return x; }) }; }); return o; });
+    return { ...p, cim: cim || p.kulcs, slug: sl, csoport: g, resz: p.resz.map(r => { const x = typeof r === 'string' ? { f: r } : { ...r }; if (x.f?.[0] === '@' || x.sor) return x.sor ? x : { sajat: x.f.slice(1) }; return x; }) }; }); return o; });
 
-// ---- the translated sections ----
-const resz = new Map();
-for (const f of readdirSync(F).filter(f => f.endsWith('.md'))) { let id = null; for (const l of read(f).split('\n')) { const m = l.match(/^<!-- (\S+#\d+) -->$/); if (m) resz.set(id = m[1], ''); else if (id) resz.set(id, resz.get(id) + l + '\n'); } }
-const sajat = n => readFileSync(join(D, 'sajat', n + '.md'), 'utf8');
+for (const k of N.ketszer) warn('section in two files: ' + k);
+const sajat = n => { const s = resz.get('@' + n); if (s === undefined) warn('no text: @' + n); return s || ''; };      // a text of our own, not from the research notes
 const feliratok = noSubs ? {} : Object.fromEntries((existsSync(join(D, 'feliratok/lista.json')) ? JSON.parse(readFileSync(join(D, 'feliratok/lista.json'), 'utf8')) : []).map(v => [v.id, v]));
 // films of other teachers that open in the floating player: subtitles of ours too, but no card and no place in the list of the 34 lessons (made by eszkozok/felugro.py)
 const felirattal = new Set([...Object.keys(feliratok), ...(noSubs || !existsSync(join(D, 'feliratok/felugro.json')) ? [] : JSON.parse(readFileSync(join(D, 'feliratok/felugro.json'), 'utf8')))]);
@@ -84,30 +89,23 @@ for (const o of oldalak) {
   for (const r of o.reszek) if (r.f) {
     if (used.has(r.f)) warn('section used twice: ' + r.f); used.add(r.f);
     const s = resz.get(r.f); if (s === undefined) { warn('no translation: ' + r.f); r.s = ''; continue; }
-    const h = headOf(s); r.szint = h.n; r.s = s.replace(/^\s*#{1,4} .*\n/, ''); r.fej = r.cim || h.t; r.bevezeto = /#00$/.test(r.f) && !r.zart;
-    r.id = r.bevezeto ? null : o.uid(horgonyNev(r.cimke || r.fej, r.f)); hely.set(r.f, { o, id: r.id });
+    const h = headOf(s); r.szint = h.n; r.s = s.replace(/^\s*#{1,4} .*\n/, ''); r.fej = h.t; r.bevezeto = /#00$/.test(r.f) && !r.zart;
+    r.id = r.bevezeto ? null : o.uid(horgonyNev(r.fej, r.f)); hely.set(r.f, { o, id: r.id });
   }
 }
-for (const k of Object.keys(horgony)) if (!used.has(k) && !ures.includes(k) && !kimarad.includes(k) && !/^(README|clips|video_index)#/.test(k)) warn('section stands nowhere: ' + k);
+for (const k of resz.keys()) if (!used.has(k) && !/^(@|video_index#)/.test(k)) warn('section stands nowhere in terv.mjs: ' + k);
 
-// ---- links between pages: file.md#english-anchor -> our page ----
-const byAnchor = new Map(); { const seen = {}; for (const [id, a] of Object.entries(horgony)) { const f = id.split('#')[0], k = f + '#' + a; seen[k] = (seen[k] ?? -1) + 1; byAnchor.set(seen[k] ? `${k}-${seen[k]}` : k, id); } }
+// ---- links between pages: file.md#english-heading -> the page in this language ----
 const CSATORNA = { K: 'Okimasa Kazushi', TM: 'T. Miwa', KM: 'Kotomen', S: 'Koto-studio 仁', MK: 'Kobayashi Mayuko' };
 const secCh = n => n <= 15 ? 'K' : n <= 24 ? 'TM' : n <= 38 ? 'KM' : n <= 42 ? 'S' : n <= 47 ? 'MK' : '';
 const lap = k => lapNev(N, k) + '.html';      // the address of a page in this language
-const fileHome = { README: 'forrasok', clips: 'videok', video_index: 'videok', techniques: 'technikak', teachers_right_hand: 'technikak', teachers_left_hand: 'bal-kez', teachers_basics: 'tanulas', teachers_practice: 'gyakorlas', teachers_loud_and_body: 'nagyon-hangosan', teachers_tunings: 'behangolas', teachers_strings_and_picks: 'hangszer', teachers_pieces: 'zene', teachers_sakura: 'sakura', hand_position: 'kez-letetele', tunings: 'hangolasok', instrument: 'reszei', own_tunings: 'sajat-hangolas', modern_pieces: 'mi-szol-jol', interviews: 'interjuk', lineages: 'iskolak' };
-function pageLink(u, from) {
-  let [f, a] = u.split('#'); f = f.replace(/\.md$/, '') || from; if (f === 'README' && a) return lap('forrasok') + '#jelek'; if (f === 'clips') return `${lap('videok')}#csatorna=${encodeURIComponent(T.video.archivum)}`;
-  if (a) {
-    const id = byAnchor.get(`${f}#${decodeURIComponent(a)}`); if (!id) { if (!fileHome[f]) return null; warn(`anchor not found: ${u} (from ${from})`); return lap(fileHome[f]); }
-    if (hely.has(id)) { const h = hely.get(id); return h.o.slug + '.html' + (h.id ? '#' + h.id : ''); }
-    if (f === 'video_index') { const n = +id.split('#')[1], c = CSATORNA[secCh(n)]; return n === 1 ? lap('mit-nezz-elsonek') : lap('videok') + (c ? `#csatorna=${encodeURIComponent(c)}&csoport=${id.split('#')[1]}` : ''); }
-    if (f === 'interviews') return lap('interjuk');
-    if (f === 'teachers_basics') return lap('tanulas');
-    warn('link to a section that stands nowhere: ' + u); return fileHome[f] ? lap(fileHome[f]) : null;
-  }
-  if (fileHome[f]) return lap(fileHome[f]);
-  const h = hely.get(f + '#00') || hely.get(f + '#01'); return h ? h.o.slug + '.html' : null;
+/** 'thumb.md', 'thumb.md#what-the-teachers-say', '#…' on the same page (itt: its English address), 'videos.md#group-17' and 'videos.md#archive' for the filtered list */
+function pageLink(u, itt) {
+  let [f, a] = u.split('#'); f = f.replace(/\.md$/, '') || itt; const k = ANGOL.kulcs.get(f); if (!k) return null;
+  if (!a) return lap(k); a = decodeURIComponent(a); if (a === 'jelek') return lap(k) + '#jelek';
+  if (k === 'videok') { const n = a.match(/^group-(\d+)$/)?.[1], c = a === 'archive' ? T.video.archivum : CSATORNA[secCh(+n)]; return `${lap(k)}#csatorna=${encodeURIComponent(c)}${n ? '&csoport=' + n : ''}`; }
+  const id = ANGOL.horgony.get(f + '#' + a), h = hely.get(id); if (!h) { warn(`no such heading: ${u} (from ${itt})`); return lap(k); }
+  return h.o.slug + '.html' + (h.id ? '#' + h.id : '');
 }
 
 // ---- glossary links: each term once on a page ----
@@ -175,19 +173,19 @@ function renderResz(o, ctx) {
   const toc = [], html = [], text = []; let fajl = null, sorok = [], first = true;
   for (const r of o.reszek) {
     if (r.sajat) {
-      const md = sajat(r.sajat), from = r.sajat; let id = '';
+      const md = sajat(r.sajat), from = r.sajat;
       const h = md.replace(/\{\{koto-rajz\}\}/g, () => '\n\n@@RAJZ@@\n\n').split(/^(?=## )/m).map(p => { const m = p.match(/^## (.*?)(?: \{#([\w-]+)\})?\n/); if (!m) { text.push({ s: '', id: '', t: plain(p) }); return `<div class="bevezeto">${block(p, { ...ctx, from }, 2)}</div>`; } const i = o.uid(m[2] || slug(m[1])); toc.push([i, m[1]]); text.push({ s: plain(m[1]), id: i, t: plain(p.slice(m[0].length)) }); return `<section id="${i}"><h2>${inline(m[1], { ...ctx, term: null })}</h2>${block(p.slice(m[0].length), { ...ctx, from }, 2)}</section>`; }).join('\n').replace('<p>@@RAJZ@@</p>', kotoRajz(T, { feliratok: true }));
       html.push(h); fajl = null; continue;
     }
     if (r.sor) { const s = leckesor[r.sor]; if (!s) { warn(`no lesson row "${r.sor}" (${o.slug})`); continue; } sorok.push(s); continue; }
     if (!r.s.trim() && !r.fej) continue;
-    const f = r.f.split('#')[0], c = { ...ctx, from: f, page: u => pageLink(u, f) };
+    const f = r.f.split('#')[0], c = { ...ctx, from: f };
     if (r.bevezeto) { if (r.s.trim()) { html.push(`<div class="bevezeto">${block(r.s, c, 2)}</div>`); text.push({ s: '', id: '', t: plain(r.s) }); } fajl = f; continue; }
-    text.push({ s: plain(r.cimke || r.fej), id: r.id, t: plain(r.s) });
-    if (r.zart) { toc.push([r.id, r.cimke || r.fej, true]); html.push(`<details class="reszlet" id="${r.id}"><summary>${inline(r.cimke || r.fej, { ...ctx, term: null })}</summary><div>${block(r.s, c, 3)}</div></details>`); continue; }
+    text.push({ s: plain(r.fej), id: r.id, t: plain(r.s) });
+    if (r.zart) { toc.push([r.id, r.fej, true]); html.push(`<details class="reszlet" id="${r.id}"><summary>${inline(r.fej, { ...ctx, term: null })}</summary><div>${block(r.s, c, 3)}</div></details>`); continue; }
     if (first && (osszefoglalok[o.kulcs] || []).length > 1) r.s = r.s.replace(new RegExp(T.szoveg.roviden.source + '.*\\n'), '');      // the summary box above has just said it
     first = false;
-    const al = r.szint >= 3 && fajl === f && toc.length && !r.cim; fajl = f;
+    const al = r.szint >= 3 && fajl === f && toc.length; fajl = f;
     if (!al) toc.push([r.id, r.fej]);
     const n = al ? 3 : 2, body = block(r.s, c, n + 1 - (r.szint >= 3 ? 1 : 0));
     html.push(`<section id="${r.id}"${al ? ' class="al"' : ''}><h${n}>${inline(r.fej, { ...ctx, term: null })}</h${n}>${body}</section>`);
@@ -220,11 +218,11 @@ for (const id of felirattal) { const p = `feliratok/${id}.${N.kod}.vtt`; if (!ex
 
 // which caption track YouTube has for a film: 'ja' made by hand, 'ja*' automatic; films without captions are not listed
 write('js/youtube-felirat.js', `window.YTFELIRAT = ${JSON.stringify(Object.fromEntries(Object.entries(youtube).filter(([i, v]) => v[3] && v[3] !== '?' && !felirattal.has(i)).map(([i, v]) => [i, v[3]])))};\n`);
-const videok = videolista({ T, alap: videoAlap, F, cimek, youtube, feliratok, CSATORNA, secCh, leckesorok, warn, lap });
+const videok = videolista({ T, alap: videoAlap, F: join(D, 'videok'), cimek, youtube, feliratok, CSATORNA, secCh, leckesorok, warn, lap });
 write('js/videok-adat.js', `window.VIDEOK = ${JSON.stringify({ kategoriak: T.fajtak, sorok: videok })};\n`);
 let db = 0;
 for (const o of oldalak) {
-  const ctx = { ...alap, page: u => pageLink(u, null), term: termFinder(o), id: b => o.uid(slug(b)) };
+  const ctx = { ...alap, page: u => pageLink(u, ANGOL.oldalak[o.kulcs]?.[1]), term: termFinder(o), id: b => o.uid(slug(b)) };
   const { toc, html, text } = renderResz(o, ctx); szoveg.set(o.slug, text);
   let body = html, js = [], extra = '';
   if (o.hub) {
@@ -233,7 +231,7 @@ for (const o of oldalak) {
   }
   if (o.kulon === 'videok') { js = ['videok-adat.js', 'videok.js']; extra = readFileSync(join(D, 'videok.html'), 'utf8').replace('{{db}}', String(videok.length)) + extra; }
   if (o.kulon === 'kereses') { js = ['kereso.js']; body = readFileSync(join(D, 'kereses.html'), 'utf8'); }
-  if (o.kulon === 'szotar') { js = ['szotar.js']; body = sajat('szotar-bevezeto').split(/\n\n+/).map(p => `<p>${inline(p.trim(), ctx)}</p>`).join('') + szotarHtml(ctx); }
+  if (o.kulon === 'szotar') { js = ['szotar.js']; body = sajat('szotar-bevezeto').trim().split(/\n\n+/).map(p => `<p>${inline(p.trim(), ctx)}</p>`).join('') + szotarHtml(ctx); }
   if (o.kulon === 'feliratos') body = feliratosHtml(ctx);
   if (o.kulon === 'csatornak') body += csatornaHtml(ctx);
   const eszk = ESZKOZOK[o.kulon], eszkH = eszk && eszk.nyelvek.find(x => x.kod === N.kod)?.H; if (eszk && !eszkH) warn('no words for the tool ' + o.kulon);
@@ -259,8 +257,7 @@ function feliratosHtml(ctx) {
   return block(sajat('feliratos-bevezeto'), ctx, 2) + Object.entries(g).map(([n, v]) => `<section><h2 id="${ctx.id(n)}">${esc(n)}</h2><div class="videok">${v.map(x => `<div>${kartya(x.id)}${x.oldal ? `<p class="halk">${esc(T.video.hozza)} <a href="${lap(x.oldal)}">${esc(plain(oldalak.find(o => o.kulcs === x.oldal)?.cim || (warn('feliratos: ' + x.oldal), '')))}</a></p>` : ''}</div>`).join('')}</div></section>`).join('');
 }
 function csatornaHtml(ctx) {
-  const c = { ...ctx, page: u => pageLink(u, 'video_index') };
-  const text = szoveg.get(lapNev(N, 'csatornak')), out = [];
+  const c = ctx, text = szoveg.get(lapNev(N, 'csatornak')), out = [];
   for (const [id, s] of resz) { if (!id.startsWith('video_index#') || hely.has(id)) continue; const h = headOf(s), t = s.replace(/^\s*#{1,4} .*\n/, '').split('\n').filter(l => !/^\|/.test(l)).join('\n').trim(); if (!t) continue; const n = +id.split('#')[1], ch = CSATORNA[secCh(n)] || T.video.masCsatornak; out.push([ch, h.t, t]); text.push({ s: `${ch}: ${plain(h.t)}`, id: 'lista-jegyzetek', t: plain(t) }); }
   const g = {}; for (const [ch, h, t] of out) (g[ch] ||= []).push([h, t]);
   return `<section id="lista-jegyzetek"><h2>${esc(T.video.csoportJegyzetek)}</h2>${Object.entries(g).map(([ch, v]) => `<details class="reszlet"><summary>${esc(ch)}</summary><div>${v.map(([h, t]) => `<h3>${inline(h, { ...c, term: null })}</h3>${block(t, c, 4)}`).join('')}</div></details>`).join('')}</section>`;
