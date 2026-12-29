@@ -3,7 +3,7 @@ window.KOTO = {
  "feliratok": true,
  "nyelv": "hu",
  "nyelvnev": "Magyar",
- "v": "22b91a3b",
+ "v": "8b205342",
  "hangv": "4ccbfe96",
  "feliratosak": [
   "1bZ8uiHknHI",
@@ -345,7 +345,7 @@ window.KOTO = {
   "nincsFelirat": "Ehhez a videóhoz nincs felirat.",
   "feliratHiba": "A feliratot nem sikerült betölteni.",
   "lejatszoHiba": "A YouTube lejátszója nem töltődött be. Nyisd meg a videót a YouTube-on.",
-  "nemJatszhato": "Ezt a videót itt nem lehet lejátszani.",
+  "nemJatszhato": "A YouTube most nem játssza le itt a videót. Az okát a fenti képen írja ki.",
   "megnyitom": "Megnyitom a YouTube-on",
   "errolSzol": "Erről szól: ",
   "masCsatornak": "más csatornák",

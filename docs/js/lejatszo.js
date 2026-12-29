@@ -19,7 +19,7 @@
     const box = el('div', 'lejatszo' + (card ? '' : ' dokk')), kep = el('div', 'kep'), hely = el('div'), sor = el('p', 'felirat'), gombok = el('div', 'gombok'), has = subs.has(id);
     box.setAttribute('role', 'region'); box.setAttribute('aria-label', T.video); kep.append(hely); box.append(kep);
     const me = P = { id, box, card, cues: [], shown: -2, on: has ? saved.get() : saved.yt() };
-    if (has) { sor.lang = K.nyelv; box.append(sor); const b = btn('', () => { me.on = !me.on; saved.set(me.on); draw(); }); const draw = () => { b.textContent = me.on ? T.feliratBe : T.feliratKi; b.setAttribute('aria-pressed', me.on); sor.hidden = !me.on; }; draw(); gombok.append(b); }
+    if (has) { sor.lang = K.nyelv; box.append(sor); const b = btn('', () => { me.on = !me.on; saved.set(me.on); draw(); }); const draw = () => { b.textContent = me.on ? T.feliratBe : T.feliratKi; b.setAttribute('aria-pressed', me.on); sor.hidden = !me.on || me.baj; }; me.draw = draw; draw(); gombok.append(b); }
     const mirol = el('p', 'mirol'); me.say = x => { mirol.textContent = x || ''; mirol.dataset.elott = T.errolSzol; mirol.hidden = !x; }; me.say(about); box.append(mirol);
     const ytGomb = btn('', () => { me.on = !me.on; saved.yt(me.on); captions(); }), ytSzo = el('p', 'gepi'); ytGomb.hidden = ytSzo.hidden = true; if (!has) gombok.append(ytGomb);
     // Which track a film has is known from js/youtube-felirat.js: the player itself often says "none" for automatic captions.
@@ -49,10 +49,13 @@
     let last = -1, at = 0, rate = 1;
     const now = () => { const c = me.yt.getCurrentTime?.() ?? 0, p = performance.now(); if (c !== last) { last = c; at = p; } return me.playing ? c + Math.min(.3, (p - at) / 1000 * rate) : c; };      // YouTube tells its time only a few times a second
     const show = () => { if (!has || !me.cues.length) return; const s = now(); me.time = s; let i = -1; for (let k = 0; k < me.cues.length && me.cues[k].a <= s; k++) if (s < me.cues[k].z + .15) i = k; /* the hair's breadth between two lines is no pause */ if (i === me.shown) return; me.shown = i; sor.textContent = i < 0 ? '' : me.cues[i].t; [...me.list.children].forEach((li, k) => li.classList.toggle('most', k === i)); };
+    const hiba = el('p', 'gond', T.nemJatszhato + ' '), hl = el('a', 'ki', T.megnyitom); hl.href = a.href; hl.rel = 'noopener'; hiba.append(hl); hiba.hidden = true; hiba.setAttribute('role', 'status'); kep.after(hiba);
+    const baj = v => { me.baj = v; hiba.hidden = !v; me.draw?.(); };
     me.yt = new YT.Player(hely, { host: 'https://www.youtube-nocookie.com', videoId: id, playerVars: { autoplay: 1, start: Math.floor(t || 0), playsinline: 1, mute: /[?&]nema\b/.test(location.search) ? 1 : 0, rel: 0, fs: 0, hl: K.nyelv, cc_load_policy: !has && me.on ? 1 : 0, cc_lang_pref: K.nyelv, iv_load_policy: 3, origin: location.origin }, events: {
       onReady: () => { me.tick = setInterval(show, 100); kep.querySelector('iframe')?.setAttribute('title', label || 'YouTube'); },
-      onStateChange: e => { me.playing = e.data === 1; if (me.playing) { findCaptions(); document.querySelectorAll('.mozdulat video').forEach(f => f.pause()); } rate = me.yt.getPlaybackRate?.() || 1; show(); }, onPlaybackRateChange: e => { rate = e.data; },
-      onError: () => { sor.remove(); const p = el('p', 'gond', T.nemJatszhato + ' '), l = el('a', 'ki', T.megnyitom); l.href = a.href; l.rel = 'noopener'; p.append(l); kep.replaceWith(p); } } });
+      onStateChange: e => { me.playing = e.data === 1; if (me.playing) { baj(false); findCaptions(); document.querySelectorAll('.mozdulat video').forEach(f => f.pause()); } rate = me.yt.getPlaybackRate?.() || 1; show(); }, onPlaybackRateChange: e => { rate = e.data; },
+      // YouTube writes the reason into its own picture (removed, not to be embedded, "confirm you're not a bot"), and the error number does not tell them apart: 150 can be any of these. So the picture stays, and our line stands under it.
+      onError: () => baj(true) } });
     window.KOTO_LEJATSZO = me;
   }
   // what the page says about the place in the film: the sentence the link stands under
