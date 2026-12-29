@@ -19,6 +19,8 @@ function jelenet(hossz, irni) {
     s(t, hurok, jel, { ido = .16, busy } = {}) { const L = [hurok].flat().map(n => n - 1), far = Math.min(...L); b.push({ t, lane: far, notes: L.map(s => ({ s, t, gesture: jel, ...(busy ? { busy } : {}) })), state: '', gesture: jel, rub: { s: far, end: busy ?? ido, ...(L.length < 2 ? { one: true } : {}) } }); L.forEach((s, i) => { e.push([t + .01 * i, ['r', s, .7, 0]]); h.push([t + .004 * i, 'rub', s, 1, { ido, ...(busy ? { vissza: busy } : {}) }]); }); },
     // the left hand stops string n
     n(t, n) { e.push([t - .34, ['t', n - 1, 1]]); h.push([t, 'still', n - 1]); },
+    // the picks strike strings and spring off them. v: metres a second; at: how far from the end bridge, metres, one for each string
+    u(t, hurok, v, { at = [] } = {}) { hurok.forEach((n, i) => { e.push([t, ['p', n - 1, .5, 0, 0]]); h.push([t + .004 * i, 'hit', n - 1, v, at[i] ? { at: at[i] } : {}]); }); },
     hang(...x) { h.push(x); },
   };
   irni(S); b.sort((a, c) => a.t - c.t); e.sort((a, c) => a[0] - c[0]); h.sort((a, c) => a[0] - c[0]); return { hossz, b, e, h };

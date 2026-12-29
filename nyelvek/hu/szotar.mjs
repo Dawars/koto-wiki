@@ -39,7 +39,7 @@ export const szotar = [
   { olv: 'chirashizume', jp: '散らし爪', hu: 'rövid suhintás', leiras: 'Énekelve *shu*. A név két különböző mozdulatot is jelölhet.', oldal: 'suhintasok' },
   { olv: 'surizume', jp: 'すり爪', hu: 'dörzsölés', leiras: 'Két pengető két húrt dörzsöl balra, aztán vissza. Énekelve *zū-zū*.', oldal: 'suhintasok' },
   { olv: 'namigaeshi', jp: '波返し', hu: '„visszatérő hullám”', leiras: 'Szétpattanó ököllel súrolt húrok. Egyetlen tanár magyarázza.', oldal: 'suhintasok', nincs: true },
-  { olv: 'uchizume', jp: '打ち爪', hu: 'a húr megütése', leiras: 'A pengetőkkel ráütsz a húrra, és rögtön felemeled a kezed.', oldal: 'suhintasok' },
+  { olv: 'uchizume', jp: '打ち爪', hu: 'a húr megütése', leiras: 'A pengetőkkel ráütsz a húrra, és rögtön felemeled a kezed.', oldal: 'uchizume' },
   { olv: 'soe-yubi', jp: '添え指', hu: 'támasztó ujjak', leiras: 'A pihenő ujjak, amelyek a játszó ujjnak támaszt adnak.', oldal: 'tamaszto-ujjak' },
   { olv: 'sori-yubi', jp: '反り指', hu: 'hátrahajló hüvelykujj', leiras: 'Kinyújtva kifelé ívelő hüvelykujj. Sok tanár ezt tekinti alaptartásnak.', oldal: 'hajlo-huvelykujj' },
   // left hand

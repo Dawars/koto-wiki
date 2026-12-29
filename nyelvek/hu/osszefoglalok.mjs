@@ -37,6 +37,7 @@ export const osszefoglalok = {
   'siklasok': ['*Hikiren*: a középső ujj siklik mélyről magasra. *Nagashizume*: a hüvelykujj magasról mélyre.', 'Klasszikus darabokban a középső húrok gyakran kimaradnak. Kövesd a kottát.'],
   'uraren': ['Három mozdulat egyben: tremoló, futam a pengetők hátával, végül a hüvelykujj.', 'Bontsd három részre, gyakorold őket külön, aztán fűzd össze.'],
   'suhintasok': ['A pengető oldala végigfut a húr mentén: ebből lesz a hosszú *waren*, a rövid *chirashizume* és az oda-vissza dörzsölt *surizume*.', 'A nevek itt keverednek a leginkább. A tanárod módszere és a kotta jele fontosabb, mint a név.'],
+  'uchizume': ['A mutató- és a középső ujjad pengetőjével egyszerre ütsz rá két húrra, és a kezed rögtön felpattan.', 'A pengető töve ér a húrhoz, a gyűrű mellett, nem a hegye.', 'Ha a kezed a húron marad, nem cseng ki a hang.'],
   'tremolo': ['A mutatóujj pengetőjének jobb sarka jár oda-vissza egy húron, a hüvelykujj megtámasztja.', 'A legtöbb tanár laza csuklóból mozog. Ha az egész karod dolgozik, hamar elfárad.', 'Előbb a fa fölött vagy a közeli húrokon gyakorolj, erő nélkül.'],
   'glissando': ['Minden húrnak ugyanazzal a hangszínnel kell szólnia.', 'A húrok íven fekszenek, ezért a kéz szöge útközben változik. Minden húrt a koto teste felé tolj, ne a padló felé.'],
   // ---- bal kéz ----

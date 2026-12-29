@@ -344,17 +344,23 @@ A *Koma-nezumi* a 10. darab Yoshizaki Katsuhiko 箏入門の為の小品集 cím
 
 <!-- teachers_right_hand#32 -->
 ## A húr megütése: *uchizume* 打ち爪
-**Röviden:** Csak egy tanár magyarázza el. Üsd meg a húrt a pengetőkkel, és rögtön emeld fel a kezed.
+**Röviden:** A mutató- és a középső ujjad pengetőjével egyszerre üsd meg a két húrt, és a kezed rögtön pattanjon fel.
 
 | Tanács | Ki mondja |
 |---|---|
-| Üsd meg a húrt a pengetővel; ügyelj rá, hogy a pengető gyűrűje találkozzon a húrral. | [Rena 9:27](@2219) |
-| Az ütés után azonnal emeld fel a kezed. | [Rena 9:27](@2219), [Rena 9:48](@2220) |
-| A kéz lapos, közel van a *ryūkakuhoz* [V]. | [Rena 9:27](@2219) |
+| Két ujjal ütsz két szomszédos húrra: a középső ujj az 1., a mutatóujj a 2. húré. | [Shōjinaga 10:31](@4562) |
+| A pengető gyűrűje találkozzon a húrral, vagyis a tövével üss. | [Rena 9:33](@4557), [Rena 9:40](@4558) |
+| A kéz lapos, és közel van a *ryūkakuhoz* [V]. | [Rena 9:40](@4558) |
+| Ne az ütéstől szóljon, hanem attól, hogy a kezed utána felpattan. | [Shōjinaga 11:09](@4564) |
+| Az ütés után azonnal emeld fel a kezed. | [Rena 9:45](@4559) |
+
+**Milyen a hangja?** Erősen ütve főleg a koppanás hallatszik, de igazán hangos akkor sem lesz. Halkan ütve tisztábban kivehető a hangmagasság. [Pro Musica Nipponia, 7. pont](@433)
+
+**A pengető melyik része üt?** Rena a pengető gyűrűjét mondja, a Pro Musica Nipponia és Miki Minoru könyve (145) a pengető lapját. A kettő megfér egymással: Rena leckéjében kimértük, hogy a húr a lap tövéhez ér, közvetlenül a gyűrű mellett. A pengető hegye ilyenkor már túlnyúlik a húron. [M]
 
 **Gyakori hibák:**
 
-- A húron hagyod a kezed: nem cseng ki a hang. [Rena 9:48](@2220)
+- A húron hagyod a kezed: nem cseng ki a hang. Mindkét tanár megmutatja, milyen az. [Rena 9:52](@4560), [Shōjinaga 10:40](@4563)
 
 <!-- teachers_right_hand#33 -->
 ## Japánul tudó ellenőrzésére vár
@@ -379,7 +385,6 @@ A *Koma-nezumi* a 10. darab Yoshizaki Katsuhiko 箏入門の為の小品集 cím
 - *Waren*, [Hitori-goto 0:00](@2128): „az 1.-től a 2. felé” nem illik össze a húr menti iránnyal. Lehet, hogy csak a két húrt nevezi meg.
 - *Waren* egy vagy két ujjal: Hasegawa és a Hitori-goto csak a középső ujjról beszél, de a képen a mutatóujjuk mellette fekszik. A mutatóujj pengetője is a húrhoz ér?
 - *Chirashizume*, [Hasegawa 0:21](@2138): a pengetők „felső oldala” (上側) felismerési hiba is lehet.
-- *Uchizume*, [Rena 9:27](@2219): a 輪っかに当てる kifejezést itt így értjük: „a húr a pengető gyűrűjével találkozik”.
 - A *nagashizume* szótagjai: a feliratban és két tanárnál カーラリン (kārarin) áll, nem kararin.
 - A Hitori-goto a hang erősödéséről ([Hitori-goto 3:51](@2186)): nem világos, hogy a durva és a finom csak a sebességet jelenti-e.
 - **Kororin 5:36:** ha a „ro” túl korán jön, a leirat szerint „nem tapad a rinhez”, és egyes darabokban ez a ritmus szerepel. Hogy melyekben, azt nem mondja.

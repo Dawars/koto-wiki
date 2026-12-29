@@ -32,6 +32,7 @@ export const jelek = {
   'uraren': [{ k: [j('サ'), '', n('二', 46, 14, 18) + n('一', 30, 35, 22)], f: hullam(36, 41, 101), from: [['Kajigano', 3080]] }],
   'suhintasok': [{ k: [par('一', '二', 33) + nyil(60, 12, 11)], from: [['Kajigano', 529]] }, { k: [n('五', 36, 33) + nyil(47, 25, 11)], from: [['Kajigano', 3087]] },
     { k: [par('一', '二', 34) + rovatkas(56, 14, 13), par('一', '二', 34) + rovatkas(16, 58, 13)], from: [['Kajigano', 3089]] }, { k: [par('五', '六', 34) + ut('M58 21Q50 6 26 10M33 4L26 10L34 15')], from: [['Kajigano', 3090]] }],
+  'uchizume': [{ k: [n('一', 14, 23, 20) + szam(3, 28, 12) + n('二', 43, 23, 20) + szam(2, 61, 12) + j('打', 58, 40, 15)], from: [['Shōjinaga', 4565]] }],
   'tremolo': [{ k: [n('十'), ''], f: hullam(36, 44, 94), from: [['Obina', 527], ['Nerd Nite', 567]] }],
   'bal-kez': [J.fel, J.egesz, J.utan, J.enged, J.bok, J.huz, J.razNyomott, J.zizeg],
   'nyomas': [J.fel, J.egesz, J.masfel],
@@ -52,7 +53,7 @@ export function jelRajz({ k, f = '', m = 50 }) {
 }
 // The overview of both hands at the start of the page on reading koto tab: which drawing of which page, in this order. Their short names: "rovidek" in nyelvek/<code>/jelek.mjs.
 export const attekintes = {
-  jobb: [['huvelykujj', 0], ['mutato-es-kozepso', 0], ['mutato-es-kozepso', 1], ['awasezume', 0], ['akkordok', 0], ['akkordok', 1], ['kakizume', 0], ['kororin', 0], ['gyors-hangok', 1], ['gyors-hangok', 0], ['sukuizume', 0], ['warizume', 0], ['tote-tote', 0], ['tremolo', 0], ['kakezume', 0], ['siklasok', 0], ['siklasok', 1], ['uraren', 0], ['suhintasok', 0], ['suhintasok', 1], ['suhintasok', 3], ['suhintasok', 2]],
+  jobb: [['huvelykujj', 0], ['mutato-es-kozepso', 0], ['mutato-es-kozepso', 1], ['awasezume', 0], ['akkordok', 0], ['akkordok', 1], ['kakizume', 0], ['kororin', 0], ['gyors-hangok', 1], ['gyors-hangok', 0], ['sukuizume', 0], ['warizume', 0], ['tote-tote', 0], ['tremolo', 0], ['kakezume', 0], ['siklasok', 0], ['siklasok', 1], ['uraren', 0], ['suhintasok', 0], ['suhintasok', 1], ['suhintasok', 3], ['suhintasok', 2], ['uchizume', 0]],
   bal: [['nyomas', 0], ['nyomas', 1], ['nyomas', 2], ['kake-oshi', 1], ['kake-oshi', 0], ['utannyomas', 0], ['utannyomas', 1], ['utannyomas', 2], ['huzas', 0], ['rezegtetes', 0], ['rezegtetes', 1], ['zizego-hang', 0], ['pizzicato', 0], ['uveghangok', 0], ['staccato', 0], ['staccato', 1]],
   egyeb: [['nagyon-hangosan', 0], ['enekelt-szotagok', 0]],
 };

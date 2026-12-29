@@ -25,6 +25,12 @@ The films of the technique pages replay movements measured on lesson videos. Thi
 
 The correction and the check of the second round (Codex) ran again on the new movements: all 43 films pass. Largest sudden change of a joint while nothing is plucked: 62 mm before, now 9 mm, in the middle over the films 9.9 mm before, now 3.0 mm. The tools of this round are not in the repository either.
 
+**Uchizume (29 December 2026)** was measured the same way from another lesson (P6dQ2FD22eQ, 9:30 to 10:00), with three differences:
+
+- **The camera** was worked out from that koto's own strings, their starts at the end bridge, and the bridges of strings 8 to 13, whose spacing follows from the tuning. The lens is the least certain part. A check that does not depend on it: with one size of hand (0.825 of ours) both picks lie on strings 1 and 2 at once, in the moment when the teacher leaves the hand down.
+- **The string meets the base of the pick**, beside the ring, not its corner. The builder, the correction and the check use that point for this film (0.04 mm off at most).
+- **The teacher's joint angles were kept** and only the place of our bigger hand was changed, as the fingers are nearly straight. The strikes are 587.80, 588.54 and 586.12 s of the lesson, each at its own speed: about 1 m/s down, one picture of contact, and up again. The waits between them are a little longer or shorter than hers.
+
 Results: `../mozgas/<film>.json` (place and direction of the wrist and the angles of all joints, 60 a second) and `../idok.mjs` (what sounds when). Distances along the strings are the least certain: the lessons look along them, so the hand plays 4 cm from the end bridge unless a film says otherwise.
 
 Hidden fingers are the other weak spot: where the camera does not see ring and little finger, they follow from the pictures before and after.

@@ -64,6 +64,7 @@ export const oldalak = {
   siklasok: 'Siklás a húrokon: hikiren és nagashizume',
   uraren: 'Uraren',
   suhintasok: 'Suhintás és dörzsölés',
+  uchizume: 'A húr megütése: uchizume',
   tremolo: 'Tremoló',
   glissando: 'Glissando',
   'bal-kez': 'A bal kéz technikái egy helyen',

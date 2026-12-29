@@ -276,7 +276,7 @@ A nevek és az okinawai olvasatok forrása [P]. A játékmód leírása az arch�
 | ピチカート pizzicato | [Hasegawa](@3141) 1:45; [Yoshizaki](@3142) 6:25; [Chūbu High](@3143) 7:41; [Rena](@3144) 7:04-től; [Kyoto, *sukuizumével*](@3145) 2:54; [Shimamura, rövid bemutató](@3146) 0:06; [Matsumoto, Bartók-pizzicato](@3147) 1:00 |
 | ハーモニクス üveghangok | [Yoshizaki, alapok és modern játék](@3148) 5:47; [Yoshizaki, más hangmagasságok](@3149) 5:17; [Iseki](@3150) 3:53; [Chūbu High](@3151) 10:16; [Reimei, a húr megjelölése](@3152) 1:46; [Kunpū no Oto, jelölés](@3153) 1:08; [Rena](@3154) 8:16-tól; [Sawai Koto Berlin](@3155) 2:21; [Toichi](@3156) 1:02; [Shimamura, rövid bemutató](@3157) 0:10 |
 | スタッカート staccato | [Yoshizaki, kétféleképpen](@3158) 6:09; [Reimei](@3159) 1:18; [Kyoto](@3160) 4:46-tól |
-| 打ち爪 *uchizume*, a húr megütése | [Rena](@3161) 9:29-től |
+| 打ち爪 *uchizume*, a húr megütése | [Rena](@3161) 9:29-től; [Shōjinaga, a *Tori no yō ni* egyik részletében](@4561) 10:22-től |
 
 A pizzicato és az üveghangok azért vannak itt, mert ezeknél a bal kéz pengeti vagy érinti meg a húrt.
 
@@ -303,7 +303,7 @@ A pizzicato és az üveghangok azért vannak itt, mert ezeknél a bal kéz penge
 - Lecke az okinawai kotóhoz. A keresés csak előadásokat hozott. Ez a rész később készül el.
 - Külön lecke az udvari mintákhoz, például a *shizugakihoz* vagy a *hayagakihoz*. Az *Etenraku*-lecke áll hozzájuk a legközelebb.
 - Lecke a Yamada-pengetős játékhoz.
-- Egynél több lecke a *namigaeshihez* és az *uchizuméhez*. A *namigaeshihez* van még egy gyakorlódarab is, a *kakezume* sorában.
+- Egynél több lecke a *namigaeshihez*. Van hozzá még egy gyakorlódarab is, a *kakezume* sorában.
 
 <!-- techniques#18 -->
 ### Kik a tanárok
