@@ -93,6 +93,20 @@ More: [Retuning in the middle](retuning-in-a-piece.md#before-you-start) and [mar
 - Small bridges of 4.7 cm help when a neighbour is in the way. Normal ones are 6 cm (129).
 - Egg white was the old way to hold the picks. Many players now look for something easier (129): see [Keep the picks on](before-a-performance.md#keep-the-picks-on).
 
+<!-- @new-from-known -->
+## How a new piece grows out of a known one
+
+In two videos (AS10, AS11) the player Asuka composes in front of the camera, starting from film music:
+
+1. Listen, then choose the tuning first. [Asuka 10:04](@5637)
+2. Keep one thing only. From *Star Wars* that was the first few notes. The running rhythm was left out at first, because the piece should lean towards the old style, and comes back a little near the end. [Asuka 19:42](@5638)
+3. Give it a picture, for example a butterfly in space, and improvise on that. [Asuka 14:48](@5639)
+4. Aim for another world, not a cover. [Asuka 6:51](@5640)
+
+**Why start from somebody else's theme:** in your own pieces the hands go back to the moves and chords they like. A foreign theme opens another door. [Asuka 12:36](@5641)
+
+**One string is enough for a start** (AS12): you can change its note by moving the bridge, by pressing on the left, or with harmonics. [Asuka 1:00](@5642)
+
 <!-- composing_for_koto#09 -->
 ## Read with care
 

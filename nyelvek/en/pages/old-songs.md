@@ -39,3 +39,17 @@ Fujimoto Akiko writes under each [*jiuta* video](https://www.youtube.com/channel
 | ***Yaegoromo*** | The form must be right, but keeping it is not the goal. Nosaka Sōju told Fujimoto: play more freely | Nosaka Sōju | [watch](https://www.youtube.com/watch?v=ocMAN8xqmxc) |
 
 **Pitch of the voice:** Fujimoto now sings some pieces a half step lower than in youth, and uses a longer shakuhachi for the highest one. The higher key sounds brighter, but the lower one can be sung ([watch](https://www.youtube.com/watch?v=gkOYLg3NTPw), [watch](https://www.youtube.com/watch?v=qSq7z5G_49k)).
+
+<!-- @rehearsals -->
+## What three players say in the rehearsal room
+
+**In short:** In [Koten no shinzui](videos.md#channel-KT) a trio of koto, shamisen and shakuhachi talks about an old piece and then plays it. What they say, in our words:
+
+- **Shamisen first, koto second.** In *jiuta* the shamisen part was mostly made first, the koto part added later, the shakuhachi last. [Rehearsal 1:52](@5623) So many pieces have two composers: Kikuoka for the shamisen and Yaezaki for the koto, for example. [Rehearsal 1:52](@5624)
+- **When one person made both,** as Mitsuzaki did in *Sakuragawa*, the koto part is much more winding. [Rehearsal 17:16](@5625)
+- **Playing in one voice is the frightening part.** Two kotos on the same line (*tsurebiki* 連れ弾き) must sound like one; falling apart shows at once. [Rehearsal 16:48](@5626), [Rehearsal 18:45](@5627)
+- **The songs lie high, also for men,** who used to sing most of this music. With koto and shamisen alone you can simply tune down. With shakuhachi you need another flute. [Rehearsal 15:52](@5628) For *Saga no aki* they go down a whole step and change from the usual shakuhachi of about 54 cm to one of about 60 cm. [Rehearsal 3:44](@5629), [Rehearsal 20:04](@5630)
+- **"Midare" means uneven.** The sections of *Rokudan* and *Hachidan* have the same number of beats, those of *Midare* do not; the players take the name from that. [Rehearsal 1:24](@5631) It ran away from them: too fast, they say afterwards. [Rehearsal 11:40](@5632)
+- **Slow and quiet is harder than loud.** In *Kurokami* the shakuhachi may neither blow hard nor breathe often. [Rehearsal 11:40](@5633) Everybody knows the piece, so every slip is heard. [Rehearsal 10:44](@5634)
+- ***Cha ondo* takes about as long as making tea** for a guest, some 15 minutes, and is played as music for it. [Rehearsal 17:52](@5635)
+- **Poems are bent a little to fit the tune:** in *Natsu no kyoku* some small words differ from the old collection. [Rehearsal 17:16](@5636)

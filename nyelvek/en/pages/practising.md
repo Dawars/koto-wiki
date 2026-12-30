@@ -17,6 +17,39 @@
 | Tuning in the video: *hira-jōshi*, at 442 Hz. | [Asuka 1:03](@1227) |
 | This is only a part. The full routine is about three times as long. | [Asuka 6:18](@1228) |
 
+<!-- @play-along-exercises -->
+## Basic exercises to play along with
+
+Three videos of about 14 minutes: the daily exercises of a koto school, [Sohgakusha](videos.md#channel-SO). In *hirajōshi*. The teacher plays a pattern, you follow, then you play it together, then twice at the new speed:
+
+| Video | For whom | What the text says |
+|---|---|---|
+| [Normal speed](@5144) (SO1) | Everybody | Hold every note long and play it with care. For good players this one is the harder one |
+| [Faster](@5145) (SO2) | When the first one is easy | The speed most students there use |
+| [Hardest](@5146) (SO3) | After long practice with the second | **Take care of fingers and upper arms.** With triplets |
+
+The order is single strings, two strings an octave apart, *sukui* (back strokes).
+
+<!-- @nakai-21-lessons -->
+## What pupils get wrong: Nakai looks back at 21 lessons
+
+**In short:** Learn octaves first, sing the syllables while you play, and film yourself in slow motion.
+
+In 2020 the player Nakai Tomoya talked for 14 minutes about 21 short lessons: why each one was made, and what pupils get wrong. Nothing is shown at the koto.
+
+| Point | Who says it, with link |
+|---|---|
+| ***Awasezume* first.** Whoever can grip octaves (1-5, 2-7, 3-8) knows where the strings are, and can soon play with the eyes on the score. | [Nakai 1:52](@5605), [Nakai 2:20](@5606) |
+| **A game for this:** the teacher calls "5-10!" or "3-8!", the pupil grips it without looking. | [Nakai 2:20](@5606) |
+| ***Kororin* slips even for professionals** when it comes fast after *sha-sha*: the "ro" comes at the wrong time. Sing "ko-ro-rin" and let the thumb move with the voice, from the first lessons on. | [Nakai 3:16](@5607), [Nakai 3:44](@5608) |
+| **Decide where the thumb springs up** and where it rests on the next string, and keep to your rule in every piece. | [Nakai 4:12](@5609), [Nakai 4:40](@5610) |
+| **Film yourself in slow motion.** Nakai did, and saw that the hand did not do what it was thought to do. | [Nakai 5:08](@5611), [Nakai 6:04](@5612) |
+| ***Tote-tote*:** when the middle finger plays, the thumb lands at the same moment, and the other way round. Late fingers are the usual fault. | [Nakai 6:32](@5613) |
+| ***Saararin* is often played carelessly:** the fingers should walk down the strings, but many slide over them at once or go down with the thumb. A koto player without *saararin* is like a figure skater who never jumps. | [Nakai 7:00](@5614), [Nakai 7:28](@5615) |
+| **Broken chord:** put all fingers on their strings first. Afterwards each one stops on the next string. | [Nakai 7:56](@5616) |
+| **Left-hand ornaments must add a colour:** supple, gentle or crisp. Don't let them become a chore. | [Nakai 9:48](@5617), [Nakai 10:16](@5618) |
+| **When to let a press go:** beginners don't know how long to hold. Thinking about it, they forget the right hand too. A press that is ended well makes the music better. | [Nakai 11:40](@5619) |
+
 <!-- teachers_practice#02 -->
 ## Playing loud and soft, 強弱 kyojaku
 More on very loud playing, relaxing and the hand: [Loud playing and the body](very-loud.md).

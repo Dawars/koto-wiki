@@ -4,9 +4,9 @@
 - Milyen csatornákat néztünk át, és melyik mire jó.
 
 <!-- video_index#00 -->
-Rövid jegyzet a gyűjteményünk minden videójáról, hogy a többi oldal hivatkozhasson rájuk. 2026. december 24-én és 25-én készült.
+Rövid jegyzet a gyűjteményünk minden videójáról, hogy a többi oldal hivatkozhasson rájuk. 2026. december 24. és 29. között készült.
 
-**Hogyan hivatkozz egy videóra:** a számával, és linkkel a szakaszára, például *K1* vagy *S1*. A számok nem változnak; az új videók a sor végén kapnak új számot.
+**Hogyan hivatkozz egy videóra:** a számával, és linkkel a szakaszára, például *K1* vagy *S1*. Néhány szám hiányzik, mert a pár másodperces klipeket kihagytuk. A számok nem változnak; az új videók a sor végén kapnak új számot.
 
 | Csatorna | Mi van meg belőle | Mire jó |
 |---|---|---|
@@ -15,9 +15,22 @@ Rövid jegyzet a gyűjteményünk minden videójáról, hogy a többi oldal hiva
 | [Kotomen](#kotomen-箏男) (KM) | 610 videó, 57 óra | Leckék ingyenes kottával, a *Tenkyū*, a *Ryūseigun* és a *Setsugekka ni yosete* szólamonként, a *Haru no umi* sokszor, új zene |
 | [Koto-studio 仁](#koto-studio-仁) (S) | 133 videó, 12,8 óra, 81 darab | Ha játszanivalót keresel, főleg duókat |
 | [Kobayashi Mayuko](#kobayashi-mayuko-小林真由子) (MK) | 56 videó, 5,6 óra | Modern duók és szólók, dzsessz, gyerekek tanulása az első daraboktól a versenyekig |
+| [Asuka](videos.md#channel-AS) (AS) | 97 videó, 5 óra | *Jiuta* dalok énekkel, saját darabok, improvizációk, komponálás a kamera előtt |
+| [Rena](videos.md#channel-RE) (RE) | 225 rövid videó | Anime-, film- és popfeldolgozások, némelyikhez kotta is kapható |
+| [Yoshizaki Katsuhiko](videos.md#channel-YZ) (YZ) | 29 videó, 4 óra | Maga a zeneszerző játszik: második koto szólamok, amelyekhez játszhatsz, két hangverseny, 17 húros koto |
+| [Koten no shinzui](videos.md#channel-KT) (KT) | 15 videó, 5 óra | Miről szólnak a régi darabok: egy trió (koto, shamisen, shakuhachi) meséli és játssza el |
+| [Koto Sangen](videos.md#channel-SG) (SG) | 100 videó, 21 óra | A Yamada-iskola régi darabjai énekkel, szólamonként, a kezek közelről |
+| [Ōkura Kozue](videos.md#channel-OU) (OU) | 59 videó, 7 óra | Yamada-darabok és új dalok, egy ember énekli és játssza őket; shamisen-dalok |
+| [Shimonoto Ayumi](videos.md#channel-SH) (SH) | 34 videó, 9 óra | Új zene éneklő kotósra, zeneszerzők beszélgetései, Yamada-darabok színpadon |
+| [Sohgakusha](videos.md#channel-SO) (SO) | 78 videó, 9 óra | A koto gondozása, zeneelmélet, alapgyakorlatok, darabok 25 húros kotóra |
+| [Nakai Tomoya](videos.md#channel-NT) (NT) | 50 videó, 7 óra | 25 húros koto, régi darabok új szólamokkal, a koto és az okinawai koto egymás mellett, mesék |
+| [Iseki Kazuhiro](videos.md#channel-IS) (IS) | 59 videó, 8 óra | A zene közben látható nyomtatott kotta, duók nyomás nélkül, együttjátszós változatok, shamisen-leckék |
+| [Asami Honoka](videos.md#channel-AH) (AH) | 42 videó, 4 óra | Koto szólamok önmagukban shakuhachisoknak, Miyagi, gyerekdalok, rövid popszólók |
+| [Fujimoto Akiko](videos.md#channel-FA) (FA) | 109 videó, 39 óra | ***Jiuta* és dalciklusok énekkel,** teljes egészében, sok társsal; kilenc teljes hangverseny |
+| [Uchiyama Koto Seisakusho](videos.md#channel-UY) (UY) | 15 videó, 1 óra | Pop- és filmzene két–hat kotóra, háromféle kotohossz összehasonlítva, elektromos kotók |
 | [Más csatornák](videos.md) | Global Koto Music Network, Rerin Koto Kai, *Gaku*, az archívum | Más oldalakon írunk róluk |
 
-**Honnan vannak a jegyzetek:** a címekből és a videók alatti leírásokból, minden videó képeiből [V], a leckék beszédéből [T], és a hangból mért adatokból [M]. A K, TM, KM és MK videókból három-három képet néztünk meg, az S videókból egyet-egyet. **Nem hallgattuk végig mindet az elejétől a végéig.**
+**Honnan vannak a jegyzetek:** a címekből és a videók alatti leírásokból, minden videó képeiből [V], a leckék beszédéből [T], és a hangból mért adatokból [M]. Minden videóból három-négy képet néztünk meg, az S és RE videókból egyet-egyet. **Nem hallgattuk végig mindet az elejétől a végéig.**
 
 <!-- video_index#02 -->
 ## Okimasa Kazushi 沖政一志

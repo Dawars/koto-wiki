@@ -21,6 +21,7 @@
 | The strings lie on a curve, so the wrist must change along the way. It has to drop clearly for the near strings (to, i, kin). | [Hitori-goto 4:12](@1694), [Rena 2:06](@1695) |
 | Keep the hand soft and rounded: as if holding an egg (Hasegawa) or a basketball (Kajigano). | [Hasegawa 0:21](@1696), [Kajigano 2:06](@1697) |
 | Lean the body slightly forward for the far, low strings, unless your arms are very long. This keeps the thumb straight. | [Kajigano 9:06](@1698) |
+| Leave the string that is still ringing alone. Touch a string only just before you play it. [V] | [Rena, short, 0:31](@5643) |
 
 **Common mistakes:**
 

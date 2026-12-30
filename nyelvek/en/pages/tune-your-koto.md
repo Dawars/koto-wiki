@@ -47,6 +47,8 @@
 | For old pieces 4, 6, 9 and 斗 are often tuned slightly low: the needle stands a little left of the middle [V]. Koto Laboratory agrees for the half steps and calls it a matter of feeling. | [Fukuda 4:12](@2897), [Koto Laboratory 4:12](@2887) |
 | Song helps, **only when 1 is the low D, an octave below 5** (一は五の乙): 1-2 = the start of *Auld Lang Syne* (蛍の光), a fourth; 1-3 = the start of *Twinkle, twinkle*, a fifth; 3-4 and 5-6 = a half step, as in the intro of Yamaguchi Momoe's *Cosmos*. | [Kajigano 4:54](@2898), [Kajigano 6:18](@2899), [Kajigano 7:00](@2900), [Kajigano 7:42](@2901), [Kajigano 8:45](@2902) |
 | If the score says nothing about 1, it is the same note as 5 in most cases. In old pieces 1 is mostly the high one. | [Kajigano 5:15](@2903), [Kajigano 5:36](@2904), [also on a slide, V 2:48](@2905) |
+| **Another order, from string 1** when 1 is the low D: 2 and 3 each against 1, then 4 against 3, 5 as the octave of 1, 6 against 5, and the rest in octaves. | [Asuka 2:48](@5650), [Asuka 3:44](@5651), [Asuka 4:12](@5652) |
+| **Against the clock:** put all strings out of tune, take string 1 from the tuner, and tune the rest by ear. Asuka needs 1 minute 11 seconds. The check afterwards shows a habit: 4 and 9, the upper notes of the half steps, came out a little high. | [Asuka 7:28](@5653), [Asuka 8:52](@5654), [Asuka 9:48](@5655) |
 | If two bridges are in each other's way, first move the next one further out, then tune. | [Koto Laboratory 5:57](@2906), [Koto Laboratory 6:18](@2907), [Koto Laboratory 7:00](@2908) |
 | Hold the bridge with the left hand and lift the string a little with the right ring finger while it moves. A falling bridge can make a hole in the koto. | [Koto Laboratory 6:18](@2907), [Koto Laboratory 6:39](@2909) |
 | New bridges just set: press every string down first, so that it stretches now and not after tuning. Keep the other hand on the bridge. | [Fukuda 0:00](@2910), [Fukuda 0:21](@2911) |
@@ -64,6 +66,8 @@
 | First set the reference pitch, usually 442 for koto; many tuners start at 440. On the tuner shown the button is called CALIB [V]. With other instruments, ask first [V]. | [Kajigano 3:09](@2920), [Kajigano 3:30](@2921) |
 | Hertz and cents are two different things. Hertz sets the A once (442). After that you only read cents: 100 cents = a half step, and the scale runs from −50 to +50. | [Yoshizaki 1:03](@2922), [Yoshizaki 2:06](@2923), [Yoshizaki 2:27](@2924), [Yoshizaki 2:48](@2925), [Yoshizaki 12:15](@2926) |
 | A tuner gives equal temperament. For Yoshizaki *hira-jōshi* then sounds thin; they prefer pure intervals set by ear, and say these differ from player to player. | [Yoshizaki 3:51](@2927), [Yoshizaki 4:12](@2928), [Yoshizaki 4:33](@2929) |
+| Asuka: tuning by pure intervals leaves much freedom, and for a sad old piece the half steps are taken a little low. With a piano, use equal temperament. So the piece and the partner decide. | [Asuka 1:24](@5656), [Asuka 1:52](@5657) |
+| The needle never rests on one string? Then the string may be [ringing against itself](strings.md). | [Sohgakusha 3:16](@5558) |
 | Pluck once and wait until the needle stands still. | [Kajigano 7:21](@2930), [Kajigano 7:42](@2931) |
 | Right end of the scale or ♯ lamp = too high, move the bridge left. ♭ = too low, move it right. | [Kajigano 4:33](@2932), [Kajigano 4:54](@2933), [Koto Laboratory 1:45](@2934), [Koto Laboratory 2:06](@2893) |
 

@@ -9,7 +9,7 @@ export const teruletek = {
   hangszer: ['A hangszer gondozása', 'Húrlábak, húrok, pengetők, tárolás, és ami a kotóból készül: a fa.'],
   zene: ['Zene, történet, előadók', 'Hagyományok, iskolák, darabok, és amit a felvételek elárulnak.'],
   'komponalas-es-atirat': ['Átirat és komponálás', 'Filmzene, anime, pop és saját darab kotóra: mi szól jól, honnan van kotta, mit szabad.'],
-  videok: ['Videók', 'Több mint ezerháromszáz videó szűrhető listában, és leckék magyar felirattal.'],
+  videok: ['Videók', 'Több mint kétezer videó szűrhető listában, és leckék magyar felirattal.'],
   segedlet: ['Szótár és források', 'Szavak, jelek, bizonytalanságok, és ami kimaradt.'],
 };
 

@@ -93,6 +93,20 @@ Bővebben: [Áthangolás darab közben](retuning-in-a-piece.md#before-you-start)
 - A kis, 4,7 cm-es húrláb akkor segít, ha a szomszéd húrláb útban van. A rendes 6 cm-es (129).
 - Régen tojásfehérjével rögzítették a pengetőt. Ma sokan keresnek valami egyszerűbbet (129): lásd [Hogy a pengető a helyén maradjon](before-a-performance.md#keep-the-picks-on).
 
+<!-- @new-from-known -->
+## Hogyan nő ki egy új darab egy ismertből?
+
+Két videóban (AS10, AS11) Asuka kotós a kamera előtt komponál, filmzenéből kiindulva:
+
+1. Hallgasd meg, aztán először a hangolást válaszd ki. [Asuka 10:04](@5637)
+2. Csak egyetlen dolgot tarts meg. A *Star Wars* zenéjéből ez az első néhány hang volt. A futó ritmus eleinte kimaradt, mert a darabnak a régi stílus felé kellett hajlania, és csak a vége felé tér vissza egy kicsit. [Asuka 19:42](@5638)
+3. Adj hozzá egy képet, például egy pillangót a világűrben, és arra improvizálj. [Asuka 14:48](@5639)
+4. Egy másik világot keress, ne feldolgozást. [Asuka 6:51](@5640)
+
+**Miért jó másnak a témájából kiindulni?** A saját darabjaidban a kéz a kedvenc mozdulataihoz és akkordjaihoz tér vissza. Az idegen téma másik ajtót nyit. [Asuka 12:36](@5641)
+
+**Kezdetnek egyetlen húr is elég** (AS12): a hangját megváltoztathatod a húrláb elmozdításával, bal oldali nyomással vagy üveghangokkal. [Asuka 1:00](@5642)
+
 <!-- composing_for_koto#09 -->
 ## Olvasd fenntartással
 

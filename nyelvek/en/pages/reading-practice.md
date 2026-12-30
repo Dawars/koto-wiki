@@ -80,6 +80,20 @@ The order is good for learning: it adds one thing at a time.
 
 Then a riddle in three-beat bars, in a C major tuning: "2 . 2, 3, 2 / 5, 4, ○ / 2 . 2, 3, 2 / 6, 5, ○ …". By its notes it is *Happy Birthday* [our reading; the title is not in the transcript]. [sheet: Nerd Nite talk 7:13](@559), [said aloud: Nerd Nite talk 8:03](@560)
 
+<!-- @printed-page -->
+## Follow a printed page while it is played
+
+The composer [Iseki Kazuhiro](videos.md#channel-IS) shows the real printed scores of seven pieces while they are played. They use boxes. Start with [*Mori e* 杜へ](@413), a duet of three minutes.
+
+1. **Tuning,** at the right edge [V]: D A C D F G A C D E F G A, the same for both kotos.
+2. **Speed:** ♩ = 106, four beats in a bar. One column has 16 boxes, so it lasts about nine seconds.
+3. **I and II** on top: the right column of each pair is the first koto, the left one the second. Read both at the same time.
+4. **First pair of columns:** only 巾 and 為, plucked with a finger of the left hand (*Pizz*). The hooks ヽ mean "the same again".
+5. **Second pair:** thick line and dots, so you hear it twice, from about [0:10](@5620) and [0:19](@5621).
+6. **Third pair:** 巾 and 為 again, from about [0:28](@5622).
+
+We compared the last three steps with the sound, and they fit [M]. After that, try [*Aoba no mori*](@5286), where the two kotos move together at first.
+
 <!-- reading_koto_scores#12 -->
 ## Not everything in the lessons is true for every score
 

@@ -84,6 +84,10 @@ for (const t of teruletek) {
 // a bare YouTube id in the text becomes the channel's name with a link
 const csatornanev = id => { const c = youtube[id][0]; return (CSATORNANEV[c] || c || T.js.video).replace(/[\[\]|]/g, ''); };
 for (const [k, s] of resz) if (/(?<![\w-])[\w-]{11}(?![\w-])/.test(s)) resz.set(k, s.replace(/\[([\w-]{11})(?=[ \]])/g, (m, i) => youtube[i] ? '[' + csatornanev(i) : m).replace(/(?<![\w=/@.-])([\w-]{11})(?![\w-])/g, (m, i) => youtube[i] ? `[${csatornanev(i)}](https://www.youtube.com/watch?v=${i})` : m));
+// the numbers of our video list (K1, FA64) become links that open the film; inside links, code and headings they stay as they are
+const videoSzam = new Map(); for (const f of existsSync(join(D, 'videok')) ? readdirSync(join(D, 'videok')).filter(f => /^videok_\w+\.tsv$/.test(f)) : []) for (const l of readFileSync(join(D, 'videok', f), 'utf8').split('\n')) { const m = l.match(/^([A-Z]+\d+)\t\[(?:[^\[\]]|\[[^\]]*\])*\]\((@\d+)\)/); if (m) videoSzam.set(m[1], m[2]); }
+const szamok = s => s.split(/(^#.*$|`[^`]*`|!?\[(?:[^\[\]]|\[[^\]]*\])*\]\((?:[^()\s]|\([^)]*\))*\))/m).map((x, i) => i % 2 ? x : x.replace(/(?<![\w@#./♯♭*-])(K|TM|KM|MK|AS|RE|YZ|KT|SG|OU|SH|SO|NT|IS|AH|FA|UY|S)(\d{1,3})(?![\w\]*♯♭])/g, (m) => videoSzam.has(m) ? `[${m}](${videoSzam.get(m)})` : m)).join('');
+for (const [k, s] of resz) if (/[A-Z]\d/.test(s)) resz.set(k, szamok(s));
 const horgonyNev = (cim, f) => { const s = slug(cim); return s === 'resz' ? f.replace(/[^a-z0-9]+/gi, '-') : s; };      // a heading without Latin letters gets the name of its section
 const headOf = s => { const m = s.match(/^\s*(#{1,4}) (.*)$/m); return m ? { n: m[1].length, t: m[2] } : { n: 2, t: '' }; };
 for (const o of oldalak) {
@@ -102,11 +106,11 @@ for (const k of resz.keys()) if (!used.has(k) && !/^(@|video_index#)/.test(k)) w
 const CSATORNA = { K: 'Okimasa Kazushi', TM: 'T. Miwa', KM: 'Kotomen', S: 'Koto-studio 仁', MK: 'Kobayashi Mayuko' };
 const secCh = n => n <= 15 ? 'K' : n <= 24 ? 'TM' : n <= 38 ? 'KM' : n <= 42 ? 'S' : n <= 47 ? 'MK' : '';
 const lap = k => lapNev(N, k) + '.html';      // the address of a page in this language
-/** 'thumb.md', 'thumb.md#what-the-teachers-say', '#…' on the same page (itt: its English address), 'videos.md#group-17' and 'videos.md#archive' for the filtered list */
+/** 'thumb.md', 'thumb.md#what-the-teachers-say', '#…' on the same page (itt: its English address), 'videos.md#group-17', 'videos.md#channel-FA' and 'videos.md#archive' for the filtered list */
 function pageLink(u, itt) {
   let [f, a] = u.split('#'); f = f.replace(/\.md$/, '') || itt; const k = ANGOL.kulcs.get(f); if (!k) return null;
   if (!a) return lap(k); a = decodeURIComponent(a); if (a === 'jelek' || a === 'correct') return lap(k) + '#' + a;
-  if (k === 'videok') { const n = a.match(/^group-(\d+)$/)?.[1], c = a === 'archive' ? T.video.archivum : CSATORNA[secCh(+n)]; return `${lap(k)}#csatorna=${encodeURIComponent(c)}${n ? '&csoport=' + n : ''}`; }
+  if (k === 'videok') { const n = a.match(/^group-(\d+)$/)?.[1], c = a === 'archive' ? T.video.archivum : a.startsWith('channel-') ? videoAlap.find(r => r.sec.startsWith(a.slice(8) + '#'))?.cs || (warn('no such channel: ' + u), '') : CSATORNA[secCh(+n)]; return `${lap(k)}#csatorna=${encodeURIComponent(c)}${n ? '&csoport=' + n : ''}`; }
   const id = ANGOL.horgony.get(f + '#' + a), h = hely.get(id); if (!h) { warn(`no such heading: ${u} (from ${itt})`); return lap(k); }
   return h.o.slug + '.html' + (h.id ? '#' + h.id : '');
 }
@@ -226,7 +230,7 @@ for (const id of felirattal) { const p = `feliratok/${id}.${N.kod}.vtt`; if (!ex
 
 // which caption track YouTube has for a film: 'ja' made by hand, 'ja*' automatic; films without captions are not listed
 write('js/youtube-felirat.js', `window.YTFELIRAT = ${JSON.stringify(Object.fromEntries(Object.entries(youtube).filter(([i, v]) => v[3] && v[3] !== '?' && !felirattal.has(i)).map(([i, v]) => [i, v[3]])))};\n`);
-const videok = videolista({ T, alap: videoAlap, F: join(D, 'videok'), cimek, youtube, feliratok, CSATORNA, secCh, leckesorok, warn, lap });
+const videok = videolista({ T, alap: videoAlap, F: join(D, 'videok'), cimek, youtube, feliratok, CSATORNA, secCh, leckesorok, warn, lap, page: u => pageLink(u, 'videos') });
 write('js/videok-adat.js', `window.VIDEOK = ${JSON.stringify({ kategoriak: T.fajtak, sorok: videok })};\n`);
 let db = 0;
 for (const o of oldalak) {

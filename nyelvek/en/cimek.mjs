@@ -10,7 +10,7 @@ export const teruletek = {
   hangszer: ['Instrument care', 'Bridges, strings, picks, storage, and what the koto is made of: the wood.', 'instrument'],
   zene: ['Music, history, players', 'Traditions, schools, pieces, and what the recordings give away.', 'music'],
   'komponalas-es-atirat': ['Arranging, composing', 'Film music, anime, pop and your own pieces on the koto: what sounds good, where to find scores, what is allowed.', 'arranging'],
-  videok: ['Videos', 'More than thirteen hundred videos in a list you can filter, and where to begin.', 'videos'],
+  videok: ['Videos', 'More than two thousand videos in a list you can filter, where to begin, and lessons with English subtitles.', 'videos'],
   segedlet: ['Reference', 'Words, signs, doubts, and what was left out.', 'reference'],
 };
 

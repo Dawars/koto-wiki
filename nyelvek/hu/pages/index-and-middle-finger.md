@@ -20,6 +20,7 @@
 | Akkordfelbontásnál ívben fordítsd a kezed a hüvelykujjad körül, hogy a sarok a húrokon maradjon. | [Ono 1:45](@1798) |
 | A *ton-kara-ten* és a *kara-kara-ten* mintában a két utolsó, gördülő hangra vigyázz: ezeken múlik, hogyan szól az egész. | [Ono 3:09](@1799), [Ono 3:30](@1800) |
 | Törekedj arra, hogy a hüvelyk-, a mutató- és a középső ujjad egyformán szóljon. | [Ono 2:27](@1801), [Ono 4:33](@1802) |
+| A pengető sarkától és az alacsonyan tartott tenyértől sem csattan a pengető a húron. [V] | [Rena, rövid videó](@4667) |
 
 **Gyakori hibák:**
 

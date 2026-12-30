@@ -44,6 +44,36 @@
 
 **A mi ellenőrzésünk [M]:** ennek a leckének a hangjában az 5. húr kb. 295 Hz (D4), a *kin* bal oldala kb. 165 Hz (E3), erős felhanggal 329 Hz-en. A táblázat szerint ez a koto „nyolcas”, ahogy a videóban is mondják. Az „ugyanaz a hang, mint az 5.” tehát csak a hang *nevére* értendő: a *kin* bal oldala egy oktávval mélyebben szól. Számításunk szerint a „hatosnál” a 2 : 1 a bal és a jobb oldali rész aránya.
 
+<!-- @tightness-string-7 -->
+### Ugyanez a próba a 7. húrral
+
+Hangold a 7. húrt G-re, pengesd meg a húrlábától balra, és hasonlítsd össze. Az azonos nevű hangok számítanak, bármelyik oktávban:
+
+| A 7. húr bal oldala | Feszesség | Ugyanaz, mint ez a húr | Link |
+|---|---|---|---|
+| G | hatos | 2 | [Sohgakusha 2:20](@5548) |
+| G♯ | hetes | félhanggal a 2. fölött | [Sohgakusha 2:48](@5549) |
+| A | nyolcas | 3 | [Sohgakusha 1:52](@5550), [Sohgakusha 2:20](@5548) |
+
+- **Végezd el mindkét próbát,** a 巾 (13.) és a 7. húrral is. A kettő együtt megmutatja, egyenletesen van-e húrozva a koto. [Sohgakusha 2:20](@5551)
+- Nyolcas fölött is vannak számok, de a tízes és a tizenegyes már „nagyon különleges”. [Sohgakusha 3:44](@5552)
+- **Nem minden bolt húroz egyenletesen.** Van, amelyik a 7. húr fölött lépésről lépésre feszesebbre köt, van, amelyik az 5., 7. és 10. húrnak ad egy kicsit többet, és van, amelyik megkérdezi, régi vagy új darabokat játszol-e. [Sohgakusha 2:20](@5551), [Sohgakusha 3:16](@5553)
+
+<!-- @furiwake -->
+## Amikor egy húr saját magával zeng 振り分け (*furiwake*)
+
+**Röviden:** Ha egy húr furcsán szól, vagy a hangoló mutatója nem áll meg, pengesd meg a húrt a húrláb „rossz” oldalán. Ha ugyanazt a hangot hallod egy oktávval mélyebben, akkor az a rész vele zeng. Lazíts egy kicsit a húron.
+
+| Tanács | Ki mondja |
+|---|---|
+| **Mi ez?** A húrlábtól balra eső rész ugyanazt a hangot adja, mint a megszólaltatott rész, csak egy oktávval mélyebben. Erősen vele rezeg, és csak ezen az egy húron. | [Sohgakusha 0:56](@5554), [Sohgakusha 1:52](@5555) |
+| **Így hallod meg:** amikor a bal kéz a nyomáshoz a húrhoz ér, azonnal megváltozik a hangszín, mert a kéz elnémítja a vele zengő részt. | [Sohgakusha 2:20](@5556), [Sohgakusha 2:48](@5557) |
+| **Így látod meg:** a hangoló mutatója nem nyugszik meg, akárhányszor próbálod. | [Sohgakusha 3:16](@5558) |
+| Kvinttel is előfordul, kicsit gyengébben. Figyeld a 9. és a 10. húrt, ezeket sokszor nyomod. | [Sohgakusha 4:12](@5559), [Sohgakusha 4:40](@5560) |
+| **A „hatosnál” gyakori:** ha a 7. húr G, akkor a bal oldali része is G. | [Sohgakusha 0:28](@5561), [Sohgakusha 0:56](@5554) |
+| **A megoldás:** lazítsd meg egy kicsit azt az egy húrt. Feszesebbre húzni otthon nehéz. | [Sohgakusha 5:36](@5562), [Sohgakusha 6:04](@5563) |
+| Minden áthangolás után ellenőrizd újra, mert a húrláb olyankor máshol áll. | [Sohgakusha 6:04](@5563) |
+
 <!-- teachers_strings_and_picks#09 -->
 ## Vastagság: 17; 17,5; 18
 

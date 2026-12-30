@@ -55,7 +55,7 @@ Ikuta Kengyō 生田検校 (1656–1715)
       │     └─ Tagawa kōtō 田川勾当
       │        └─ Miyahara Kengyō 宮原検校 (died 1864) ··· KYUSHU line 九州系
       ├─ Kawarazaki Kengyō 河原崎検校 ··· KYOTO, upper line 京生田流上派 (Hagiwara Seigin)
-      ├─ Urasaki Kengyō 浦崎検校
+      ├─ Urazaki Kengyō 浦崎検校
       │  └─ Yaezaki Kengyō 八重崎検校 ··· KYOTO, lower line 京生田流下派
       │     └─ Matsuno 松野検校 and Mitsuzaki 光崎検校
       │        └─ Kuzuhara kōtō 葛原勾当 (1812–1882) ··· CHŪGOKU line 中国系

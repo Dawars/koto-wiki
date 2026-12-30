@@ -34,3 +34,22 @@
 - **How long to soak.** Yoshizaki leaves picks in water for 30 minutes and has seen no damage in 50 years. Asami uses warm water and only dips, because ivory left lying in it gets thin. [Yoshizaki 1:03](@2588), [Asami 1:03](@2590)
 - **Angle.** Kajigano likes 90° but has a straight thumb; with a bent-back thumb another angle may suit you. [Kajigano 13:18](@2613), [Kajigano 13:39](@2614)
 - Rings that are already slit are on sale (gold and silver ones in the video). Yoshizaki has not tried them. [Yoshizaki 6:18](@2627), [Yoshizaki 6:39](@2628)
+
+<!-- @ring-fourth-teacher -->
+### A fourth teacher, in more detail
+
+- **Shape the pocket first,** before any glue: push the two folds outwards with a blunt paper knife. This keeps them away from your finger later. [Sohgakusha 7:00](@5585), [Sohgakusha 7:56](@5586)
+- If the layers have split where they shouldn't, put a drop of wood glue there and let it dry before you go on. [Sohgakusha 5:08](@5587)
+- Press in turns: push the plate to the bottom, press the inside outwards, push again. Slowly and many times. [Sohgakusha 14:00](@5588), [Sohgakusha 16:20](@5589)
+- **Set your own angle while the glue is wet.** That is the point of doing it yourself. How far the finger bends back decides if the plate should stand up or lie flatter. [Sohgakusha 18:12](@5590), [Sohgakusha 18:40](@5591)
+- Leave it alone for one to two hours. [Sohgakusha 21:00](@5592)
+
+## Making a ring smaller
+
+This works with the white ring called *yotsukawa* 四つ革, which has a sewn seam:
+
+1. Cut the thread of the seam with a blade and pull it out. [Sohgakusha 0:56](@5593), [Sohgakusha 1:24](@5594)
+2. Make the four old holes bigger with an awl. [Sohgakusha 2:48](@5595)
+3. Cut a little off both edges. **Less than 1 mm on each side** already changes the size a lot. [Sohgakusha 3:44](@5596)
+4. Try it on, then sew a cross through the four holes with a short needle and cotton thread, and knot it. [Sohgakusha 5:08](@5597), [Sohgakusha 5:36](@5598)
+5. Put a thin layer of wood glue on the thread, so that it doesn't loosen. The teacher does this with new bought rings too. [Sohgakusha 9:20](@5599), [Sohgakusha 9:48](@5600)

@@ -20,6 +20,7 @@
 | In broken chords, turn the hand in a curve around the thumb to keep the corner on the strings. | [Ono 1:45](@1798) |
 | In the patterns ton-kara-ten and kara-kara-ten, take care of the last two flowing notes: they decide how the whole pattern sounds. | [Ono 3:09](@1799), [Ono 3:30](@1800) |
 | Aim for the same tone from thumb, index and middle finger. | [Ono 2:27](@1801), [Ono 4:33](@1802) |
+| The corner of the pick and a low palm also keep the pick from slapping the string. [V] | [Rena, short](@4667) |
 
 **Common mistakes:**
 

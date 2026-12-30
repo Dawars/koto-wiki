@@ -4,9 +4,9 @@
 - Which channels we went through, and what each of them is good for.
 
 <!-- video_index#00 -->
-A short note on each video in our collection, so that other pages can point to it. Written on 24 and 25 December 2026.
+A short note on each video in our collection, so that other pages can point to it. Written from 24 to 29 December 2026.
 
-**How to refer to a video:** use its number and link to its section, for example *K1* or *S1*. Numbers stay the same; new videos get new numbers at the end.
+**How to refer to a video:** use its number and link to its section, for example *K1* or *S1*. Some numbers are missing, because we left out clips of a few seconds. Numbers stay the same; new videos get new numbers at the end.
 
 | Channel | What we have | Good for |
 |---|---|---|
@@ -15,9 +15,22 @@ A short note on each video in our collection, so that other pages can point to i
 | [Kotomen](#kotomen-箏男) (KM) | 610 videos, 57 hours | Lessons with free scores, *Tenkyū*, *Ryūseigun* and *Setsugekka ni yosete* part by part, *Haru no umi* many times, new music |
 | [Koto-studio 仁](#koto-studio-仁) (S) | 133 videos, 12.8 hours, 81 pieces | Finding pieces to play, above all duets |
 | [Kobayashi Mayuko](#kobayashi-mayuko-小林真由子) (MK) | 56 videos, 5.6 hours | Modern duos and solos, jazz, children learning from first pieces to contests |
+| [Asuka](videos.md#channel-AS) (AS) | 97 videos, 5 hours | *Jiuta* songs with voice, own pieces, improvisations, composing in front of the camera |
+| [Rena](videos.md#channel-RE) (RE) | 225 shorts | Covers of anime, film and pop, some with a score to buy |
+| [Yoshizaki Katsuhiko](videos.md#channel-YZ) (YZ) | 29 videos, 4 hours | The composer playing: second koto parts to play along with, two recitals, 17-string koto |
+| [Koten no shinzui](videos.md#channel-KT) (KT) | 15 videos, 5 hours | What old pieces are about, told and played by a trio of koto, shamisen and shakuhachi |
+| [Koto Sangen](videos.md#channel-SG) (SG) | 100 videos, 21 hours | Old pieces of the Yamada school with song, part by part, hands close up |
+| [Ōkura Kozue](videos.md#channel-OU) (OU) | 59 videos, 7 hours | Yamada pieces and new songs, sung and played by one person; shamisen songs |
+| [Shimonoto Ayumi](videos.md#channel-SH) (SH) | 34 videos, 9 hours | New music for a singing koto player, composers' talks, Yamada pieces on stage |
+| [Sohgakusha](videos.md#channel-SO) (SO) | 78 videos, 9 hours | Care of the koto, music theory, basic exercises, pieces for 25 strings |
+| [Nakai Tomoya](videos.md#channel-NT) (NT) | 50 videos, 7 hours | 25-string koto, old pieces with new parts, the koto beside the Okinawan koto, stories |
+| [Iseki Kazuhiro](videos.md#channel-IS) (IS) | 59 videos, 8 hours | Printed tab shown while the music plays, duets without presses, play-along versions, shamisen lessons |
+| [Asami Honoka](videos.md#channel-AH) (AH) | 42 videos, 4 hours | Koto parts alone for a shakuhachi player, Miyagi, children's songs, short pop solos |
+| [Fujimoto Akiko](videos.md#channel-FA) (FA) | 109 videos, 39 hours | ***Jiuta* and song suites with voice,** complete, with many partners; nine full concerts |
+| [Uchiyama Koto Seisakusho](videos.md#channel-UY) (UY) | 15 videos, 1 hour | Pop and film for two to six kotos, three koto lengths compared, electric kotos |
 | [Other channels](videos.md) | Global Koto Music Network, Rerin Koto Kai, *Gaku*, the archive | Described on other pages |
 
-**Where the notes come from:** the titles and the texts under the videos, pictures from each video [V], the lessons' speech [T], and notes measured from the sound [M]. We looked at three pictures of each K, TM, KM and MK video and one of each S video. **We have not listened to them all from start to end.**
+**Where the notes come from:** the titles and the texts under the videos, pictures from each video [V], the lessons' speech [T], and notes measured from the sound [M]. We looked at three or four pictures of each video, and at one of each S and RE video. **We have not listened to them all from start to end.**
 
 <!-- video_index#02 -->
 ## Okimasa Kazushi 沖政一志

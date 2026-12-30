@@ -80,6 +80,20 @@ Tanulásra jó ez a sorrend: mindig csak egy új dolgot tesz hozzá.
 
 Utána egy rejtvény jön háromütéses ütemekben, C-dúr hangolásban: „2 . 2, 3, 2 / 5, 4, ○ / 2 . 2, 3, 2 / 6, 5, ○ …”. A hangjai alapján ez a *Happy Birthday* [a mi olvasatunk; a cím nem szerepel a leiratban]. [lap: Nerd Nite-előadás 7:13](@559), [hangosan felolvasva: Nerd Nite-előadás 8:03](@560)
 
+<!-- @printed-page -->
+## Kövess egy nyomtatott kottalapot, miközben szól
+
+[Iseki Kazuhiro](videos.md#channel-IS) zeneszerző hét darab valódi, nyomtatott kottáját mutatja, miközben szól a zene. Négyzethálós kották. Kezdd a [*Mori e* 杜へ](@413) című háromperces duóval.
+
+1. **Hangolás,** a jobb szélen [V]: D A C D F G A C D E F G A, mindkét kotón ugyanaz.
+2. **Tempó:** ♩ = 106, négy ütés egy ütemben. Egy oszlopban 16 négyzet van, vagyis egy oszlop nagyjából kilenc másodperc.
+3. **I és II** felül: minden pár jobb oszlopa az első koto, a bal a második. Olvasd a kettőt egyszerre.
+4. **Az első oszloppár:** csak a 巾 és a 為 húr, a bal kéz egyik ujjával pengetve (*Pizz*). A ヽ kampók jelentése: „még egyszer ugyanaz”.
+5. **A második pár:** vastag vonal és pontok, tehát kétszer hallod, kb. [0:10](@5620)-tól és [0:19](@5621)-től.
+6. **A harmadik pár:** megint a 巾 és a 為 húr, kb. [0:28](@5622)-tól.
+
+Az utolsó három lépést összevetettük a hanggal, és egyezik [M]. Ezután próbáld meg az [*Aoba no mori*](@5286) című darabot, ott a két koto eleinte együtt mozog.
+
 <!-- reading_koto_scores#12 -->
 ## Nem minden igaz minden kottára, ami a leckékben elhangzik
 

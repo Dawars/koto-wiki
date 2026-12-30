@@ -44,6 +44,36 @@
 
 **Our check [M]:** in the sound of this lesson string 5 is about 295 Hz (D4), and the left side of 巾 about 165 Hz (E3) with a strong overtone at 329 Hz. By the table this koto is tied at "eight", as they say. So "the same note as 5" means the same note *name*: the left side of 巾 sounds an octave lower. By calculation for "six", the 2 to 1 is left part to right part.
 
+<!-- @tightness-string-7 -->
+### The same test with string 7
+
+Tune 7 to G, pluck it to the left of its bridge, and compare. Notes with the same name count, in any octave:
+
+| Left side of 7 gives | Tightness | Same as string | Link |
+|---|---|---|---|
+| G | six | 2 | [Sohgakusha 2:20](@5548) |
+| G♯ | seven | a half step above 2 | [Sohgakusha 2:48](@5549) |
+| A | eight | 3 | [Sohgakusha 1:52](@5550), [Sohgakusha 2:20](@5548) |
+
+- **Do both tests,** with 巾 and with 7. Together they show if the koto is tied evenly. [Sohgakusha 2:20](@5551)
+- Above eight the numbers go on, but ten and eleven are "very special". [Sohgakusha 3:44](@5552)
+- **Not every shop ties evenly.** Some go tighter step by step above 7, some give 5, 7 and 10 a little more, some ask if you play old or new pieces. [Sohgakusha 2:20](@5551), [Sohgakusha 3:16](@5553)
+
+<!-- @furiwake -->
+## A string that rings against itself 振り分け (furiwake)
+
+**In short:** If one string sounds odd, or the tuner needle won't rest, pluck it on the wrong side of its bridge. If you hear the same note an octave lower, that part is ringing along. Loosen the string a little.
+
+| Point | Who says it, with link |
+|---|---|
+| **What it is:** the part left of the bridge sounds the same note as the part you play, an octave lower. It answers strongly, only on this string. | [Sohgakusha 0:56](@5554), [Sohgakusha 1:52](@5555) |
+| **You hear it** when the left hand touches the string for a press: the tone changes at once, because the hand stops the ringing part. | [Sohgakusha 2:20](@5556), [Sohgakusha 2:48](@5557) |
+| **You see it** on the tuner: the needle won't settle, however often you try. | [Sohgakusha 3:16](@5558) |
+| A fifth does it too, a little less. Watch 9 and 10, which you press often. | [Sohgakusha 4:12](@5559), [Sohgakusha 4:40](@5560) |
+| **It is common at "six":** with 7 on G the left part of 7 is then a G as well. | [Sohgakusha 0:28](@5561), [Sohgakusha 0:56](@5554) |
+| **The cure:** make that one string a little looser. Tightening it is hard to do yourself. | [Sohgakusha 5:36](@5562), [Sohgakusha 6:04](@5563) |
+| Check again after every change of tuning, because the bridge then stands somewhere else. | [Sohgakusha 6:04](@5563) |
+
 <!-- teachers_strings_and_picks#09 -->
 ## Thickness: 17, 17.5, 18
 

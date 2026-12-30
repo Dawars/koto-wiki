@@ -47,6 +47,8 @@
 | Régi darabokhoz a 4., 6., 9. és 斗 húrt gyakran kicsit mélyebbre hangolják: a mutató valamivel a középvonaltól balra áll [V]. A Koto Laboratory a félhangoknál egyetért ezzel, és érzés dolgának tartja. | [Fukuda 4:12](@2897), [Koto Laboratory 4:12](@2887) |
 | Dallamok segítségnek, **de csak akkor, ha az 1. húr a mély D, egy oktávval az 5. alatt** (一は五の乙): 1–2 = az *Auld Lang Syne* (蛍の光) eleje, kvart; 1–3 = a *Twinkle, twinkle* eleje (nálunk *Hull a pelyhes fehér hó*), kvint; 3–4 és 5–6 = félhang, mint Yamaguchi Momoe *Cosmos* című dalának bevezetőjében. | [Kajigano 4:54](@2898), [Kajigano 6:18](@2899), [Kajigano 7:00](@2900), [Kajigano 7:42](@2901), [Kajigano 8:45](@2902) |
 | Ha a kotta nem ír semmit az 1. húrról, akkor az többnyire ugyanaz a hang, mint az 5. Régi darabokban az 1. húr általában a magas. | [Kajigano 5:15](@2903), [Kajigano 5:36](@2904), [dián is, V 2:48](@2905) |
+| **Egy másik sorrend, az 1. húrtól,** ha az 1. a mély D: a 2. és a 3. húr is az 1.-hez, aztán a 4. a 3.-hoz, az 5. az 1. oktávjaként, a 6. az 5.-hez, a többi oktávokkal. | [Asuka 2:48](@5650), [Asuka 3:44](@5651), [Asuka 4:12](@5652) |
+| **Időre:** hangold el az összes húrt, az 1.-t vedd a hangolóról, a többit fül után hangold be. Asukának 1 perc 11 másodperc kell hozzá. Az utólagos ellenőrzés egy szokást is megmutat: a 4. és a 9. húr, a félhangok felső hangja kicsit magas lett. | [Asuka 7:28](@5653), [Asuka 8:52](@5654), [Asuka 9:48](@5655) |
 | Ha két húrláb útban van egymásnak, először told kijjebb a következőt, és csak aztán hangolj. | [Koto Laboratory 5:57](@2906), [Koto Laboratory 6:18](@2907), [Koto Laboratory 7:00](@2908) |
 | Fogd a húrlábat a bal kezeddel, és a jobb gyűrűsujjaddal emeld meg kicsit a húrt, amíg mozog. Egy felboruló húrláb lyukat üthet a kotóba. | [Koto Laboratory 6:18](@2907), [Koto Laboratory 6:39](@2909) |
 | Ha most állítottad fel a húrlábakat, előbb nyomj le minden húrt, hogy most nyúljon meg, ne a hangolás után. A másik kezed maradjon a húrlábon. | [Fukuda 0:00](@2910), [Fukuda 0:21](@2911) |
@@ -64,6 +66,8 @@
 | Először állítsd be az alaphangot: a kotónál ez általában 442, sok hangoló viszont 440-ről indul. A bemutatott hangolón a gomb neve CALIB [V]. Ha más hangszerekkel játszol, előbb kérdezd meg [V]. | [Kajigano 3:09](@2920), [Kajigano 3:30](@2921) |
 | A hertz és a cent két külön dolog. A hertz egyszer beállítja az A-t (442). Utána már csak a centet nézed: 100 cent = egy félhang, és a skála −50-től +50-ig tart. | [Yoshizaki 1:03](@2922), [Yoshizaki 2:06](@2923), [Yoshizaki 2:27](@2924), [Yoshizaki 2:48](@2925), [Yoshizaki 12:15](@2926) |
 | A hangoló egyenletesen temperált hangolást ad. Yoshizaki szerint így a hirajōshi soványan szól; jobban szereti a fül után beállított tiszta hangközöket, és azt mondja, ezek játékosonként eltérnek. | [Yoshizaki 3:51](@2927), [Yoshizaki 4:12](@2928), [Yoshizaki 4:33](@2929) |
+| Asuka: a tiszta hangközökkel hangolás nagy szabadságot ad, és egy szomorú régi darabhoz kicsit mélyebbre veszik a félhangokat. Zongora mellett használj egyenletes temperálást. Vagyis a darab és a társ dönt. | [Asuka 1:24](@5656), [Asuka 1:52](@5657) |
+| Egy húron sosem áll meg a mutató? Lehet, hogy a húr [saját magával zeng](strings.md). | [Sohgakusha 3:16](@5558) |
 | Pengess egyszer, és várj, amíg a mutató megáll. | [Kajigano 7:21](@2930), [Kajigano 7:42](@2931) |
 | A skála jobb vége vagy a ♯ lámpa = túl magas, told a húrlábat balra. ♭ = túl mély, told jobbra. | [Kajigano 4:33](@2932), [Kajigano 4:54](@2933), [Koto Laboratory 1:45](@2934), [Koto Laboratory 2:06](@2893) |
 

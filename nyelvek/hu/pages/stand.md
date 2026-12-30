@@ -36,3 +36,12 @@
 - Tatamin vagy szőnyegen a gumi csak a csúszást akadályozza meg. A gondos megoldás: gumi az állvány alá mind a négy helyen. [Sohgakusha 8:45](@2682), [Sohgakusha 9:06](@2683), [Sohgakusha 9:27](@2684)
 - Ha a teremnek erősen zengő padlója van, a koto hangja elmosódhat, mint amikor a fürdőszobában énekelsz. Az állvány alá tett gumi ezt csillapítja. A hatás a gumi vastagságától és fajtájától függ: lehet bütykös párnagumi, vékony sima gumi, vagy a billegéshez használt kis darabok. [Sohgakusha 9:48](@2685), [Sohgakusha 10:09](@2686), [Sohgakusha 10:30](@2687), [Sohgakusha 10:51](@2688)
 - A nagyon tapasztalt kotoboltok még azzal is számolnak, hogyan változik a hang, amikor bejön a közönség. [Sohgakusha 11:33](@2689), [Sohgakusha 11:54](@2690)
+
+<!-- @wobble-second-lesson -->
+### Ugyanennek az iskolának a második leckéjéből
+
+- **A szokásos hiba a lenyomás.** Sokan a szájlapra teszik a kezüket, lefelé nyomják, és úgy billegtetik. A nyomás összezárja a rést, ezért úgy tűnik, minden rendben. Inkább emeld meg egy kicsit, és engedd el. [Sohgakusha 3:16](@5577), [Sohgakusha 3:44](@5578), [Sohgakusha 4:12](@5579)
+- **A rések átlósan helyezkednek el.** Ha a koto a fejnél a 巾 húr alatt lóg a levegőben, akkor a faroknál az 1. húr alatt is. [Sohgakusha 5:08](@5580)
+- **A koto billeg, vagy a padló egyenetlen?** A tatami sosem sík, ott csak a rést tudod kitölteni. [Sohgakusha 1:52](@5581)
+- **Milyen gumit?** A boltok a *koto no za* 箏の座 nevű vastag alátétet darabolják fel, amely a régi kotoállványok lába alá való. A vékonyabb gumi is jó. A puha, szivacsos nem. [Sohgakusha 6:04](@5582), [Sohgakusha 7:00](@5583)
+- Egy darab gyakran nem elég. A leckében a második szünteti meg a billegést. [Sohgakusha 7:56](@5584)

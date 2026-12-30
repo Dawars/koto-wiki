@@ -34,3 +34,22 @@
 - **Meddig áztasd.** Yoshizaki 30 percre vízben hagyja a pengetőt, és 50 év alatt nem látott rajta kárt. Asami meleg vizet használ, és csak belemártja, mert a vízben hagyott elefántcsont elvékonyodik. [Yoshizaki 1:03](@2588), [Asami 1:03](@2590)
 - **A szög.** Kajigano a 90°-ot szereti, de egyenes a hüvelykujja; ha a tiéd hátrahajlik, más szög is jó lehet neked. [Kajigano 13:18](@2613), [Kajigano 13:39](@2614)
 - Kapható előre felhasított gyűrű is (a videóban arany és ezüst színű). Yoshizaki még nem próbálta. [Yoshizaki 6:18](@2627), [Yoshizaki 6:39](@2628)
+
+<!-- @ring-fourth-teacher -->
+### Egy negyedik tanár, részletesebben
+
+- **Először a zsebet formázd meg,** még ragasztó előtt: egy tompa papírvágó késsel nyomd kifelé a két hajtást. Így később nem nyomják az ujjadat. [Sohgakusha 7:00](@5585), [Sohgakusha 7:56](@5586)
+- Ha a rétegek ott is szétváltak, ahol nem kellene, tégy oda egy csepp faragasztót, és várd meg, amíg megszárad. [Sohgakusha 5:08](@5587)
+- Felváltva nyomd: told le a lapot az aljáig, nyomd kifelé a belsejét, aztán told le újra. Lassan, sokszor. [Sohgakusha 14:00](@5588), [Sohgakusha 16:20](@5589)
+- **A saját szögedet addig állítsd be, amíg nedves a ragasztó.** Ezért érdemes otthon csinálni. Attól függ, mennyire hajlik hátra az ujjad, hogy a lap meredekebben vagy laposabban álljon-e. [Sohgakusha 18:12](@5590), [Sohgakusha 18:40](@5591)
+- Egy-két óráig ne nyúlj hozzá. [Sohgakusha 21:00](@5592)
+
+## A gyűrű szűkítése
+
+A *yotsukawa* 四つ革 nevű fehér gyűrűvel működik, mert azon varrás van:
+
+1. Vágd el pengével a varrás cérnáját, és húzd ki. [Sohgakusha 0:56](@5593), [Sohgakusha 1:24](@5594)
+2. A négy régi lyukat tágítsd ki árral. [Sohgakusha 2:48](@5595)
+3. Vágj le egy keveset mindkét szélből. **Oldalanként 1 mm-nél kevesebb** is sokat változtat a méreten. [Sohgakusha 3:44](@5596)
+4. Próbáld fel, aztán rövid tűvel és pamutcérnával varrj keresztet a négy lyukon át, és csomózd el. [Sohgakusha 5:08](@5597), [Sohgakusha 5:36](@5598)
+5. Kend be a cérnát vékonyan faragasztóval, hogy ki ne lazuljon. A tanár az új, boltban vett gyűrűkkel is így tesz. [Sohgakusha 9:20](@5599), [Sohgakusha 9:48](@5600)

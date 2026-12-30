@@ -68,6 +68,21 @@ Linkek: sötét [Yoshizaki 11:33](@2854), [Yoshizaki 11:54](@2855), [Yoshizaki 1
 | Ha nincs abszolút hallásod, énekeld a hirajōshit így: *mi lá ti dó mi fá lá ti dó mi fá lá ti*. | [Yoshizaki 1:45](@2870), [Yoshizaki 2:06](@2871) |
 | Nyilak a kottában: egyszerű nyíl = félhang, kéthegyű nyíl = egészhang [V]. | [Yoshizaki 0:21](@2872), [Yoshizaki 2:27](@2819) |
 
+<!-- @one-scale-three-strings -->
+### Ugyanez a gondolat egy másik iskolától
+
+A kották azt írják, hogy a *kumoit* és a *nakazorát* a *hirajōshi* átállításával kapod meg. Ez kényelmes út, de nem innen erednek, mondja a [Sohgakusha](videos.md#channel-SO) tanára. Mindegyik ugyanaz a sötét hangsor, csak más húrról indul [[D]](@5169):
+
+| Innen építed a hangsort | Ezt mozdítsd | Másold feljebb | Eredmény |
+|---|---|---|---|
+| 5. húr | – | – | *Hirajōshi* |
+| 2. húr | a 3.-at félhanggal le, a 4.-et egészhanggal fel | a 8.-at a 3.-ról, a 9.-et a 4.-ről | *Kumoi* [V] [Sohgakusha 0:28](@5601) |
+| 3. húr | a 6.-ot félhanggal fel, a 7.-et egészhanggal le | a 斗 húrt a 6.-ról, a 為 húrt a 7.-ről | *Nakazora* [V] [Sohgakusha 0:28](@5602) |
+
+- **Miért marad „rossz” a 2. húr a *nakazorában*?** Ha a 7.-hez hangolnád, illene a hangsorba, de akkor hamis lenne az 1. és a 2. húr mély akkordja (*shan*). Ezért az 1. és a 2. megtartja a *hirajōshi* hangját. [V] [Sohgakusha 2:27](@5603)
+- **Fülképzéshez** énekeld bármelyik hangról: *mi fá lá ti dó mi*, vagy csak gondold végig, miközben kilélegzel: SO16 videó.
+- **A *Godan-ginuta* magas kotójáról a mélyre,** hangoló nélkül [V]: *hon-kumoiból* (2. húr = G) hangold a 2.-at egy oktávval a 4. alá, aztán a 3.-at az 5., a 4.-et a 6., az 5.-et a 7., a 6.-ot a 8. alá, mindet egy oktávval. Ezután állítsd be a 7.-et és a fölötte lévőket a 2–6. húrról, végül az 1.-t az 5.-ről. Ez már a mély *hirajōshi*, 1 = 5 = G. [Sohgakusha 0:35](@5604)
+
 <!-- teachers_tunings#05 -->
 ## Ugyanannak a hangolásnak több neve
 

@@ -39,3 +39,17 @@ Fujimoto Akiko 藤本昭子 minden [*jiuta*-videója](https://www.youtube.com/ch
 | ***Yaegoromo*** 八重衣 | A formának rendben kell lennie, de nem az a cél, hogy megtartsd. Nosaka Sōju 野坂操壽 ezt mondta Fujimotónak: játssz szabadabban | Nosaka Sōju | [megnézem](https://www.youtube.com/watch?v=ocMAN8xqmxc) |
 
 **Milyen magasan énekelj?** Fujimoto ma néhány darabot félhanggal mélyebben énekel, mint fiatalon, a legmagasabbhoz pedig hosszabb shakuhachit kér. A magasabb hangnem fényesebb, de a mélyebbet el is lehet énekelni ([első](https://www.youtube.com/watch?v=gkOYLg3NTPw), [második](https://www.youtube.com/watch?v=qSq7z5G_49k)).
+
+<!-- @rehearsals -->
+## Mit mond három játékos a próbateremben?
+
+**Röviden:** A [Koten no shinzui](videos.md#channel-KT) csatornán egy trió (koto, shamisen, shakuhachi) előbb beszélget egy régi darabról, aztán eljátssza. Amit mondanak, a mi szavainkkal:
+
+- **Először a shamisen, aztán a koto.** A *jiuta* műfajban többnyire a shamisen szólama készült el először, később jött hozzá a kotóé, utoljára a shakuhachié. [Próba 1:52](@5623) Ezért van sok darabnak két szerzője: például Kikuoka a shamisen, Yaezaki a koto szólamáé. [Próba 1:52](@5624)
+- **Ha mindkettőt ugyanaz írta,** mint Mitsuzaki a *Sakuragawában*, a koto szólama sokkal kanyargósabb. [Próba 17:16](@5625)
+- **Egy hangként játszani: ez az ijesztő.** Ha két koto ugyanazt a szólamot játssza (*tsurebiki* 連れ弾き), egynek kell hallatszania; ha szétesik, azonnal kiderül. [Próba 16:48](@5626), [Próba 18:45](@5627)
+- **Az ének magasan jár, a férfiaknak is,** pedig régen többnyire ők énekelték ezt a zenét. Ha csak koto és shamisen szól, egyszerűen mélyebbre hangolhattok. Shakuhachihoz másik hangszer kell. [Próba 15:52](@5628) A *Saga no aki* előtt egy egészhanggal lejjebb hangolnak, és a szokásos, kb. 54 cm-es shakuhachit egy kb. 60 cm-esre cserélik. [Próba 3:44](@5629), [Próba 20:04](@5630)
+- **A „midare” azt jelenti: egyenetlen.** A *Rokudan* és a *Hachidan* szakaszaiban ugyanannyi ütés van, a *Midare* szakaszaiban nem; a játékosok ebből magyarázzák a nevet. [Próba 1:24](@5631) Nekik is elszaladt: utána azt mondják, túl gyors lett. [Próba 11:40](@5632)
+- **Lassan és halkan nehezebb, mint hangosan.** A *Kurokamiban* a shakuhachi nem fújhat erősen, és sűrűn sem vehet levegőt. [Próba 11:40](@5633) A darabot mindenki ismeri, ezért minden botlás hallatszik. [Próba 10:44](@5634)
+- **A *Cha ondo* nagyjából addig tart, amíg elkészül a tea** egy vendégnek, vagyis úgy 15 percig, és kísérőzenének is játsszák hozzá. [Próba 17:52](@5635)
+- **A verseket kicsit hozzáigazítják a dallamhoz:** a *Natsu no kyokuban* néhány apró szó eltér a régi gyűjteménytől. [Próba 17:16](@5636)

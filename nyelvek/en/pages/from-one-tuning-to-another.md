@@ -68,6 +68,21 @@ Links: dark [Yoshizaki 11:33](@2854), [Yoshizaki 11:54](@2855), [Yoshizaki 12:36
 | Without absolute pitch, sing *hira-jōshi* as *mi la ti do mi fa la ti do mi fa la ti*. | [Yoshizaki 1:45](@2870), [Yoshizaki 2:06](@2871) |
 | Arrows in a score: one arrow = a half step, an arrow with two heads = a whole step [V]. | [Yoshizaki 0:21](@2872), [Yoshizaki 2:27](@2819) |
 
+<!-- @one-scale-three-strings -->
+### The same idea from a second school
+
+Scores tell you to make *kumoi* and *nakazora* by changing *hirajōshi*. That is a handy way, but not where they come from, says the teacher of [Sohgakusha](videos.md#channel-SO). Each one is the same dark scale from another string [[D]](@5169):
+
+| Build the scale from | Move | Copy up | Result |
+|---|---|---|---|
+| String 5 | – | – | *Hirajōshi* |
+| String 2 | 3 down a half step, 4 up a whole step | 8 from 3, 9 from 4 | *Kumoi* [V] [Sohgakusha 0:28](@5601) |
+| String 3 | 6 up a half step, 7 down a whole step | 斗 from 6, 為 from 7 | *Nakazora* [V] [Sohgakusha 0:28](@5602) |
+
+- **Why string 2 stays "wrong" in *nakazora*:** tuned like 7 it would fit the scale, but then the low chord on 1 and 2 (*shan*) sounds false. So 1 and 2 keep their *hirajōshi* notes. [V] [Sohgakusha 2:27](@5603)
+- **To train your ear,** sing *mi fa la ti do mi* from any note, or only think it while you breathe out: video SO16.
+- **From the high koto of *Godan-ginuta* to the low one,** without a tuner [V]: from *hon-kumoi* with 2 = G, tune 2 an octave below 4, then 3 to 5, 4 to 6, 5 to 7 and 6 to 8, each an octave lower. Then set 7 and up from 2 to 6, and at last 1 to 5. Now it is low *hirajōshi*, 1 = 5 = G. [Sohgakusha 0:35](@5604)
+
 <!-- teachers_tunings#05 -->
 ## Different names for the same tuning
 

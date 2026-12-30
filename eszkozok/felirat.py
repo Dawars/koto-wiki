@@ -9,6 +9,7 @@ for l in open(os.path.join(D, 'feliratok.txt'), encoding='utf8'):
     l = l.rstrip('\n')
     if l.startswith('# '): i, page, group, title = [x.strip() for x in l[2:].split('|')]; cur = dict(id=i, oldal=page, csoport=group, cim=title, ki='Hasegawa 長谷川慎, 教育芸術社', c=[]); videos.append(cur)
     elif l.strip(): t, s = l.split(' ', 1); cur['c'].append([float(t), s])
+MEGJ = {'hu': 'NOTE Gepi leirat es gepi forditas, senki sem ellenorizte.'}.get(L, 'NOTE Written down and translated by a computer. Nobody has checked it.')
 f = lambda t: f'{int(t//3600):02d}:{int(t//60)%60:02d}:{t%60:06.3f}'
 far = 0
 def loud(i):
@@ -37,7 +38,7 @@ for v in videos:
     starts = [max(0, round(t - .1, 2)) for t, _ in v['c']]
     for k, (t, x) in enumerate(v['c']):
         if min(abs(t - y) for y in T) > .7: far += 1; print(v['id'], t, 'no speech at this time in the transcript:', x[:50])
-    out = ['WEBVTT', 'Language: ' + L, '', 'NOTE Gepi leirat es gepi forditas, senki sem ellenorizte.', '']
+    out = ['WEBVTT', 'Language: ' + L, '', MEGJ, '']
     for k, (t, s) in enumerate(v['c']):
         a = starts[k]; nxt = starts[k+1] if k + 1 < len(starts) else len(R) * .025
         last = max([x for x in T if a <= x < nxt - .1] + [e - .3 for b, e in S if b - 1.5 <= a and a < e <= nxt + .3] + [a + .5])      # last syllable, or the end of the recognizer's sentence

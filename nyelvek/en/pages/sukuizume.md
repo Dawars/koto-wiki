@@ -21,6 +21,7 @@
 | For a single scoop use only the tip of the pick. Going in deep makes it hard. | [Hitori-goto 1:24](@1916) |
 | Speed decides the joint: slow and medium repeats come from the wrist; when it gets fast, fix the wrist and move from the elbow, with the hand open. | [Yoshizaki 1:45](@1917), [Yoshizaki 2:48](@1918) |
 | For a soft scoop go a little to the left and use the side of the pick. For a strong modern sound keep the normal thumb angle, without the rustle. | [Hasegawa 0:42](@1919), [Chūbu High 6:39](@1920), [Hitori-goto 3:09](@1921) |
+| For speed, put force only into the way down. The finger springs back by itself, and scoops on the way. Force in both directions makes it slow. [V] | [Rena, short, 0:30](@5644) |
 
 **Common mistakes:**
 

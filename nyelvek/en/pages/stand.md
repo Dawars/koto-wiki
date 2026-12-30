@@ -36,3 +36,12 @@
 - On tatami or carpet the rubber only stops slipping. The careful way is all four places under the stand. [Sohgakusha 8:45](@2682), [Sohgakusha 9:06](@2683), [Sohgakusha 9:27](@2684)
 - In halls whose floor rings strongly, the koto can blur like singing in the bath. Rubber under the stand calms it. Thickness and kind of rubber change the effect: bumpy cushion rubber, thin plain rubber, or the small pieces used for the wobble. [Sohgakusha 9:48](@2685), [Sohgakusha 10:09](@2686), [Sohgakusha 10:30](@2687), [Sohgakusha 10:51](@2688)
 - Very experienced koto shops even allow for the change in sound when the audience comes in. [Sohgakusha 11:33](@2689), [Sohgakusha 11:54](@2690)
+
+<!-- @wobble-second-lesson -->
+### From the second lesson of the same school
+
+- **The usual mistake is to press.** People lay a hand on the mouth plate, push down and rock. Pushing closes the gap, so the koto seems fine. Lift it a little and let it go instead. [Sohgakusha 3:16](@5577), [Sohgakusha 3:44](@5578), [Sohgakusha 4:12](@5579)
+- **The gaps lie diagonally.** If the koto floats under 巾 at the head, it also floats under string 1 at the tail. [Sohgakusha 5:08](@5580)
+- **Is it the koto or the floor?** Tatami is never flat, so there you can only fill the gap. [Sohgakusha 1:52](@5581)
+- **Which rubber?** Shops cut up a *koto no za* 箏の座, a thick mat for under the feet of old koto stands. Thinner rubber works. Soft or spongy rubber does not. [Sohgakusha 6:04](@5582), [Sohgakusha 7:00](@5583)
+- One piece often isn't enough. In the lesson the second one stops the wobble. [Sohgakusha 7:56](@5584)

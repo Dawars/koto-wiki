@@ -21,6 +21,7 @@
 | A húrok íven fekszenek, ezért a csukló tartása útközben változik. A hozzád közeli húroknál (*to*, *i*, *kin*, vagyis a 11., 12. és 13.) jól láthatóan le kell engedned. | [Hitori-goto 4:12](@1694), [Rena 2:06](@1695) |
 | A kezed legyen puha és kerek, mintha tojást (Hasegawa) vagy kosárlabdát (Kajigano) fogna. | [Hasegawa 0:21](@1696), [Kajigano 2:06](@1697) |
 | A távoli, mély húroknál dőlj kicsit előre, hacsak nincs nagyon hosszú karod. Így marad egyenes a hüvelykujjad. | [Kajigano 9:06](@1698) |
+| Hagyd békén a még zengő húrt. Csak közvetlenül a megpengetése előtt érj egy húrhoz. [V] | [Rena, rövid videó, 0:31](@5643) |
 
 **Gyakori hibák:**
 

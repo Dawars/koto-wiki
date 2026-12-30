@@ -17,6 +17,39 @@
 | Hangolás a videóban: *hirajōshi*, 442 Hz-en. | [Asuka 1:03](@1227) |
 | Ez csak egy része. A teljes gyakorlósor kb. háromszor ilyen hosszú. | [Asuka 6:18](@1228) |
 
+<!-- @play-along-exercises -->
+## Alapgyakorlatok, amelyekkel együtt játszhatsz
+
+Három, nagyjából 14 perces videó: egy kotoiskola, a [Sohgakusha](videos.md#channel-SO) napi gyakorlatai. *Hirajōshiban*. A tanár eljátszik egy mintát, te utánajátszod, aztán együtt játsszátok, végül kétszer az új sebességgel:
+
+| Videó | Kinek | Mit ír hozzá a leírás |
+|---|---|---|
+| [Rendes tempó](@5144) (SO1) | Mindenkinek | Tarts ki minden hangot hosszan, és játszd gondosan. A jó játékosoknak ez a nehezebb |
+| [Gyorsabban](@5145) (SO2) | Ha az első már könnyű | A legtöbb ottani növendék ezt a sebességet használja |
+| [A legnehezebb](@5146) (SO3) | A második hosszú gyakorlása után | **Vigyázz az ujjaidra és a felkarodra.** Triolákkal |
+
+A sorrend: egyes húrok, két húr oktávban, *sukui* (visszafelé pengetés).
+
+<!-- @nakai-21-lessons -->
+## Mit rontanak el a tanulók? Nakai visszatekint 21 leckére
+
+**Röviden:** Először az oktávokat tanuld meg, játék közben énekeld a szótagokat, és vedd fel magad lassítva.
+
+2020-ban Nakai Tomoya kotós 14 percen át beszélt 21 rövid leckéről: miért készült mindegyik, és mit szoktak elrontani a tanulók. A kotón semmit sem mutat meg.
+
+| Tanács | Ki mondja |
+|---|---|
+| **Először az *awasezume*.** Aki meg tudja fogni az oktávokat (1–5, 2–7, 3–8), az tudja, hol vannak a húrok, és hamarosan a kottát nézve is játszhat. | [Nakai 1:52](@5605), [Nakai 2:20](@5606) |
+| **Egy játék ehhez:** a tanár bemondja, hogy „5–10!” vagy „3–8!”, a tanuló pedig oda sem nézve megfogja. | [Nakai 2:20](@5606) |
+| **A *kororin* a profiknál is megcsúszik,** ha gyorsan jön a *sha-sha* után: a „ro” rosszkor szól. Énekeld, hogy „ko-ro-rin”, és a hüvelykujjad már az első leckéktől együtt mozogjon a hangoddal. | [Nakai 3:16](@5607), [Nakai 3:44](@5608) |
+| **Döntsd el, hol pattan fel a hüvelykujj,** és hol támaszkodik meg a következő húron, és minden darabban tartsd magad ehhez. | [Nakai 4:12](@5609), [Nakai 4:40](@5610) |
+| **Vedd fel magad lassítva.** Nakai megtette, és kiderült, hogy a kéz nem azt csinálta, amit gondolt róla. | [Nakai 5:08](@5611), [Nakai 6:04](@5612) |
+| ***Tote-tote*:** amikor a középső ujj penget, ugyanabban a pillanatban érkezik meg a hüvelykujj, és fordítva. A késve érkező ujj a szokásos hiba. | [Nakai 6:32](@5613) |
+| **A *saararint* gyakran hanyagul játsszák:** az ujjaknak végig kell lépkedniük a húrokon, de sokan egyszerre csúsznak át rajtuk, vagy a hüvelykujjal mennek lefelé. A kotós *saararin* nélkül olyan, mint a műkorcsolyázó, aki sosem ugrik. | [Nakai 7:00](@5614), [Nakai 7:28](@5615) |
+| **Tört akkord:** először tedd minden ujjadat a húrjára. Pengetés után mindegyik a következő húron áll meg. | [Nakai 7:56](@5616) |
+| **A bal kéz díszítései adjanak színt:** legyenek hajlékonyak, gyengédek vagy pattogósak. Ne váljanak kötelező gyakorlattá. | [Nakai 9:48](@5617), [Nakai 10:16](@5618) |
+| **Mikor engedd el a nyomást?** A kezdők nem tudják, meddig tartsák. Miközben ezen gondolkodnak, a jobb kézről is megfeledkeznek. A jól befejezett nyomástól szebb lesz a zene. | [Nakai 11:40](@5619) |
+
 <!-- teachers_practice#02 -->
 ## Hangos és halk játék: *kyōjaku* 強弱
 A nagyon hangos játékról, az ellazulásról és a kézről bővebben: [Hangos játék és a test](very-loud.md).

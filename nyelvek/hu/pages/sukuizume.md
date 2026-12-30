@@ -21,6 +21,7 @@
 | Az önálló visszapengetéshez csak a pengető hegyét használd. Ha mélyen a húr alá mész, nehéz lesz. | [Hitori-goto 1:24](@1916) |
 | A sebességen múlik, melyik ízület dolgozik: a lassú és közepes ismétlés a csuklóból jön, gyors tempóban rögzítsd a csuklódat, és nyitott kézzel, könyökből mozogj. | [Yoshizaki 1:45](@1917), [Yoshizaki 2:48](@1918) |
 | Lágy visszapengetéshez menj kicsit balra, és a pengető oldalát használd. Erős, modern hanghoz tartsd meg a hüvelykujj szokásos szögét, suhogás nélkül. | [Hasegawa 0:42](@1919), [Chūbu High 6:39](@1920), [Hitori-goto 3:09](@1921) |
+| A gyorsasághoz csak lefelé menet adj bele erőt. Az ujj magától rugózik vissza, és útközben megpengeti a húrt. Ha mindkét irányba erőlteted, lassú lesz. [V] | [Rena, rövid videó, 0:30](@5644) |
 
 **Gyakori hibák:**
 

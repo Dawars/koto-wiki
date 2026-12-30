@@ -84,3 +84,16 @@
 | **Mért értékek.** A Columbus együttes megmért egy kotót, amelyet épp akkor húrozott át egy szakember. *Hirajōshiban*, a *ryūkakutól* a húrlábig: *kin* (巾) 8 hüvelyk, *i* (為) 9, *to* (斗) 12 (kb. 20, 23 és 30 cm [M]). Az új húrnak ehhez kell igazodnia. | [Columbus 7:42](@2469), [Columbus 8:03](@2470), [V, felirat: a 12 hüvelyk a 斗 húré] [Columbus 8:24](@2471) |
 | **Érzésre:** nagyjából olyan feszes, mint a többi húr. | [Takahashi 7:00](@2472) |
 | **Párban, füllel és egy kis húrlábbal:** Gomi húz, ellenőrzi a hangmagasságot, köt, aztán megnézi, egyensúlyban van-e az első két húr, és javít rajta. [V, feliratok] | [Gomi 6:15](@2473), [Gomi 6:51](@2474), [Gomi 7:03](@2475) |
+
+<!-- @loose-string -->
+## Meglazult húr, távol az otthonodtól
+
+**Röviden:** Asuka bolt nélkül hoz rendbe egyetlen laza húrt, külföldi koncerten vagy gyakorlás közben. Ugyanaz a húr marad fenn. Nem kell tökéletesnek lennie. [Asuka 1:10](@5564)
+
+- **Az útitáskában:** feszítőpálca, egy darab gumi, kréta, néhány papírgurigácska (*itodama*) és olló. [Asuka 7:29](@5565), [Asuka 8:16](@5566) A szakemberek gumi nélkül dolgoznak. [Asuka 7:46](@5567) A kréta leginkább a Tetoron húrnál segít. [Asuka 7:53](@5568)
+- **Vidd arrébb a kopott helyet.** Vágj le egy kicsit a húr fej felőli végéből, hogy máshol hajoljon és dörzsölődjön, mint eddig. Különben ott hamar elszakad. [Asuka 2:40](@5569)
+- **A régi papírgurigácskát használd újra,** ha tiszta. [Asuka 3:10](@5570)
+- **Húzd meg egyszer erősen,** amikor a fej felőli csomó a helyén van, és csak utána menj a farokhoz. [Asuka 3:54](@5571)
+- **Támaszd a koto végét a falnak,** hogy ne csússzon el, miközben húzol. [Asuka 9:01](@5572)
+- **A farok felőli csomó, lassan megmutatva:** három fordulat, egyszer átbújtatva a másik oldalról, még egyszer az első irányban, végül akaszd be a három fordulat közül az elsőnél. [Asuka 11:21](@5573), [Asuka 11:36](@5574)
+- **Yoshizaki ugyanezt a húrt teljes sebességgel köti meg** ugyanebben a videóban, és azt mondja, hogy a kotobolt jobban csinálja. [Asuka 4:45](@5575), [Asuka 6:12](@5576)

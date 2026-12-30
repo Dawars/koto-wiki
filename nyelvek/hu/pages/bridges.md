@@ -100,6 +100,7 @@ A jelölésekről, a távolságokról és a tervezésről a [Saját hangolások]
 | A bemutatott készletben **14** húrláb van 13 húrhoz [V]. A kisebbek és a különlegesek (háromlépcsős, *hibari*, *aiai*) a mély hangokhoz és a finom igazításhoz kellenek. | [Kajigano 4:13](@2659), [Kajigano 4:33](@2657), [Kajigano 4:54](@2660) |
 | Három műanyag húrláb a mérlegen: 30, 28 és 19 g [V]. Oldalról nézve némelyiknek egyenes a talpa, némelyiké szétterül. | [Kajigano 4:01](@2661), [Kajigano 3:51](@2662) |
 | Elefántcsont: lágyabb hangú, és mintha rátapadna a fára, ezért talán ritkábban dől el. Drága. Műanyag: könnyű beszerezni, ma ez az általános. | [Kajigano 3:30](@2663), [Kajigano 3:51](@2662), [V] [Kajigano 3:55](@2664) |
+| Sokféle húrláb egymás mellett: széles talpú, elefántcsont, átlátszó kristály, elefántcsont nélküli természetes anyag, háromlépcsős, kicsi, 孫柱 (szó szerint „unokahúrláb”, a legkisebb) és egy állítható magasságú. Az alacsonyak a mélyebb hangokhoz valók. | [Asuka 0:06](@5645), [Asuka 0:38](@5646), [Asuka 0:56](@5647), [Asuka 1:16](@5648), [Asuka 1:28](@5649) |
 
 **Vesd össze:** a saját mérésünk nem talált egyértelmű különbséget az elefántcsont és a műanyag között (K127 a [videólistában](videos.md)).
 

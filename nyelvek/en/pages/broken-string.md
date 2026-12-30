@@ -84,3 +84,16 @@
 | **A measured list.** Columbus measured a koto that a professional had just tied. In *hira-jōshi*, from the ridge to the bridge: 巾 8 inches, 為 9, 斗 12 (about 20, 23 and 30 cm [M]). A new string should match. | [Columbus 7:42](@2469), [Columbus 8:03](@2470), [V, caption: 12 inches is for 斗] [Columbus 8:24](@2471) |
 | **By feel:** about the same tension as the other strings. | [Takahashi 7:00](@2472) |
 | **In pairs, by ear and with a small bridge:** Gomi pulls, checks the pitch, ties, then checks the balance between the first two strings and corrects it. [V, captions] | [Gomi 6:15](@2473), [Gomi 6:51](@2474), [Gomi 7:03](@2475) |
+
+<!-- @loose-string -->
+## A loose string, away from home
+
+**In short:** Asuka repairs one loose string without a shop, for a concert abroad or a break during practice. The same string is used again. It need not be perfect. [Asuka 1:10](@5564)
+
+- **In the travel bag:** a tightening stick, a piece of rubber, chalk, a few paper rolls (*itodama*) and scissors. [Asuka 7:29](@5565), [Asuka 8:16](@5566) Professionals do without the rubber. [Asuka 7:46](@5567) Chalk helps most with Tetoron strings. [Asuka 7:53](@5568)
+- **Move the worn place.** Cut a little off the end at the head, so that the string bends and rubs somewhere else than before. Otherwise it soon breaks there. [Asuka 2:40](@5569)
+- **Use the old roll again** if it is clean. [Asuka 3:10](@5570)
+- **Pull hard once** when the head knot is back in its place, before you go to the tail. [Asuka 3:54](@5571)
+- **Lean the end of the koto against a wall,** so that it does not slide away while you pull. [Asuka 9:01](@5572)
+- **The tail knot, shown slowly:** three turns, once through from the other side, once more in the first direction, and hook it in at the first of the three turns. [Asuka 11:21](@5573), [Asuka 11:36](@5574)
+- **Yoshizaki does the same string at full speed** in the same video, and says that the koto shop does it better. [Asuka 4:45](@5575), [Asuka 6:12](@5576)

@@ -100,6 +100,7 @@ Marks, distances and planning are in [Your own tunings](retuning-in-a-piece.md#h
 | The set shown has **14** bridges for 13 strings [V]. Smaller and special ones (three-step, *hibari*, *aiai*) serve for low notes and fine adjustment. | [Kajigano 4:13](@2659), [Kajigano 4:33](@2657), [Kajigano 4:54](@2660) |
 | Three plastic bridges on a scale: 30, 28 and 19 g [V]. Seen from the side, some feet are straight and some spread. | [Kajigano 4:01](@2661), [Kajigano 3:51](@2662) |
 | Ivory: softer sound, seems to cling to the wood, so it may fall less easily. Expensive. Plastic: easy to buy, now the common choice. | [Kajigano 3:30](@2663), [Kajigano 3:51](@2662), [V] [Kajigano 3:55](@2664) |
+| A look at many kinds side by side: wide-footed, ivory, clear crystal, a natural material without ivory, three-step, small, 孫柱 (literally "grandchild bridge", the smallest) and one with adjustable height. The low ones serve for lower notes. | [Asuka 0:06](@5645), [Asuka 0:38](@5646), [Asuka 0:56](@5647), [Asuka 1:16](@5648), [Asuka 1:28](@5649) |
 
 **Compare:** our own measurement found no clear difference between ivory and plastic (K127 in the [video index](videos.md)).
 
