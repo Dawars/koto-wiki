@@ -2,7 +2,7 @@
 
 A website about the Japanese koto: techniques, tunings, history and more than a thousand videos. Plain HTML, CSS and JS with relative links, no outside fonts, no tracking. **[koto-wiki.org](https://koto-wiki.org/)**, in English and [Hungarian](https://koto-wiki.org/hu/).
 
-*An experiment: an AI wrote these pages from lessons, books and measurements, and no koto teacher has checked them all yet. The Hungarian text and the subtitles under some of the videos are machine translations.*
+*An experiment: an AI wrote these pages from lessons, books and measurements, and no koto teacher has checked them all yet. The Hungarian text and the subtitles under the videos (English and Hungarian, both from the Japanese) are machine translations.*
 
 **Found a mistake?** Every page has a button that opens its text here. How it works: [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -75,7 +75,7 @@ A fact is corrected in English, and the other languages are brought up to date f
 | `eszkozok/felirat.py` | Makes the `.vtt` files from `feliratok.txt`; a line stays until the speaker has finished |
 | `eszkozok/hangok.mjs <docs of the koto game>` | Records our simulated koto: the 13 strings of the start page and every half step for the tuning tables. Run it again when the sound model changes |
 | `eszkozok/animacio/` | The films of the movements at the top of the technique pages: 3D hands and simulated koto of the game. The hands replay movements measured on lesson videos (`mozgas/<name>.json`), `idok.mjs` says what sounds when; both are made together, see `meres/README.md`. `jelenetek.mjs` turns them into scenes, `node eszkozok/animacio/felvesz.mjs <docs of the koto game>` starts the recorder; open the address it prints and run `anim.all()` or `anim.all(['kororin-0'])`. Films without a background, each as WebM and as HEVC for Safari, in `sablon/anim/`; slow motion has a sound of its own, `<name>-lassu.mp3`, made with `felvesz.mjs <docs> --lassu`, so after a change in the movements make both; `kez.mjs` corrects the game's hands on the way, `nyomas.mjs` bends a pressed string along the real skin of the finger, `kar.bin.gz` is the hand with the whole arm and its joints (cut from the body model by `kar_kivag.py`), `husom.bin.gz` how its flesh swells and folds; captions in `nyelvek/<code>/jelek.mjs` |
-| `eszkozok/felugro.py <folder>` | Subtitles for the films that open in the floating player, from transcripts and translations with fixed line numbers. List: `nyelvek/<code>/feliratok/felugro.json` |
+| `eszkozok/felugro.py <folder>` | Subtitles for the films that open in the floating player, from transcripts and translations with fixed line numbers. A second argument is the language (`en` reads the translations from `en-ki/`). List: `nyelvek/<code>/feliratok/felugro.json` |
 | `eszkozok/elonezet.mjs <code>` | Draws the picture of the card that a chat shows for a shared link, `nyelvek/<code>/images/elonezet.jpg`; only on a Mac. A new language needs its own. Title, text and address of the card differ from page to page and come from `epit.mjs`; `hely` in `nyelvek.mjs` is the language and country (`hu_HU`) |
 
 **Subtitles off:** `node epit.mjs --felirat-nelkul` leaves every subtitle file of ours out. Other films show YouTube's captions, machine-translated by YouTube; that uses a call that is missing from YouTube's documentation, so it may stop working one day.

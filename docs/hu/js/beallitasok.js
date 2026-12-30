@@ -3,7 +3,7 @@ window.KOTO = {
  "feliratok": true,
  "nyelv": "hu",
  "nyelvnev": "Magyar",
- "v": "0f8e0399",
+ "v": "277bece8",
  "hangv": "4ccbfe96",
  "feliratosak": [
   "1bZ8uiHknHI",
