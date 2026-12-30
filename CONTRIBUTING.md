@@ -26,7 +26,7 @@ Somebody reads every change before it goes online. If you would rather only tell
 | `*sukuizume*` | Japanese words stand in italics, in Hepburn, with a line over long vowels |
 | `**In short:**` and tables with \| | Keep the form, change the words |
 
-The Japanese characters beside a word are put in by the program, at the first place on each page. They come from one list, [`adatok/japan.tsv`](adatok/japan.tsv). If one is wrong, correct it there, once for all pages.
+The Japanese characters beside a word are put in by the program, at the first place on each page. They come from one list, [`data/japanese.tsv`](data/japanese.tsv). If one is wrong, correct it there, once for all pages.
 
 ## What we can't take
 

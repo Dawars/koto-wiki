@@ -12,7 +12,7 @@
 <meta property="og:description" content="Több mint kétezer videó szűrhető listában, és leckék magyar felirattal.">
 <meta property="og:url" content="https://koto-wiki.org/hu/videok.html">
 <meta property="og:locale" content="hu_HU">
-<meta property="og:image" content="https://koto-wiki.org/hu/images/elonezet.jpg?v=b2e1b3d1">
+<meta property="og:image" content="https://koto-wiki.org/hu/images/preview.jpg?v=b2e1b3d1">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -21,13 +21,13 @@
 <link rel="alternate" hreflang="en" href="https://koto-wiki.org/en/videos.html">
 <link rel="alternate" hreflang="hu" href="https://koto-wiki.org/hu/videok.html">
 <link rel="alternate" hreflang="x-default" href="https://koto-wiki.org/en/videos.html">
-<link rel="icon" href="../kep/jel.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../css/stilus.css?v=29671f27">
-<script src="js/beallitasok.js?v=29671f27"></script>
-<script src="../js/oldal.js?v=29671f27" defer></script>
-<script src="../js/lejatszo.js?v=29671f27" defer></script>
-<script src="js/videok-adat.js?v=29671f27" defer></script>
-<script src="../js/videok.js?v=29671f27" defer></script>
+<link rel="icon" href="../img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/style.css?v=a1098fbe">
+<script src="js/settings.js?v=a1098fbe"></script>
+<script src="../js/page.js?v=a1098fbe" defer></script>
+<script src="../js/player.js?v=a1098fbe" defer></script>
+<script src="js/videos-data.js?v=a1098fbe" defer></script>
+<script src="../js/videos.js?v=a1098fbe" defer></script>
 </head>
 <body>
 <a class="ugras" href="#tartalom">Ugrás a tartalomhoz</a>
@@ -48,7 +48,7 @@
 <p id="vdb" class="halk" aria-live="polite"></p>
 <ul id="vlista" class="vlista"></ul>
 <p><button type="button" class="tobb" id="vtobb" hidden>További videók</button></p>
-<ul class="lapok"><li><a href="feliratos-leckek.html"><b>Leckék magyar felirattal</b></a><p>Rövid leckék, amelyek alatt a mi magyar feliratunk fut.</p></li><li><a href="mit-nezz-elsonek.html"><b>Mit nézz meg először?</b></a><p>Első lecke, felállítás, tremoló, duettek, régi dalok: melyik célhoz melyik videó való.</p></li><li><a href="okimasa-kotomen-leckei.html"><b>Két csatorna leckéinek tanulságai</b></a><p>Két népszerű csatorna leckéinek lényege pontokba szedve, időpontokkal.</p></li><li><a href="csatornak.html"><b>A csatornákról</b></a><p>Milyen csatornákat néztünk át, és melyik mire jó.</p></li><li><a href="youtube-jatekosok.html"><b>Kotósok a YouTube-on</b></a><p>Kb. 170 csatorna aszerint, hogy mit keresel: szólójátékosok, régi zene, pop, leckék, külföldi csoportok.</p></li></ul><aside class="javit" id="correct"><h2>Hibát találtál?</h2><p>Az oldal szövegét te is átírhatod. Az elírást és a rossz fordítást a magyar szövegben javítsd. Ha maga az állítás téves, az angol eredetiben: abból készül minden nyelv. A GitHub belépést kér, megnyitja a szöveget, és pull requestként elküldi nekünk a javításodat. Elolvassuk, mielőtt kikerül.</p><p class="jgombok"><a class="fogomb" href="https://github.com/Dawars/koto-wiki/tree/main/nyelvek/hu/videok" rel="noopener">Kijavítom a magyar szöveget</a><a class="masgomb" href="https://github.com/Dawars/koto-wiki/tree/main/nyelvek/en/videok" rel="noopener">Kijavítom az angol eredetit</a><a href="https://github.com/Dawars/koto-wiki/blob/main/CONTRIBUTING.md" rel="noopener">Hogyan működik? (angolul)</a></p></aside></main></div>
+<ul class="lapok"><li><a href="feliratos-leckek.html"><b>Leckék magyar felirattal</b></a><p>Rövid leckék, amelyek alatt a mi magyar feliratunk fut.</p></li><li><a href="mit-nezz-elsonek.html"><b>Mit nézz meg először?</b></a><p>Első lecke, felállítás, tremoló, duettek, régi dalok: melyik célhoz melyik videó való.</p></li><li><a href="okimasa-kotomen-leckei.html"><b>Két csatorna leckéinek tanulságai</b></a><p>Két népszerű csatorna leckéinek lényege pontokba szedve, időpontokkal.</p></li><li><a href="csatornak.html"><b>A csatornákról</b></a><p>Milyen csatornákat néztünk át, és melyik mire jó.</p></li><li><a href="youtube-jatekosok.html"><b>Kotósok a YouTube-on</b></a><p>Kb. 170 csatorna aszerint, hogy mit keresel: szólójátékosok, régi zene, pop, leckék, külföldi csoportok.</p></li></ul><aside class="javit" id="correct"><h2>Hibát találtál?</h2><p>Az oldal szövegét te is átírhatod. Az elírást és a rossz fordítást a magyar szövegben javítsd. Ha maga az állítás téves, az angol eredetiben: abból készül minden nyelv. A GitHub belépést kér, megnyitja a szöveget, és pull requestként elküldi nekünk a javításodat. Elolvassuk, mielőtt kikerül.</p><p class="jgombok"><a class="fogomb" href="https://github.com/Dawars/koto-wiki/tree/main/languages/hu/videos" rel="noopener">Kijavítom a magyar szöveget</a><a class="masgomb" href="https://github.com/Dawars/koto-wiki/tree/main/languages/en/videos" rel="noopener">Kijavítom az angol eredetit</a><a href="https://github.com/Dawars/koto-wiki/blob/main/CONTRIBUTING.md" rel="noopener">Hogyan működik? (angolul)</a></p></aside></main></div>
 <footer class="lab"><p><strong>Kísérleti, gépi fordítás.</strong> A magyar szöveget számítógép készítette az angol eredetiből, és még senki sem ellenőrizte. Ha valami furcsa, nézd meg a forrást, vagy kérdezz meg egy tanárt.</p>
 <p><a href="forrasok.html">Honnan tudjuk?</a> · <a href="kimaradt.html">Ami kimaradt</a> · <a href="szotar.html">Szótár</a> · Állapot: 2026. december 28.</p></footer>
 </body>

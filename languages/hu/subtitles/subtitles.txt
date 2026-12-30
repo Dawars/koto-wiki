@@ -1,0 +1,366 @@
+# 1bZ8uiHknHI | sitting | Az első lépések | Hogyan ülj a koto mellé?
+5.9 Hogyan ülünk az Ikuta-iskolában?
+10.7 Először térdelj le a sarkadra ülve.
+13.4 Képzeld el a ryūkaku meghosszabbított vonalát: ez a jobb csípődhöz érjen.
+23.8 Fordulj ferdén balra.
+26.2 A jobb térded külső oldala könnyedén érjen a koto oldalához.
+31.4 A jobb combod és a koto oldala között kb. 30–45 fok legyen.
+38.9 Húzd ki magad, és egyenesítsd ki a hátad.
+43.3 A súlyod ne a fenekeden, hanem a térdeden legyen: dőlj egy egészen kicsit előre.
+50.8 Így a derekadtól felfelé a tested súlya a jobb hüvelykujjadra, vagyis a pengetőre kerülhet.
+59.9 Hallgasd meg a különbséget: előbb csak ujjal pengetek, aztán a testem súlyával is.
+# ci0VctcRhDg | parts | Az első lépések | A koto részei
+6.2 Nézzük meg, hogy hívják a koto részeit.
+10.7 A koto részeit egy sárkány testéről nevezték el.
+16.3 Ha a koto előtt ülsz, a jobb vége a ryūtō, a sárkány feje, a bal vége a ryūbi, a farka.
+24.1 A fejnél ez a rész tartja a húrokat: a ryūkaku.
+29.4 A ryūkaku tetején lévő fehér csík a makurazuno.
+35.2 A farok felől az unkaku tartja a húrokat.
+41.4 A lyukak, ahol a húrok kijönnek: ryūgan, a sárkány szemei.
+44.6 A ryūkaku két oldalán lévő lap a shiburoku.
+51.2 A test teteje a ryūkō, az oldala az iso.
+59.7 A ryūkaku azt mutatja meg, hová kerüljön a tested jobb oldala,
+64.5 az iso azt, milyen közel ülj,
+67.2 a shiburoku pedig azt, hol pengess. Ezeket mindenképp jegyezd meg!
+# 2IIPzv5HpN4 | strings | Az első lépések | A húrok neve és a húrlábak
+6.0 Beszéljünk a húrokról és a húrlábakról.
+10.7 A 13 húrt gennek is hívják. A játékostól legtávolabbitól kezdve a nevük:
+15.7 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, to, i, kin.
+26.9 A to, az i és a kin a 11., a 12. és a 13. húr régi neve.
+35.3 Ez állítja be a hang magasságát. A neve ji vagy kotoji: húrláb.
+41.6 Tizenhárom van belőle, de az egyiken van egy ilyen kiálló rész.
+48.9 Ez a kin húr alá való, kinjinek hívják.
+54.6 Úgy állítsd fel, hogy a kiálló része a koto széléhez kerüljön.
+# 4OCG6xXaH1s | picks | Az első lépések | A pengetők felvétele
+5.8 Hogyan vesszük fel a pengetőket?
+9.8 A jobb kéz hüvelyk-, mutató- és középső ujjára húzd őket, úgy, hogy a lapjuk az ujjbegy oldalán legyen.
+19.9 Az ujjadhoz illő méretet válassz.
+25.3 Addig húzd fel, amíg a körömágy bőrét épp eltakarja.
+29.7 Ha túl mélyen van, fájni fog pengetés közben.
+# 4iPJ3sZN8U0 | choosing-picks | Az első lépések | Pengetőgyűrűk, és hogyan maradnak fent
+6.6 Milyen pengetőgyűrűk vannak, és hogyan rögzítsd őket jól?
+12.1 A pengetőt a tsumekawa nevű gyűrű tartja az ujjadon. Van, aki tsume-wának hívja.
+21.0 Mint egy ékszergyűrűnek, minden ujjadra pontosan kell illeszkednie.
+26.2 Ha nem tart jól, játék közben lejöhet.
+32.4 Sokféle anyagból készül. Mutatok néhányat.
+39.6 Ez papírmag, alul-felül vékony bőrrel, lakkréteggel bevonva.
+45.6 Nagyon kemény, jól ráfekszik az ujjra, de amíg hozzá nem szoksz, fáj.
+51.7 Az ilyet mi, előadók úgy rögzítjük, hogy megnyaljuk az ujjunkat, és nedvesen húzzuk rá.
+60.4 Nedves törlőkendővel vagy vízzel is megnedvesítheted az ujjad hegyét.
+69.4 A következő: papírmag, alul-felül puha bőrrel.
+74.8 Puha, ezért kevésbé fáj, mint a lakkozott,
+78.9 de erős használattól kibomolhat a varrása vagy elszakadhat a bőre, úgyhogy bánj vele óvatosabban.
+90.2 Ez tépőzáras. Bármilyen vastag ujjra jó, de van, akinek nehezebb vele a kívánt hangot elérni.
+103.5 Ez végig műanyag, és megtartja a beállított formáját.
+112.2 Nagyon fontos, hogy a pengető illjen az ujjadra. Ha nincs jó méret,
+118.5 tekerhetsz ragasztószalagot a gyűrűre, hogy szűkebb legyen.
+123.5 Ha könnyen lecsúszik, van, aki ragasztószalaggal vagy pengetőragasztóval rögzíti.
+# d436fFMhWkM | bridges | Az első lépések | A húrlábak felállítása
+6.2 Hogyan állítsuk fel a húrlábakat?
+9.8 Először: hogyan fogd meg?
+12.8 Ne így, felülről csippentve,
+22.2 hanem a hüvelyk- és a mutatóujjaddal két oldalról szorítsd meg,
+27.2 és alulról támaszd meg a középső ujjaddal.
+33.0 Összesen 13 húrláb van. Az egyik más alakú:
+40.1 ez a kinji, a kin húr alá való.
+47.6 Kezdjük is a kin húrral.
+55.1 A kin húrlába kb. egy kitárt arasznyira legyen a ryūkakutól.
+62.2 A kiálló része a koto szélére kerüljön.
+70.6 A többinél képzeld magad elé a kész hirajōshi formáját,
+77.2 és állítsd őket nagyjából a helyükre.
+91.1 Sorban haladj, és vigyázz, hogy el ne dőljenek.
+118.9 Az 1. húr húrlábának az egyik lába a koto oldalára kerül.
+# 1PNl_ePC3bY | tune-your-koto | Az első lépések | Hangolás hirajōshira
+7.1 Beszéljünk a hangolásról. A példa az alaphangolás, a hirajōshi lesz.
+14.6 A chōgen azt jelenti, hogy a húrokat a megadott hangolásra állítjuk.
+23.0 Sokféle hangolás van: hirajōshi, kumoijōshi, nogijōshi…
+29.3 A kotónál a megadott hangolás beállítását többnyire chōgennek hívják.
+35.2 A hirajōshit Yatsuhashi Kengyō alkotta meg az Edo-kor elején. Ez a legrégebbi hangolás.
+45.1 Először az 1. húrt állítsd az alaphangra zongorával vagy hangolóval.
+59.7 Ha megvan az 1. húr, a középső ujjaddal pengesd meg egymás után az 1. és a 2. húrt, és hangold tiszta kvintre.
+76.8 Most a 3. húr jön.
+79.0 Pengesd az 1.-t a középső, a 3.-at a hüvelykujjaddal, és hangold egy tiszta kvarttal az 1. alá.
+96.0 A 4. húr félhangra van a 3.-tól.
+99.3 Tsu-tsun-ten, tsu-tsun-ten:
+103.0 a hüvelykujjaddal kétszer a 4., egyszer a 3. húr, és állítsd be a félhangot.
+109.0 A ritmusa: ta-tan-tan, ta-tan-tan.
+121.7 Az 5. ugyanolyan magas, mint az 1.
+124.9 Középső ujjal az 1., hüvelykujjal az 5., és hangold egyformára.
+140.2 A 6. félhangra van az 5.-től, tehát mint a 4.-nél:
+144.1 tsu-tsun-ten, tsu-tsun-ten:
+148.5 kétszer a 6., egyszer az 5. húr.
+159.8 A 7. egy oktávval a 2. fölött van. Középső ujjal a 2., hüvelykujjal a 7., és hangold oktávra.
+176.3 A 8. a 3., a 9. a 4. oktávja. A többit ugyanígy, sorban hangold be.
+212.2 Használhatsz digitális hangolót is.
+216.4 Állítsd úgy, hogy a mutató pontosan középen legyen.
+230.4 Ha így, gyorsan egymás után pengeted, nehéz pontosra állítani.
+237.3 Figyeld, ahogy kicseng, és hangolj lassan: úgy pontos lesz.
+273.9 A hangoló egyenletesen temperált, ezért jegyezd meg:
+276.5 kicsit eltér a klasszikus zene hangközeitől.
+282.2 Ha kész vagy, ceruzával jelöld meg a húrokon a helyeket a következő alkalomra.
+# KbnT_R_6W64 | thumb | Jobb kéz | A hüvelykujj és a pengető
+6.3 Hogyan érjen a hüvelykujj pengetője a húrhoz?
+11.0 Tedd a gyűrűsujjadat az 5. húrra, a ryūkaku mellé, mellé pedig a középső és a mutatóujjadat.
+19.4 A kisujjad ne érjen semmihez.
+23.1 A hüvelykujjon kívüli ujjakat mukō-yubinak hívjuk.
+28.9 A hüvelykujjadat tedd a 7. húrra, szemben a mutató- és a középső ujj közötti réssel.
+37.7 A kezed legyen puha, mintha tojást fognál.
+42.1 Ez az alaphelyzet.
+45.0 Pengessük meg a 7. húrt!
+56.1 A hüvelykujjaddal célozz a középső és a mutatóujj közé, és pendítsd meg a 7. húrt.
+63.1 Ha a hüvelykujjad a 6. húron áll meg, telt hangot kapsz.
+70.4 A többi ujj a rugó szerepét játssza, tartsd őket lazán.
+77.3 A pengető szögére is figyelj.
+80.7 Döntsd kicsit jobbra, és a sarkával pengess.
+86.8 A bal kezedet fektesd könnyedén a húrokra, a 10. és a 11. húr húrlábától kb. 15 centire balra.
+# 8-ufbigUX_8 | index-and-middle-finger | Jobb kéz | A mutató- és a középső ujj pengetője
+6.6 Hogyan érjen a húrhoz a középső és a mutatóujj pengetője?
+12.1 Úgy pengess velük, mintha kosárlabdát pattogtatnál.
+32.4 Az a titka, hogy behajlítod az első ízületet, és az ujjhegyedbe viszed az erőt.
+38.1 Ha kinyújtott ujjal pengetsz, megváltozik a hangerő és a hangszín.
+# 8i4vuo1OuqU | thumb | Jobb kéz | Honnan jön az erő a jobb kézben?
+6.0 Hogyan használd az erőt a jobb kezedben?
+10.1 Hüvelykujjas játéknál úgy látszik, mintha csak a hüvelykujj mozogna,
+15.4 pedig valójában a csukló is dolgozik.
+18.8 Ha a csuklómat is használva szorítok meg egy puha gumilabdát, így összenyomódik.
+25.0 A szép hanghoz figyelj a csuklód lendületére is.
+# _Ql-7hFg6_I | tone-colour | Jobb kéz | Hangszínek: hol pengess?
+8.0 Nézzünk különböző hangszíneket.
+10.5 A koto hangszíne attól függ, hol pengeted, és hogyan éri a pengető a húrt.
+16.7 Az alap így szól.
+25.5 Ha lágyabb hangot szeretnél, menj balra.
+33.4 Ha keményet, akkor jobbra,
+39.6 így.
+41.9 Finom hanghoz úgy pengess, hogy a pengető ne érjen a következő húrhoz.
+55.1 Most néhány példa arra, hogyan ne pengess.
+60.7 Van, aki behajlítja a hüvelykujja ízületét.
+69.4 Szól ugyan, de nem szép a hangja.
+74.7 Van, aki úgy pengeti, mintha gitárpengetőt fogna.
+88.8 A kotónál fontos a szép hangszín, ezért ezeket kerüld.
+# 9ceR5VTY_RM | shoga | Jobb kéz | Énekelt szótagok: shōga
+6.8 Mi az a shōga?
+10.0 Más néven kuchi-shōga, vagyis „szájjal énekelt” szótagok.
+13.3 A japán hangszereken hagyományosan ezzel tanulják meg és adják tovább a dallamot és a ritmust.
+24.0 A kotónál a szavak a játékmódot és a hang jellegét fejezik ki.
+29.4 A szótagokon át érezd meg, milyen a dallam, és vidd át a játékodba.
+# WfY49XZMpoQ | kororin | Jobb kéz | Kororin
+7.0 Egy gyakori figura: a kororin.
+12.1 Három szomszédos húr magasról mélyre: a hüvelykujjadat végigcsúsztatod rajtuk.
+31.1 Nem egyenként pengeted őket.
+43.2 Az a titka, hogy csúsztatod.
+53.9 De ne erősödjön, és ne is halkuljon túlzottan.
+66.0 Törekedj rá, hogy mindhárom hang egyforma erős legyen.
+77.2 A kororinnak többféle ritmusa van.
+81.2 Például a gyors kororin,
+88.2 a kicsit pattogós kororin,
+95.7 vagy az egymást követő kororinok.
+# 5n4lf2pI8rc | tote-tote | Jobb kéz | Tote-tote
+6.4 A klasszikus darabok egyik gyakori figurája: a tote-tote.
+11.5 A középső ujj és a hüvelykujj felváltva penget.
+16.8 A középső ujj helyett a mutatóujjadat is használhatod.
+21.6 Többnyire oktávokat játszol így, de van, amikor nem oktáv a két hang.
+# i2TmmUxMaYQ | sukuizume | Jobb kéz | Visszapengetés: sukuizume
+6.6 A sukuizuméről lesz szó.
+10.3 A hüvelykujj pengetőjének a hátával, alulról megemelve szólaltatod meg a húrt.
+17.7 A szótagjai az „r” sorból valók:
+21.5 tsuru-tsuru, tere-tere, chiri-chiri.
+25.6 Pengetés után azonnal visszafordulsz, így:
+44.9 Ha lágyabb hangú sukuizumét szeretnél,
+48.0 menj kicsit balra, és a pengető oldalával játssz, így.
+# m95cMsPFUbI | awasezume | Jobb kéz | Két húr egyszerre: awasezume
+5.8 Az awasezuméről lesz szó.
+9.1 A középső ujjaddal és a hüvelykujjaddal egyszerre pengetsz két húrt.
+15.0 A középső ujj helyett lehet a mutatóujj is.
+19.6 A szótagja shan vagy sha.
+34.9 Ha a gyűrűsujjadat a középső ujj előtti húrra teszed, biztosabb lesz a kezed.
+42.1 Vagyis ha a 2. és a 7. húrt pengeted, a gyűrűsujjad a 3.-on legyen.
+52.4 Pengetés után ne emeld fel így a kezed,
+58.2 hanem állj meg a következő húrokon.
+62.0 Így lesz telt a hang.
+# BMnSnJ7O_U4 | kakizume | Jobb kéz | Két szomszédos húr egy ujjal: kakizume
+6.6 A kakizuméről lesz szó.
+10.2 Kakitének is hívják. A középső vagy a mutatóujjaddal két szomszédos húrt szólaltatsz meg, szinte egyszerre.
+19.7 A szótagja shan vagy sha.
+25.4 A középső ujj pengetőjének a gyűrűsujj felőli sarkával pengess,
+29.3 nagyjából ebben a szögben.
+40.6 Az 1. húr túloldaláról végy lendületet, és magad felé húzz, mintha azt intenéd: gyere, gyere!
+51.3 Képzeld azt, hogy labdát tartasz, és hajlítsd be az első és a második ízületet.
+59.2 Kétféle kakizume van: ennél megállsz a következő húron,
+65.8 ennél pedig felpattansz.
+72.0 Megálló. Felpattanó.
+78.2 Eleinte a megállóval gyakorold a két húr megszólaltatását.
+84.5 Ha ez már megy, próbáld ki a felpattanót is.
+90.0 A kakizume nagyon kifejező: a kéz helyétől és a sebességtől függően másképp hat.
+117.9 Ha megvan az alap, kísérletezz vele.
+# gg584kPVH7E | warizume | Jobb kéz | Warizume
+5.8 A warizuméről lesz szó.
+9.5 Egy kakizume a mutatóujjaddal,
+14.0 egy kakizume a középső ujjaddal,
+17.4 végül a hüvelykujjaddal megpengeted a megadott húrt.
+22.6 Egymás után így szól.
+28.1 A szótagja: shā-shā-ten.
+33.4 A warizuménél fontos az ujjak sorrendje.
+36.4 Ha kétszer ugyanazzal az ujjal húzol át, az nem warizume.
+44.8 Gyors meneteknél is használják.
+# vMbnLpPvExo | kakezume | Jobb kéz | Kakezume
+5.6 A kakezuméről lesz szó.
+8.8 Kötött ujjrenddel játsszuk. A koto egyik legrégebbi technikája.
+16.2 A szótagjai: ton-ren ton-ren ten,
+21.8 kara-kara-ten,
+24.9 ton-kara-ten és hasonlók.
+31.6 A mutatóujjaddal pengetsz és akasztasz,
+34.3 aztán a középső ujjaddal pengetsz és akasztasz,
+37.0 végül a hüvelykujjad penget.
+48.3 Más húrról indulva is ugyanaz az ujjak mozgása.
+59.8 Gyorsan játszva a neve haya-kakezume.
+74.3 Ha egy kicsit elhagysz belőle, han-kakezume, fél kakezume lesz.
+87.6 Mostanában néha kicsit látványosabban is játsszák, így.
+# 9w0DmAKYp6A | sweeps | Jobb kéz | Siklás mélyről magasra: hikiren
+6.0 A hikirenről lesz szó.
+9.3 A középső ujjaddal az 1. húrtól a kin felé végigpengeted a húrokat. Felfelé menő glissando.
+18.3 A szótagja shān-tsurin,
+21.8 shān-tonton,
+23.8 vagy shān-rin.
+36.2 Ha a ryūkakuval párhuzamos vonalon húzod végig,
+39.4 ilyen kemény hangot kapsz.
+44.8 Ha ívet rajzolsz,
+49.3 kicsit lágyabb lesz a hang.
+52.4 Az ívnél képzeld azt, hogy a középső ujjaddal letörlöd az asztalt.
+65.3 Lehet úgy is játszani, hogy közben minden húr szól,
+72.9 úgy is, hogy a középsők kimaradnak,
+78.2 így.
+79.8 És van, amikor félúton megállsz: ez a hiki-sute.
+# zSu1nfeK5O0 | sweeps | Jobb kéz | Siklás magasról mélyre: nagashizume
+6.4 A nagashizuméről lesz szó.
+9.8 A hüvelykujjaddal a kin húrtól az 1. felé végigpengeted a húrokat.
+18.0 A szótagja: kārarin.
+32.0 A végén az utolsó kettőt együtt pengeted, de vigyázz, hogy ne legyen túl erős.
+38.0 A nagashizumét többféleképpen lehet játszani.
+43.1 Ha a ryūkakuval párhuzamos vonalon húzod végig,
+51.6 kicsit kemény lesz a hang.
+55.9 Ha viszont ívet rajzolsz,
+64.3 ilyen lágy lesz.
+68.8 Lehet úgy, hogy a közepe kimarad,
+79.3 lehet középen kezdeni,
+87.4 vagy középen abbahagyni.
+# 75PBl2Qd_Vk | uraren | Jobb kéz | Uraren
+6.0 Az urarenről lesz szó.
+9.3 A mutató- és a középső ujj pengetőjének a hátával játszod. Lefelé menő glissando.
+25.1 Így: a középső ujj kezd,
+27.8 aztán a mutatóujj jön, és ezt ismételgeted felváltva.
+37.1 Az urarent sokféleképpen játsszák. Mutatom a legjellemzőbbeket.
+# SwjPDCsPRk0 | scrapes | Jobb kéz | Hosszú suhintás: waren
+6.8 A warenről lesz szó.
+9.7 A pengető és a húr súrlódásának hangját használja.
+14.7 A szótagja shu vagy shū.
+22.1 A középső ujj pengetőjének a gyűrűsujj felőli oldalával gyorsan végigsimítod az 1. és a 2. húrt, jobbról balra.
+35.9 Ha nagyobb hangot szeretnél, képzeld azt, hogy belevájsz a húrba.
+53.6 A warent régen több húron játszották.
+61.2 Mivel kört rajzolva mentek végig rajtuk, a nevében a „kör” szó van.
+# AaYubl1zu8A | scrapes | Jobb kéz | Rövid suhintás: chirashizume
+6.0 A chirashizuméről lesz szó.
+10.1 Ez is a pengető és a húr súrlódásának hangját használja.
+16.0 A szótagja: shu.
+21.6 Az egyik módja: a középső ujj pengetőjének a gyűrűsujj felőli oldalával súrolod a húrt.
+29.5 A másik: a mutató- és a középső ujj pengetőjének a felső oldalával.
+40.1 Igazi kotós technika.
+43.4 Egymás után így is eljátszhatod.
+# 6VwtCnouYnc | scrapes | Jobb kéz | Dörzsölés: surizume
+6.3 A surizuméről lesz szó.
+9.9 A mutató- és a középső ujj pengetőjének a hátával két szomszédos húrt dörzsölsz jobbról balra,
+17.9 aztán balról jobbra.
+21.7 A szótagja: zū-zū.
+33.2 Eleinte lassan,
+36.6 visszafelé pedig gyorsan.
+42.2 A klasszikus stílusú darabokban a szelet jelképezi.
+# 5JxRK7pXTrg | tremolo | Jobb kéz | Tremoló
+5.8 A tremolóról lesz szó.
+9.0 A mutatóujj pengetőjének a középső ujj felőli sarkával oda-vissza jársz egy húron, sűrűn, megszakítás nélkül.
+17.9 Viszonylag új technika, a klasszikus zenében nincs.
+22.3 A szótagja gyakran chiri-chiri.
+33.5 Arra figyelj, hogy a pengető sarka érje a húrt.
+48.9 Ha a hüvelykujjadat a mutatóujj hátának nyomod, a hangerőt is szabályozhatod.
+# ywrgPnq4ykE | chords | Jobb kéz | Arpeggio
+5.8 Az arpeggióról lesz szó.
+9.4 Modern technika, sokféleképpen játsszák.
+14.3 Most azt mutatom meg, amelyikhez a jobb hüvelyk-, középső és mutatóujj kell.
+21.6 Pengessük meg így az 5., a 7., a 8. és a 10. húrt.
+27.9 Mivel új technika, nincs hagyományos szótagja, de néha a tororin szót használják rá.
+38.3 A gyűrűsujjad kerüljön a 6. húrra,
+41.5 a középső az 5.-re,
+43.4 a mutatóujj a 7.-re,
+45.6 a hüvelykujj a 10.-re.
+48.8 A középső ujjaddal pengesd meg az 5.-et,
+51.8 a mutatóujjaddal a 7.-et és utána a 8.-at,
+57.4 végül a hüvelykujj következik.
+61.1 Most egyben.
+65.9 Két ujjal is lehet, így,
+76.0 vagy a bal kézzel is, így.
+# xvuXN1jjPMk | pressing | Bal kéz | Nyomás: oshide
+6.2 Az oshidéről lesz szó.
+9.3 A húrlábtól kb. 10 centire balra
+13.2 a bal mutató- és középső ujjaddal lenyomod a húrt, és megemeled a hangot.
+18.9 A szótagja: tsun vagy chin.
+37.3 Van erős és gyenge nyomás. Az erős egészhanggal emeli a hangot.
+49.0 A gyenge félhanggal.
+58.1 A nyomás szöge: ha a kotóra merőlegesen nyomsz, nem tudsz elég erőt adni.
+67.2 Fontos, hogy ferdén nyomj.
+70.8 Merőlegesen ilyen: így nem megy bele elég erő.
+77.1 Ferdén pedig ilyen.
+# gpNwYdFh-kQ | after-press | Bal kéz | Utánnyomás: ato-oshi
+6.7 Az ato-oshiról lesz szó.
+10.0 A jobb kezeddel pengetsz, aztán a ballal lenyomod a húrt, és megemeled a még zengő hangot.
+17.6 A szótagja:
+19.0 tsūn,
+21.6 chīn és hasonlók.
+37.6 Ha túl keveset
+42.1 vagy túl sokat nyomsz,
+45.2 nem zeng szépen.
+47.7 Addig nyomd, amíg a többi húr együtt nem zeng vele.
+54.0 Aszerint, hogy mikor nyomsz, háromféle ato-oshi van.
+59.0 Az első: rögtön a pengetés után nyomsz.
+67.6 A második: vársz egy kicsit, aztán nyomsz.
+77.7 A harmadik: a következő hang előtt nyomsz. Többnyire lefelé menő dallamnál használják.
+# LEqUWC3gb0k | after-press | Bal kéz | Bökés: tsukiiro
+6.3 A tsukiiróról lesz szó.
+9.5 Rögtön a pengetés után a bal kezeddel megnyomod a húrt, és azonnal elengeded.
+16.6 A szótagja: tsūn, chīn és hasonlók.
+22.8 A zengő hang egy pillanatra felugrik, és rögtön visszatér.
+35.4 Képzeld azt, hogy egy pillanatra megbököd.
+# NZZhL8vJ6HY | pulling | Bal kéz | Húzás: hikiiro
+5.9 A hikiiróról lesz szó.
+9.0 A bal kezeddel erősen megfogod a húrt a húrlábtól balra,
+13.5 és a húrláb felé húzod. A hang kb. fél hanggal lesüllyed,
+17.6 aztán ellazítasz, és a hang visszatér.
+21.8 A szótagokban a magánhangzó megváltozik: tsu-un, chi-in, te-en.
+32.9 A bal hüvelyk-, mutató- és középső ujjaddal fogd meg erősen a húrt a húrlábtól balra.
+41.8 A jobb kezeddel pengetsz,
+43.6 és úgy, hogy a kezed ne csússzon meg, a húrláb felé húzod, aztán ellazítasz.
+54.0 Ha megemeled vagy lenyomod a húrt, a hang fölmegy.
+59.5 Ez a megemelés,
+63.1 ez a lenyomás: mindkettőtől magasabb lesz.
+69.6 Ne engedd megcsúszni a kezed, és húzd jobbra, mintha kötélhúzáson lennél.
+79.7 Ha megcsúszik, nem változik a hang. Erre figyelj.
+# cMh7Cyc6Ezk | vibrato | Bal kéz | Rezegtetés: yuriiro
+6.5 A yuriiróról lesz szó.
+9.8 Pengetés után a bal kezeddel előre-hátra mozgatod a húrt a húrlábtól balra, és rezegteted a zengő hangot.
+20.2 A szótagokban a magánhangzó változik: tsu-un, chi-in, te-en.
+# EyQgIR1ivUM | buzz | Bal kéz | Zizegő hang: keshizume
+6.5 A keshizuméről lesz szó.
+10.0 A bal mutatóujjadat közvetlenül a húrlábtól jobbra a húr alá teszed,
+15.1 a körmöddel alulról könnyedén hozzáérsz,
+19.9 és a jobb hüvelykujj pengetőjének az oldalával pengetsz.
+32.7 Ha a mutatóujjad túl erősen ér a húrhoz,
+40.5 nem zeng jól.
+42.6 Épp csak érintse, alig-alig.
+# kjNSM7BJ1G8 | pizzicato | Bal kéz | Pizzicato
+5.9 A pizzicatóról lesz szó.
+9.7 A jobb gyűrűsujjaddal, amelyen nincs pengető, vagy a bal kezed egyik ujjával pengetsz.
+18.1 Új technika, ezért nincs saját szótagja, de gyakran azt mondják rá: tōn.
+24.2 A jobb gyűrűsujjadat tedd a húr alá,
+26.4 hagyd, hogy a húr belesüppedjen az ujjbegyedbe, aztán alulról emeld meg jól, és engedd el.
+49.6 Ha jobb oldalt pengeted, kemény a hang, és nem zeng.
+59.4 A ryūkaku és a húrláb között középtájon lágy.
+73.0 Bal kézzel ugyanígy megy:
+76.1 a húr belesüpped az ujjbegybe, alulról megemeled, és elengeded.
+88.4 Ha még finomabb hangot szeretnél, a bal kisujjaddal is pengethetsz.
