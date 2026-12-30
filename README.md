@@ -88,4 +88,12 @@ A fact is corrected in English, and the other languages are brought up to date f
 
 ## Publishing
 
-`node build.mjs && node tools/check-site.mjs`, commit, `git push`. GitHub Pages serves the folder `docs/` of the branch `main`. While this is an experiment, every page says `noindex`, so search engines stay away; that line is in `build.mjs`.
+**GitHub builds the site.** Every change in `main` starts the recipe in `.github/workflows/site.yml`: it builds the pages, looks for mistakes and puts the site online within a few minutes. If something is wrong, the site stays as it was, and the tab "Actions" says what.
+
+- Every pull request is built and checked the same way before anybody accepts it. It goes online only when it is merged.
+- The first pull request of a new helper waits until the owner presses "Approve and run".
+- Try it before you push: `node build.mjs && node tools/check-site.mjs`, the same two commands.
+- Not made on GitHub: the films, the sounds and the pictures of the cards. The tools above make them, and they are kept in `assets/` and `languages/`.
+- The switch is in the settings of the repository, Pages → Source: "GitHub Actions". The domain stands there too.
+
+While this is an experiment, every page says `noindex`, so search engines stay away; that line is in `build.mjs`.

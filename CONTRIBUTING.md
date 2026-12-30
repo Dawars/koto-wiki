@@ -7,7 +7,9 @@ Thank you for helping. You don't need to know anything about programming, only a
 3. Correct the text and click **Commit changes…**, then **Propose changes** and **Create pull request**.
 4. In the box, say in a sentence **how you know**: "I have played for ten years", "my teacher says…", a book, a link. That helps us most.
 
-Somebody reads every change before it goes online. If you would rather only tell us about a mistake, [open an issue](https://github.com/Dawars/koto-wiki/issues/new).
+GitHub then builds the site with your change and looks for mistakes, such as a link that leads nowhere. A green tick means that all is well. With a red cross, **Details** says what is wrong; correct it in the same pull request. If it is your first one, the check waits until we allow it.
+
+Somebody reads every change before it goes online. After that the page is new within a few minutes. If you would rather only tell us about a mistake, [open an issue](https://github.com/Dawars/koto-wiki/issues/new).
 
 ## English or a translation?
 
