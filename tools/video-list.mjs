@@ -8,7 +8,7 @@ import { inline, yt, slug } from './md.mjs';
 const sec = t => { const p = String(t).trim().split(':').map(Number); return p.some(isNaN) ? 0 : p.reduce((a, b) => a * 60 + b, 0); };
 
 // the names used on the lesson pages, before the channel's own name
-export const CSATORNANEV = { '教育芸術社': 'Hasegawa (教育芸術社)', 'ひとり箏': 'Hitori-goto ひとり箏', '小野正志': 'Ono 小野正志', '麗明佑美香 Yumiko Reimei ~箏（琴）三味線ちゃんねる~Japan koto music': 'Reimei 麗明佑美香', '箏弾き いせきん': 'Iseki 箏弾き いせきん', '宙舞高校箏曲部': 'Chūbu High 宙舞高校箏曲部', '吉崎箏派のお琴三昧': 'Yoshizaki 吉崎箏派のお琴三昧', '桐の音楽院きりのねがくいん': 'Kajigano, Kirinone 桐の音楽院', '島村楽器 ミュージックサロン船堀': 'Shimamura 島村楽器', '全音楽譜出版社': 'Zen-On 全音楽譜出版社', 'おっくん': 'Okkun おっくん', '箏演奏家ー金子さやか': 'Kaneko 金子さやか', '箏で爆音フォルテシモ': 'Bakuon 箏で爆音フォルテシモ', '阿佐美穂芽のほのかな音色CH': 'Asami 阿佐美穂芽', '京都教育大学公式YouTube kyokyochannel': 'Kyoto 京都教育大学', 'いぶくろ聖志': 'Ibukuro いぶくろ聖志' };
+export const CSATORNANEV = { '教育芸術社': 'Hasegawa (教育芸術社)', 'ひとり箏': 'Hitori-goto ひとり箏', '小野正志': 'Ono 小野正志', '麗明佑美香 Yumiko Reimei ~箏（琴）三味線ちゃんねる~Japan koto music': 'Reimei 麗明佑美香', '箏弾き いせきん': 'Iseki 箏弾き いせきん', '宙舞高校箏曲部': 'Soramai High 宙舞高校箏曲部', '吉崎箏派のお琴三昧': 'Yoshizaki 吉崎箏派のお琴三昧', '桐の音楽院きりのねがくいん': 'Kajigano, Kirinone 桐の音楽院', '島村楽器 ミュージックサロン船堀': 'Shimamura 島村楽器', '全音楽譜出版社': 'Zen-On 全音楽譜出版社', 'おっくん': 'Okkun おっくん', '箏演奏家ー金子さやか': 'Kaneko 金子さやか', '箏で爆音フォルテシモ': 'Bakuon 箏で爆音フォルテシモ', '阿佐美穂芽のほのかな音色CH': 'Asami 阿佐美穂芽', '京都教育大学公式YouTube kyokyochannel': 'Kyoto 京都教育大学', 'いぶくろ聖志': 'Ibukuro いぶくろ聖志' };
 export function videolista({ T, alap, F, cimek, youtube, feliratok, CSATORNA, secCh, leckesorok, warn, lap, page }) {
   const notes = s => T.szoveg.h ? s.replace(/(?<![A-Za-z])B(?!♭)/g, 'H') : s;
   const ctx = { url: n => cimek[n], page, jelek: lap('sources') + '#jelek', rel: x => x, term: null, warn, blocked: new Set(), id: slug };

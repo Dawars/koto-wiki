@@ -11,8 +11,8 @@
 
 | Tanács | Ki mondja |
 |---|---|
-| Visszafelé a hüvelykujj pengetőjének a háta dolgozik, és megemeli a húrt. | [Hasegawa 0:00](@1896), [Chūbu High 0:42](@1897), [Kajigano 1:24](@1898) |
-| Klasszikus forma: fektesd oldalra a hüvelykujjadat, hogy a pengető oldalsó éle haladjon végig a húron. Ettől lesz meg a „shari-shari” suhogás. | [Chūbu High 2:27](@1899), [Ono 4:12](@1900), [Hitori-goto 0:21](@1901) |
+| Visszafelé a hüvelykujj pengetőjének a háta dolgozik, és megemeli a húrt. | [Hasegawa 0:00](@1896), [Soramai High 0:42](@1897), [Kajigano 1:24](@1898) |
+| Klasszikus forma: fektesd oldalra a hüvelykujjadat, hogy a pengető oldalsó éle haladjon végig a húron. Ettől lesz meg a „shari-shari” suhogás. | [Soramai High 2:27](@1899), [Ono 4:12](@1900), [Hitori-goto 0:21](@1901) |
 | A rendes kéztartásból indulj, engedd le egyenesen a csuklódat, és mind az öt ujjad együtt mutasson balra. Ne csak a hüvelykujjadat küldd. | [Ono 1:03](@1902), [Ono 1:24](@1903) |
 | Úgy kezdd, hogy a húr a pengetőnek a gyűrű felőli végénél legyen. Tolj az egész karoddal: a pengető végigcsúszik a húron, és akkor szól, amikor leér róla. Visszafelé akaszd a hegyét a húr alá, és emeld meg. | [Ono 1:45](@1904), [Ono 3:09](@1905), [Ono 3:51](@1906) |
 | A két pengetésnek más a színe (csak a kifelé menő suhog), de egyforma hangosnak kell lenniük. Ha nem azok, sántít a ritmus. | [Ono 4:33](@1907), [Ono 4:54](@1908) |
@@ -20,23 +20,23 @@
 | Önálló visszapengetés (csak ス, kifelé menő pengetés nélkül): egy másik ujjaddal fogd meg a hüvelykujj pengetőgyűrűjét, és a sarokkal alulról akaszd meg a húrt. Határozott lesz a hang. | [Hitori-goto 0:00](@1912), [Hitori-goto 0:42](@1913), [Yoshizaki 1:03](@1914), [Kajigano 2:06](@1915) |
 | Az önálló visszapengetéshez csak a pengető hegyét használd. Ha mélyen a húr alá mész, nehéz lesz. | [Hitori-goto 1:24](@1916) |
 | A sebességen múlik, melyik ízület dolgozik: a lassú és közepes ismétlés a csuklóból jön, gyors tempóban rögzítsd a csuklódat, és nyitott kézzel, könyökből mozogj. | [Yoshizaki 1:45](@1917), [Yoshizaki 2:48](@1918) |
-| Lágy visszapengetéshez menj kicsit balra, és a pengető oldalát használd. Erős, modern hanghoz tartsd meg a hüvelykujj szokásos szögét, suhogás nélkül. | [Hasegawa 0:42](@1919), [Chūbu High 6:39](@1920), [Hitori-goto 3:09](@1921) |
+| Lágy visszapengetéshez menj kicsit balra, és a pengető oldalát használd. Erős, modern hanghoz tartsd meg a hüvelykujj szokásos szögét, suhogás nélkül. | [Hasegawa 0:42](@1919), [Soramai High 6:39](@1920), [Hitori-goto 3:09](@1921) |
 | A gyorsasághoz csak lefelé menet adj bele erőt. Az ujj magától rugózik vissza, és útközben megpengeti a húrt. Ha mindkét irányba erőlteted, lassú lesz. [V] | [Rena, rövid videó, 0:30](@5644) |
 
 **Gyakori hibák:**
 
-- Csak a hüvelykujjadra gondolsz, és közben a többi ujj elveszti a formáját vagy megmerevedik. [Chūbu High 3:30](@1922)
+- Csak a hüvelykujjadra gondolsz, és közben a többi ujj elveszti a formáját vagy megmerevedik. [Soramai High 3:30](@1922)
 - Gyenge a visszafelé pengetés. [Ono 4:54](@1908)
 
 **Így gyakorold:**
 
 - A visszafelé pengetést külön is gyakorold, lassan és türelmesen. Ha erőlteted, ínpanaszt okozhat a hüvelykujjadban. [Ono 5:15](@1923)
-- A többi ujjad kb. két-három húrral a visszapengetett húr előtt pihenjen, szépen egymás mellett, lazán. A hajlításuk és nyújtásuk vigye magával a hüvelykujjat. [Chūbu High 0:42](@1897), [Chūbu High 3:51](@1924)
-- Először képzeld el a hangot, aztán keresd meg hozzá a saját szögedet és erődet. [Chūbu High 2:48](@1925)
+- A többi ujjad kb. két-három húrral a visszapengetett húr előtt pihenjen, szépen egymás mellett, lazán. A hajlításuk és nyújtásuk vigye magával a hüvelykujjat. [Soramai High 0:42](@1897), [Soramai High 3:51](@1924)
+- Először képzeld el a hangot, aztán keresd meg hozzá a saját szögedet és erődet. [Soramai High 2:48](@1925)
 
 **Amiben a tanárok eltérnek:**
 
-- Ha nem hajlik hátra a hüvelykujjad: a Chūbu High külön formát ad rá (a tövétől döntsd meg a hüvelykujjadat, és átlósan, balról jobbra vágj). [Chūbu High 2:06](@1926) Yoshizaki nem ajánlja a visszapengetést egyenes hüvelykujjal, azt kéri, hogy erősen hajlítsd hátra. [Yoshizaki 0:42](@1927)
+- Ha nem hajlik hátra a hüvelykujjad: a Soramai High külön formát ad rá (a tövétől döntsd meg a hüvelykujjadat, és átlósan, balról jobbra vágj). [Soramai High 2:06](@1926) Yoshizaki nem ajánlja a visszapengetést egyenes hüvelykujjal, azt kéri, hogy erősen hajlítsd hátra. [Yoshizaki 0:42](@1927)
 - Melyik ujj tart az önálló visszapengetésnél? A Hitori-gotónál a gyűrűsujj [Hitori-goto 0:00](@1912), Kajiganónál a mutatóujj [Kajigano 2:06](@1915). Yoshizaki szerint iskolája válogatja, és ő a gyűrűsujjat találja biztosabbnak. [Yoshizaki 1:24](@1928)
 - A pengető melyik része dolgozik visszafelé? Reimeinél a gyűrűtől a hegyéig [Reimei 0:00](@1929), Ono a hegyével akasztja meg a húrt [Ono 3:30](@1930).
 - Yoshizaki szerint a visszapengetés Kansaiban és Kantóban, sőt iskolánként is más, és az oldalra döntött pengetőt Kansaihoz köti. [Yoshizaki 2:27](@1931)

@@ -1,6 +1,6 @@
 (() => {
   const V = window.VIDEOK, K = window.KOTO || {}, T = K.t, $ = i => document.getElementById(i), subs = new Set(K.feliratok ? K.feliratosak : []), blocked = new Set(K.tiltott || []);
-  const fold = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''), strip = s => s.replace(/<[^>]*>/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"');
+  const fold = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f-]/g, ''), strip = s => s.replace(/<[^>]*>/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"');
   const R = V.sorok.map((r, i) => ({ r, i, t: fold([r[0], strip(r[1]), r[2], V.kategoriak[r[3]], strip(r[5]), r[9]].join(' ')) }));
   const count = k => { const c = new Map(); for (const { r } of R) c.set(r[k], (c.get(r[k]) || 0) + 1); return c; };
   const big = [...count(2)].filter(([, n]) => n >= 5).sort((a, b) => b[1] - a[1]), bigSet = new Set(big.map(x => x[0])), others = R.length - big.reduce((a, b) => a + b[1], 0);

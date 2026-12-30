@@ -5,24 +5,24 @@
 - If the koto doesn't fit the voice or the shamisen, you probably need the other pitch.
 
 <!-- teachers_tunings#02 -->
-## Low hira-jōshi 低調子 and high hira-jōshi 高調子
+## Low hirajōshi 低調子 and high hirajōshi 高調子
 
-**In short:** If the song lies too high or too low for the voice, or the koto does not fit the shamisen, the *hira-jōshi* is probably at the wrong pitch. Look for the pitch beside the title.
+**In short:** If the song lies too high or too low for the voice, or the koto does not fit the shamisen, the *hirajōshi* is probably at the wrong pitch. Look for the pitch beside the title.
 
 | Point | Who says it, with link |
 |---|---|
 | High: string 1 = D or C. Low: string 1 = G or A [V too]. The same words are used for *kumoi-jōshi* and *nakazora-jōshi*. | [Kajigano 2:27](@2786), [Kajigano 2:48](@2787), [names again 8:24](@2788) |
 | Reason given: before tuners, people tuned to the singer's voice or to the other instrument, so pitch was freer. | [Kajigano 1:45](@2789), [Kajigano 2:06](@2790) |
-| *Rokudan* alone: 1 = D is fine. Together with *Kumoi Rokudan* 雲井六段: *Rokudan* in low *hira-jōshi* (1 = G), *Kumoi Rokudan* in *kumoi-jōshi* with 1 = D [V]. | [Kajigano 3:09](@2791), [Kajigano 3:30](@2792) |
-| *Yachiyo-jishi* 八千代獅子 with shamisen: low *hira-jōshi*, 1 = G. | [Kajigano 4:33](@2793), [Kajigano 8:24](@2794) |
+| *Rokudan* alone: 1 = D is fine. Together with *Kumoi Rokudan* 雲井六段: *Rokudan* in low *hirajōshi* (1 = G), *Kumoi Rokudan* in *kumoi-jōshi* with 1 = D [V]. | [Kajigano 3:09](@2791), [Kajigano 3:30](@2792) |
+| *Yachiyo-jishi* 八千代獅子 with shamisen: low *hirajōshi*, 1 = G. | [Kajigano 4:33](@2793), [Kajigano 8:24](@2794) |
 | Learn 1 = G first. It is the most useful low one. | [Kajigano 4:54](@2795), [Kajigano 5:15](@2796) |
-| Older printings may give only "*hira-jōshi*" and no pitch. Then look elsewhere in the booklet. | [Kajigano 4:33](@2793), [Kajigano 5:57](@2797) |
+| Older printings may give only "*hirajōshi*" and no pitch. Then look elsewhere in the booklet. | [Kajigano 4:33](@2793), [Kajigano 5:57](@2797) |
 
 **Reading the pitch line in a score**
 
 | Point | Who says it, with link |
 |---|---|
-| *Rokudan*, Miyagi edition [V]: 尺八八寸管ロ (壱越) = koto string 3 = shamisen string 1. All three sound D. That is the low *hira-jōshi*, where string 3 is D. | [Kajigano 5:57](@2797), [Kajigano 6:18](@2798), [Kajigano 8:03](@2799) |
+| *Rokudan*, Miyagi edition [V]: 尺八八寸管ロ (壱越) = koto string 3 = shamisen string 1. All three sound D. That is the low *hirajōshi*, where string 3 is D. | [Kajigano 5:57](@2797), [Kajigano 6:18](@2798), [Kajigano 8:03](@2799) |
 | *Yachiyo-jishi* [V]: koto string 1 = レ, shamisen string 1 = ロ. So koto 1 = G and shamisen 1 = D. | [Kajigano 8:24](@2794), [Kajigano 8:45](@2800), [Kajigano 9:06](@2801) |
 | Shakuhachi letters on the 8-sun (1.8) flute [V]: ロ = D, ツ = F, レ = G, チ = A, ハ = C. | [Kajigano 6:39](@2802), [Kajigano 7:00](@2803) |
 | Careful: the shakuhachi letter レ (G) is not the note name レ (*re*, D). | Our warning; it follows from [Kajigano 6:39](@2802) |
@@ -80,6 +80,6 @@ All four tables are from Asami's videos: the letters are printed above the koto 
 | Kumoi | G3 | C3 | D♭3 | F3 | G3 | A♭3 | C4 | D♭4 | F4 | G4 | A♭4 | C5 | D5 | [Asami 3:55](@2784) |
 
 - In all four *kumoi* tables a note at the bottom gives *hon-kumoi* 本雲井: only 巾 changes, a half step lower (A♭, G♭, E♭ or D♭) [V]: [Asami 3:55](@2772), [Asami 3:36](@2776), [Asami 3:43](@2780), [Asami 3:55](@2784).
-- The *Hira* and *Kumoi* rows on D agree with Kajigano's charts [V] and with [Tunings](tunings.md). The hira row on G agrees with Kajigano's chart of the low *hira-jōshi*, written with sharps (D♯, G♯) [V] [Kajigano 14:00](@2785).
+- The *Hira* and *Kumoi* rows on D agree with Kajigano's charts [V] and with [Tunings](tunings.md). The hira row on G agrees with Kajigano's chart of the low *hirajōshi*, written with sharps (D♯, G♯) [V] [Kajigano 14:00](@2785).
 - **Sharps or flats:** some tuners show D♯ for E♭ and G♯ for A♭. It is the same string pitch [V] [Kajigano 14:00](@2785), [Asami 0:15](@2781).
 - These 双調 tables have nothing to do with the court mode *sōjō* 双調 in [Tunings](tunings.md). Here the word is only the note name G.

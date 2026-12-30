@@ -36,7 +36,7 @@ The channel's *Hana Ikada* lesson prints its tuning in the description: D G A C 
 
 | Notes | Pieces |
 |---|---|
-| G A B D E (*nogijōshi*) | [Medaka, Hatopoppo, Tulip and more](@418), [Otsuki-sama](@453), [Musunde hiraite](@454) |
+| G A B D E (*nogi-jōshi*) | [Medaka, Hatopoppo, Tulip and more](@418), [Otsuki-sama](@453), [Musunde hiraite](@454) |
 | D E G A C | [Fuyu no hi](@455) and [Natsu no hi](@456) (Sawai Tadao) |
 | E F♯ A B C♯ | [Eihei no kōtai](@457) (Miyagi) |
 

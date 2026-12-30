@@ -14,19 +14,19 @@
 | Upward chord: grip the three strings and lift them slightly, as if closing the hand upward. | [Iseki 1:03](@1988), [Iseki 2:27](@1989) |
 | While gripping, let index and middle finger lean toward the ring finger. This angle removes the noise. | [Iseki 1:45](@1990), [Iseki 2:27](@1989) |
 | Contact side: left side of the thumb, ring-finger side of index and middle finger. | [Iseki 0:42](@1991) |
-| Downward chord: take the two-string shape and add the index finger. Press the ring finger firmly on its string as support. | [Chūbu High 5:36](@1992), [Chūbu High 5:57](@1993), [Chūbu High 6:18](@1994) |
-| Tense the end joints of index and middle finger, force diagonally down. Aim all three at one point and play with the whole hand at once. | [Chūbu High 6:18](@1994), [Chūbu High 6:39](@1995) |
-| Decide which note of the chord should stand out. | [Chūbu High 10:51](@1996) |
+| Downward chord: take the two-string shape and add the index finger. Press the ring finger firmly on its string as support. | [Soramai High 5:36](@1992), [Soramai High 5:57](@1993), [Soramai High 6:18](@1994) |
+| Tense the end joints of index and middle finger, force diagonally down. Aim all three at one point and play with the whole hand at once. | [Soramai High 6:18](@1994), [Soramai High 6:39](@1995) |
+| Decide which note of the chord should stand out. | [Soramai High 10:51](@1996) |
 
 **Common mistakes:**
 
-- A fully stretched index finger makes noise. [Chūbu High 5:57](@1993)
-- The three notes fall apart. [Chūbu High 6:39](@1995)
+- A fully stretched index finger makes noise. [Soramai High 5:57](@1993)
+- The three notes fall apart. [Soramai High 6:39](@1995)
 
 **How to practise:**
 
 - Try the grip without picks first and watch the fingers lean over; then do the same with picks. [Iseki 0:42](@1991), [Iseki 2:06](@1997)
-- Put all three picks on their strings and play one string at a time. Then play pairs: thumb and middle, thumb and index. [Chūbu High 7:21](@1998), [Chūbu High 7:42](@1999)
+- Put all three picks on their strings and play one string at a time. Then play pairs: thumb and middle, thumb and index. [Soramai High 7:21](@1998), [Soramai High 7:42](@1999)
 
 <!-- teachers_loud_and_body#03 -->
 ## Loud chords, 和音 (waon) and 合わせ爪 (awasezume)

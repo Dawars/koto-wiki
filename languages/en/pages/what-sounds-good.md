@@ -30,9 +30,9 @@ Counted from our own [tuning table](tunings.md). Between the lowest and the high
 | Tuning | Open strings | + half-step press | + whole-step press | Can't be reached |
 |---|---|---|---|---|
 | Hirajōshi | 12 | 7 | 4 | 4 (C♯ and F♯) |
-| Kumoijōshi | 12 | 7 | 4 | 4 (B and F♯) |
-| Nakazorajōshi | 12 | 7 | 4 | 4 (C♯ and A♭) |
-| Nogijōshi | 12 | 11 | 4 | 0 |
+| Kumoi-jōshi | 12 | 7 | 4 | 4 (B and F♯) |
+| Nakazora-jōshi | 12 | 7 | 4 | 4 (C♯ and A♭) |
+| Nogi-jōshi | 12 | 11 | 4 | 0 |
 
 - 12 and not 13, because strings 1 and 5 have the same note.
 - **On paper only.** This allows a press on every string. Low strings are far from you and hard to press, so plan the presses on the near ones [[W]](@373).

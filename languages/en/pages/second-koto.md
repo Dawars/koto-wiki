@@ -70,7 +70,7 @@ How the old second part of *Rokudan* was made, from [a study by Andreas Gutzwill
 |---|---|---|---|
 | Hirajōshi on D | *Niagari*, D A D | 1.8 | E♭ and B♭ are not open notes on the flute |
 | Hirajōshi on G, kumoi on D | *Honchōshi* D G D, or *sansagari* D G C | 1.8 | E♭ and A♭ are not open notes |
-| Nogijōshi on D | *Niagari* or *honchōshi* | **1.6** | Every koto note is an open note. Our calculation [O] |
+| Nogi-jōshi on D | *Niagari* or *honchōshi* | **1.6** | Every koto note is an open note. Our calculation [O] |
 
 **The shakuhachi, for a composer** [[W]](@188)
 

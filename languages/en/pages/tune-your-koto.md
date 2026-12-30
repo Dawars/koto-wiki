@@ -5,9 +5,9 @@
 - A tuner works too. Many tuners don't show which octave is sounding; ours does. Listen as well, don't only look.
 
 <!-- teachers_basics#27 -->
-## Tuning hira-jōshi 平調子
+## Tuning hirajōshi 平調子
 
-**More:** [tuning by ear, step by step](#tuning-hira-jōshi-by-ear-step-by-step), and [mistakes with a tuner](#using-a-tuner-and-mistakes-with-it).
+**More:** [tuning by ear, step by step](#tuning-hirajōshi-by-ear-step-by-step), and [mistakes with a tuner](#using-a-tuner-and-mistakes-with-it).
 **In short:** Tune string 1 first, then find every other string from one that is already right. A tuner is fine too, but wait and listen to the ringing sound.
 
 | Step or point | Who says it, with link |
@@ -24,7 +24,7 @@
 | When it is right, mark each bridge place on the string with a pencil for next time. | [Hasegawa 4:33](@739) |
 
 <!-- teachers_tunings#07 -->
-## Tuning hira-jōshi by ear, step by step
+## Tuning hirajōshi by ear, step by step
 
 **In short:** Take one D, find 2 and 3 by a fifth and a fourth, make two half steps, and copy the rest in octaves. Check with a tuner only at the end.
 
@@ -65,7 +65,7 @@
 |---|---|
 | First set the reference pitch, usually 442 for koto; many tuners start at 440. On the tuner shown the button is called CALIB [V]. With other instruments, ask first [V]. | [Kajigano 3:09](@2920), [Kajigano 3:30](@2921) |
 | Hertz and cents are two different things. Hertz sets the A once (442). After that you only read cents: 100 cents = a half step, and the scale runs from −50 to +50. | [Yoshizaki 1:03](@2922), [Yoshizaki 2:06](@2923), [Yoshizaki 2:27](@2924), [Yoshizaki 2:48](@2925), [Yoshizaki 12:15](@2926) |
-| A tuner gives equal temperament. For Yoshizaki *hira-jōshi* then sounds thin; they prefer pure intervals set by ear, and say these differ from player to player. | [Yoshizaki 3:51](@2927), [Yoshizaki 4:12](@2928), [Yoshizaki 4:33](@2929) |
+| A tuner gives equal temperament. For Yoshizaki *hirajōshi* then sounds thin; they prefer pure intervals set by ear, and say these differ from player to player. | [Yoshizaki 3:51](@2927), [Yoshizaki 4:12](@2928), [Yoshizaki 4:33](@2929) |
 | Asuka: tuning by pure intervals leaves much freedom, and for a sad old piece the half steps are taken a little low. With a piano, use equal temperament. So the piece and the partner decide. | [Asuka 1:24](@5656), [Asuka 1:52](@5657) |
 | The needle never rests on one string? Then the string may be [ringing against itself](strings.md). | [Sohgakusha 3:16](@5558) |
 | Pluck once and wait until the needle stands still. | [Kajigano 7:21](@2930), [Kajigano 7:42](@2931) |

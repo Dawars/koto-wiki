@@ -1,7 +1,7 @@
 # Kik a tanárok a videókban?
 
 <!-- summary -->
-- Kit takarnak a rövid nevek (Hitori-goto, Kajigano, Chūbu High…), és melyik csatornán találod őket.
+- Kit takarnak a rövid nevek (Hitori-goto, Kajigano, Soramai High…), és melyik csatornán találod őket.
 
 <!-- techniques#18 -->
 ### Kik a tanárok
@@ -19,7 +19,7 @@
 | Koto Laboratory | ことらぼ, internetes tanfolyam kezdőknek |
 | Bakuon | 箏で爆音フォルテシモ, a hangos játékról |
 | Shigenari | 重成礼子, tanár |
-| Chūbu High | 宙舞高校箏曲部, egy középiskola kotoklubja. A név olvasata a mi feltevésünk |
+| Soramai High | 宙舞高校箏曲部, egy középiskola kotoklubja. Az olvasatot (そらまい) maga a csatorna adja meg. Zeneszerzők és kotojátékosok csapata készíti |
 | Yoshihara | 吉原佐知子, a Senzoku Gakuen számára (Traditional Music Digital Library) |
 | Kyoto | Kyotói Pedagógiai Egyetem 京都教育大学, iskoláknak |
 | Rena | 礼奈, játékos |
@@ -30,7 +30,7 @@
 | Shimamura | Egy hangszerbolt iskolája Funaboriban. 6–12 másodperces felvételek |
 | Ibukuro | いぶくろ聖志, segédvideók egy kezdőknek szóló könyvhöz |
 | Challenge series | 日本の音楽に挑戦, egy tanár egy teljesen kezdő tanulóval |
-| Kudo | 工藤琴音, *Rokudan* a képre írt megjegyzésekkel, beszéd nélkül. A név olvasata a mi feltevésünk |
+| Kudo | Kudō Kotone 工藤琴音, *Rokudan* a képre írt megjegyzésekkel, beszéd nélkül |
 | Kotomen | Kotomen, arról, hogyan játssz kifejezően egy dallamot |
 | Asuka | ASUKA'S EYES, alapgyakorlatok, amelyekkel együtt játszhatsz |
 | Hokutokai | 箏曲北斗会, könyv kezdőknek |

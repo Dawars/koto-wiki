@@ -20,7 +20,7 @@ Ezek a kérdések a leckék gépi leiratából maradtak nyitva: rosszul felismer
 - **Yoshizaki, nyújtott hüvelykujj:** a mi olvasatunkban a mondat annyit tesz: „inkább ne”. A szavak zavarosak, de a képen lévő felirat is azt mondja, hogy hajlítsd hátra a hüvelykujjadat. [Yoshizaki 0:42](@1927)
 - **A *kakezume* hangjai:** a húrok a képen látható kottából valók; a kimondott számokat a gép nem ismerte fel. Ellenőrizni kell, hogy a kis 3-4 a középső ujjhoz tartozik-e. [Reimei 0:21](@2060)
 - **Kajigano, *kakezume*:** a változatokat többnyire csak eljátssza, nem nevezi meg, ezért a szövegből nem biztos, melyik a „fél”. [Kajigano 7:21](@2224)
-- ***Kakizume* vagy *kakezume*:** a Chūbu High leirata egyszer *kakezumét* ír a két húron való áthúzásra. Valószínűleg *kakizume*. [Chūbu High 0:42](@2225)
+- ***Kakizume* vagy *kakezume*:** a Soramai High leirata egyszer *kakezumét* ír a két húron való áthúzásra. Valószínűleg *kakizume*. [Soramai High 0:42](@2225)
 - **Ono, „a kéz bezárása”:** a szöveg értelmetlen ott, ahol Ono azt mondja, mit markolj, miközben a pengető lecsúszik a második húrról (talán *genkotsu*, ököl). [Ono 3:09](@2039)
 - **Ono, a pengető és a húr szöge a *sukuizuménél*:** Ono egy papírlappal és egy pálcával mutatja meg, de számot nem mond. [Ono 2:06](@2226)
 - A tremoló helye, „5–6 cm” és „2–3 cm” ([Hitori-goto 0:00](@2171)): a tanár nem mondja meg, honnan mérve. A kép alapján a *ryūkakutól*. Az *urarenről* szóló leckében kb. 5–10 cm-t mond ([Hitori-goto 0:21](@2227)).
@@ -146,7 +146,6 @@ Ezek a kérdések a leckék gépi leiratából maradtak nyitva: rosszul felismer
 
 - tj8rlsDBiG0 2:46: a „második hangot” (2つ目の音) a lenyomott hang utáni másodiknak vesszük. Ez illik ugyanennek a videónak a 7., 1., 5. húros példájához.
 - 半かけ爪: a *han-kakezume* olvasat a miénk; a képernyőn csak az írásjegyek állnak.
-- 工藤琴音 nevét Kudónak olvassuk; az utónév olvasatát nem tudjuk.
 - X3_AGPfdxZo 5:57: azt mondja, hogy a 6. szakasz a leggyorsabb, pedig a darab a végén le is lassul. Ez iskolai vizsgaösszefoglaló, nem egy játékos tanácsa.
 - YqMvAd7xkW8 8:45: ha a gyengéd hanghoz „belső oldalon” kell játszani, az valószínűleg azt jelenti, hogy távolabb a *ryūkakutól* (a jobb oldali rögzített húrtartótól). Mivel nem világos, a táblázatból kihagytuk.
 - YqMvAd7xkW8 9:27: „a hüvelykujj húsos oldala” (親指の腹): a bőr ér a húrhoz, vagy csak a pengető lapja?

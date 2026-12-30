@@ -14,19 +14,19 @@
 | Felfelé menő akkord: markold meg a három húrt, és emeld meg őket kicsit, mintha felfelé zárnád össze a kezed. | [Iseki 1:03](@1988), [Iseki 2:27](@1989) |
 | Markolás közben a mutató- és a középső ujjad dőljön a gyűrűsujj felé. Ez a szög tünteti el a zörejt. | [Iseki 1:45](@1990), [Iseki 2:27](@1989) |
 | Ahol a húrhoz érsz: a hüvelykujj bal oldala, a mutató- és a középső ujjnak a gyűrűsujj felőli oldala. | [Iseki 0:42](@1991) |
-| Lefelé menő akkord: vedd fel a kéthúros formát, és tedd hozzá a mutatóujjadat. A gyűrűsujjadat támaszul nyomd határozottan a húrjára. | [Chūbu High 5:36](@1992), [Chūbu High 5:57](@1993), [Chūbu High 6:18](@1994) |
-| Feszítsd meg a mutató- és a középső ujj utolsó ízületét, az erő átlósan lefelé menjen. Mind a hárommal egy pontba célozz, és az egész kezeddel egyszerre pengess. | [Chūbu High 6:18](@1994), [Chūbu High 6:39](@1995) |
-| Döntsd el, melyik hang emelkedjen ki az akkordból. | [Chūbu High 10:51](@1996) |
+| Lefelé menő akkord: vedd fel a kéthúros formát, és tedd hozzá a mutatóujjadat. A gyűrűsujjadat támaszul nyomd határozottan a húrjára. | [Soramai High 5:36](@1992), [Soramai High 5:57](@1993), [Soramai High 6:18](@1994) |
+| Feszítsd meg a mutató- és a középső ujj utolsó ízületét, az erő átlósan lefelé menjen. Mind a hárommal egy pontba célozz, és az egész kezeddel egyszerre pengess. | [Soramai High 6:18](@1994), [Soramai High 6:39](@1995) |
+| Döntsd el, melyik hang emelkedjen ki az akkordból. | [Soramai High 10:51](@1996) |
 
 **Gyakori hibák:**
 
-- A teljesen kinyújtott mutatóujj zörejt kelt. [Chūbu High 5:57](@1993)
-- A három hang szétesik. [Chūbu High 6:39](@1995)
+- A teljesen kinyújtott mutatóujj zörejt kelt. [Soramai High 5:57](@1993)
+- A három hang szétesik. [Soramai High 6:39](@1995)
 
 **Így gyakorold:**
 
 - A markolást először pengető nélkül próbáld ki, és figyeld, hogyan dőlnek meg az ujjaid; aztán ugyanezt pengetővel. [Iseki 0:42](@1991), [Iseki 2:06](@1997)
-- Tedd mind a három pengetőt a húrjára, és egyszerre csak egy húrt pendíts meg. Utána párokat játssz: hüvelyk- és középső ujj, hüvelyk- és mutatóujj. [Chūbu High 7:21](@1998), [Chūbu High 7:42](@1999)
+- Tedd mind a három pengetőt a húrjára, és egyszerre csak egy húrt pendíts meg. Utána párokat játssz: hüvelyk- és középső ujj, hüvelyk- és mutatóujj. [Soramai High 7:21](@1998), [Soramai High 7:42](@1999)
 
 <!-- teachers_loud_and_body#03 -->
 ## Hangos akkordok: *waon* 和音 és *awasezume* 合わせ爪

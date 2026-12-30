@@ -50,28 +50,28 @@ From [the *kororin* lesson](@2981) (1:46). Teaching [T], times between notes [M]
 **Loudness:** all three notes about equal, with no strong swelling or fading [T]. This differs from the lesson in [Accents](accents.md), where the first note of *kororin* in *Rokudan* is the strongest. Teachers simply disagree here: Ono wants loud, soft, medium or loud, medium, soft, and Hitori-goto plays the first note firmly and the other two softly. More important for Ono is to play all three in **one push**, without resting after the first: [what the teachers say](#what-the-teachers-say).
 
 <!-- teachers_right_hand#09 -->
-### A lesson with a loudness for each note (Chūbu High)
+### A lesson with a loudness for each note (Soramai High)
 
 **In short:** This teacher wants the notes clearly **unequal: loud, very soft, medium**. Three equal notes are shown as the bad example.
 
 | Point | Who says it, with link |
 |---|---|
-| Loudness of ko : ro : rin = **10 : 3 : 5**. The numbers are only a picture to keep in mind. | [Chūbu High 1:45](@1841), [2:06](@1842), [V] [summary 5:57](@1843) |
-| Play the first note firmly and feel that you **land** on the third. | [Chūbu High 2:06](@1842), [3:30](@1844) |
-| Three equal notes have the right rhythm but lose the smooth flow of the figure. | [Chūbu High 1:24](@1845), [1:45](@1841) |
-| Rhythm: "ko" and "rin" are on the beats. "Ro" sits just before the second beat, close against "rin". | [Chūbu High 4:33](@1846), [4:54](@1847) |
-| It cannot be written exactly in notes. Sing "*kororin*" and copy your voice. | [Chūbu High 2:48](@1848), [3:09](@1849) |
-| Not too bouncy and not too stiff. When the rhythm is steady, the loudness falls into place by itself. | [Chūbu High 6:18](@1850) |
-| Examples on the board: 10-9-8, 7-6-5, kin-i-to, 5-4-3, with the middle string written small [V]. | [Chūbu High 1:24](@1845) |
+| Loudness of ko : ro : rin = **10 : 3 : 5**. The numbers are only a picture to keep in mind. | [Soramai High 1:45](@1841), [2:06](@1842), [V] [summary 5:57](@1843) |
+| Play the first note firmly and feel that you **land** on the third. | [Soramai High 2:06](@1842), [3:30](@1844) |
+| Three equal notes have the right rhythm but lose the smooth flow of the figure. | [Soramai High 1:24](@1845), [1:45](@1841) |
+| Rhythm: "ko" and "rin" are on the beats. "Ro" sits just before the second beat, close against "rin". | [Soramai High 4:33](@1846), [4:54](@1847) |
+| It cannot be written exactly in notes. Sing "*kororin*" and copy your voice. | [Soramai High 2:48](@1848), [3:09](@1849) |
+| Not too bouncy and not too stiff. When the rhythm is steady, the loudness falls into place by itself. | [Soramai High 6:18](@1850) |
+| Examples on the board: 10-9-8, 7-6-5, kin-i-to, 5-4-3, with the middle string written small [V]. | [Soramai High 1:24](@1845) |
 
 **Common mistakes:**
 
-- "Ro" too late, so that it falls on the second beat. [Chūbu High 5:15](@1851), [5:36](@1852)
-- "Ro" too early, not attached to "rin". Some pieces do want this rhythm, so check the piece. [Chūbu High 5:36](@1852)
+- "Ro" too late, so that it falls on the second beat. [Soramai High 5:15](@1851), [5:36](@1852)
+- "Ro" too early, not attached to "rin". Some pieces do want this rhythm, so check the piece. [Soramai High 5:36](@1852)
 
 **How to practise:**
 
-1. Metronome on (69 in the lesson). Play only the first and third note and say "ko – rin". [Chūbu High 3:30](@1844), [3:51](@1853)
-2. Add the middle note. The other two stay exactly where they were. [Chūbu High 4:12](@1854), [4:33](@1846)
+1. Metronome on (69 in the lesson). Play only the first and third note and say "ko – rin". [Soramai High 3:30](@1844), [3:51](@1853)
+2. Add the middle note. The other two stay exactly where they were. [Soramai High 4:12](@1854), [4:33](@1846)
 
-**Teachers differ:** Chūbu High (10 : 3 : 5) contradicts Hasegawa, who wants three equal notes. It fits Ono's loud-soft-medium and Hitori-goto's form with a firm first note. Ono also warns that the middle note must not get lost: soft, but heard.
+**Teachers differ:** Soramai High (10 : 3 : 5) contradicts Hasegawa, who wants three equal notes. It fits Ono's loud-soft-medium and Hitori-goto's form with a firm first note. Ono also warns that the middle note must not get lost: soft, but heard.

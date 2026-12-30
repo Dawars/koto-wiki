@@ -23,7 +23,7 @@
 
 **In short:** Koto players say how tight a koto is tied with a number: "six", "seven", "eight". You can find the number of your own koto by plucking string 巾 on the wrong side of its bridge.
 
-**The test** (koto in *hira-jōshi* with 5 = D). Pluck 巾 to the **left** of its bridge:
+**The test** (koto in *hirajōshi* with 5 = D). Pluck 巾 to the **left** of its bridge:
 
 | Left side of 巾 gives | Tightness | Same as string | Link |
 |---|---|---|---|

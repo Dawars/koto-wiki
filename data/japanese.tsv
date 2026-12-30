@@ -3,7 +3,7 @@
 # spellings (separated by |)	characters	kind	pages
 # kind: t = term, only in italics or if it has a long vowel; T = term, everywhere; m = piece, only in italics; n = name, everywhere
 # pages: the English addresses where it applies (or, with !, does not apply); empty = everywhere
-# ---- the instrument
+# ---- instrument
 ji|kotoji	柱	t
 ryūkaku	竜角	T
 unkaku	雲角	T
@@ -86,8 +86,8 @@ sori-yubi	反り指	T
 mukō-yubi	向こう指	T
 oyayubi	親指	t
 nakayubi	中指	t
-sārarin|sāra-rin	サーラリン	T
-kārarin|kāra-rin	カーラリン	T
+sāra-rin|sārarin	サーラリン	T
+kāra-rin|kārarin	カーラリン	T
 shizugaki	閑掻	t
 hayagaki	早掻	t
 kaeshizume	返し爪	t
@@ -115,16 +115,16 @@ ito-buri	糸振り	t
 chōgen	調弦	T
 chōshi	調子	t
 hirajōshi|hira-jōshi	平調子	T
-kumoijōshi|kumoi-jōshi	雲井調子	T
+kumoi-jōshi|kumoijōshi	雲井調子	T
 kumoi	雲井	t
 hon-kumoi	本雲井	T
 han-kumoi	半雲井	T
 kata-kumoi	片雲井	T
 nijū-kumoi	二重雲井	T
-nakazorajōshi|nakazora-jōshi	中空調子	T
+nakazora-jōshi|nakazorajōshi	中空調子	T
 nakazora	中空	t
 han-nakazora	半中空	T
-nogijōshi|nogi-jōshi	乃木調子	T
+nogi-jōshi|nogijōshi	乃木調子	T
 nogi	乃木	t
 gaku-jōshi|gakujōshi	楽調子	T
 kokin-jōshi|kokinjōshi	古今調子	T
@@ -188,7 +188,19 @@ zasō	座奏	T
 Meiji shinkyoku	明治新曲	T
 Ikuta-ryū	生田流	T
 Yamada-ryū	山田流	T
-# ---- schools, houses, places
+Kokin-gumi	古今組	T
+enka	演歌	t
+kinuta	砧	t
+fuene	笛音	t
+tenugui	手拭い	t
+heike	平家	t	traditions
+kin no koto	琴の琴	t
+sō no koto	箏の琴	t
+sugagachi	菅攪	t	okinawa
+biwa	琵琶	t	regions,traditions,court-music
+# ---- other words
+yatsuhashi	八ツ橋	t	stories
+# ---- schools and places
 Ikuta	生田	n
 Yamada	山田	n
 Tsukushi-goto	筑紫箏	n
@@ -202,10 +214,16 @@ Aizu	会津	n
 Fukuyama	福山	n
 Satsuma	薩摩	n
 Koizumi archive	小泉文夫記念資料室	n	sources,left-out,interviews,shoga
-# ---- people: history
+Meiji	明治	n	traditions,forms,schools
+Edo	江戸	n	traditions,schools
+Yanagawa school	柳川流	n
+Tsugaru	津軽	n	regions
+Matsushiro	松代	n	regions
+Kurume	久留米	n	regions
+Kumamoto	熊本	n	regions
+# ---- people
 Yatsuhashi Kengyō	八橋検校	n
 Yatsuhashi	八橋	n
-yatsuhashi	八ツ橋	t	stories
 Ikuta Kengyō	生田検校	n
 Yamada Kengyō	山田検校	n
 Kitajima Kengyō	北島検校	n
@@ -227,7 +245,6 @@ Miyagi Kiyoko	宮城喜代子	n
 Miyagi	宮城	n
 Nakanoshima Kin'ichi	中能島欣一	n
 Nakanoshima Shōsei	中能島松声	n
-Nakashima Utashito	中島雅楽之都	n
 Hisamoto Genchi	久本玄智	n
 Imai Keishō	今井慶松	n
 Yamase Shōin	山勢松韻	n
@@ -255,7 +272,6 @@ Yamakawa Enshō	山川園松	n
 Sakamoto Gorō	坂本五郎	n
 Koizumi Fumio	小泉文夫	n
 Taki Rentarō	瀧廉太郎	n
-# ---- people: composers and players of the 20th and 21st century
 Sawai Tadao	沢井忠夫	n
 Sawai Kazue	沢井一恵	n
 Sawai Hikaru	沢井比河流	n
@@ -308,7 +324,6 @@ Okimasa Kazushi	沖政一志	n
 Okimasa	沖政一志	n
 Kotomen	箏男	n
 Wagakki Band	和楽器バンド	n
-# ---- the teachers in the lesson videos, by the short names used here
 Hasegawa	長谷川慎	n
 Yoshizaki Katsuhiko	吉崎克彦	n
 Yoshizaki	吉崎克彦	n
@@ -317,11 +332,10 @@ Reimei	麗明佑美香	n
 Iseki	井関一博	n
 Hitori-goto	ひとり箏	n
 Kajigano	梶ヶ野亜生	n
-Kirinone	桐の音楽院	n
+Kirinone|Kiri no Ongakuin	桐の音楽院	n
 Obina	帯名久仁子	n
 Koto Laboratory	ことらぼ	n
 Shigenari	重成礼子	n
-Chūbu High	宙舞高校	n
 Yoshihara Sachiko	吉原佐知子	n
 Yoshihara	吉原佐知子	n
 Rena	礼奈	n
@@ -344,6 +358,20 @@ Takahashi	高橋てるみ	n
 Kudo	工藤琴音	n
 Sohgakusha	箏楽舎	n
 Koto Sangen	箏三絃	n
+Takabatake Ichirō	高畠一郎	n
+Hagiwara Seigin	萩原正吟	n
+Nagatani Yukiteru	長谷幸輝	n
+Kawase Satoko	川瀬里子	n
+Fukuda Eika	福田栄香	n
+Tominaga Keikin	富永敬琴	n
+Ishigure Masayo	石榑雅代	n
+Aoki Reibo	青木鈴慕	n
+Fujimoto Akiko	藤本昭子	n
+Sanada Shin	真田志ん	n
+Yoshizawa Kengyō II	吉沢検校	n
+Chikushi Katsuko	筑紫歌都子	n
+Nakashima Utashito	中島雅楽之都	n
+Soramai High	宙舞高校	n
 # ---- pieces
 Sakura|Sakura sakura|Sakura Sakura	さくら	m
 Rokudan no shirabe	六段の調	m
@@ -430,9 +458,6 @@ Asadoya yunta	安里屋ユンタ	m
 Kokinshū	古今集	m
 Kin'yōshū	金葉集	m
 Rinzetsu	輪舌	m	traditions,classical-pieces
-Kokin-gumi	古今組	T
-Meiji	明治	n	traditions,forms,schools
-Edo	江戸	n	traditions,schools
 Hana hensōkyoku	花変想曲	m
 Kotori no uta	小鳥の歌	m
 Kumiuta-fū	組歌風	m
@@ -454,44 +479,18 @@ Shirabe sanshō	調べ三章	m
 Shiraume	白梅	m
 Ashitaka sekki	アシタカせっ記	m
 Abare	暴	m
-enka	演歌	t
 Nami	波	m	players-today
-Takabatake Ichirō	高畠一郎	n
-Hagiwara Seigin	萩原正吟	n
-Nagatani Yukiteru	長谷幸輝	n
-Kawase Satoko	川瀬里子	n
-Fukuda Eika	福田栄香	n
-Tominaga Keikin	富永敬琴	n
-Tsukushi Utako	筑紫歌都子	n
-Chikushi Katsuko	筑紫歌都子	n
-Ishigure Masayo	石榑雅代	n
-Aoki Reibo	青木鈴慕	n
 Tsuchi ningyō|Tsuchi Ningyō	つち人形	m
-kinuta	砧	t
 Sarashi-fū tegoto	さらし風手事	m
 Mittsu no asobi	三つの遊び	m
 Sandan no shirabe	三段の調	m
 Hototogisu no kyoku	時鳥の曲	m
-fuene	笛音	t
 Kazoe-uta hensōkyoku	数え唄変奏曲	m
 Rokudan sugagaki	六段菅撹	m
-tenugui	手拭い	t
-heike	平家	t	traditions
-kin no koto	琴の琴	t
-sō no koto	箏の琴	t
 Kamimu	上無	m
 Nara	奈良	m	stories
-Fujimoto Akiko	藤本昭子	n
-Yanagawa school	柳川流	n
-Tsugaru	津軽	n	regions
-Matsushiro	松代	n	regions
-Kurume	久留米	n	regions
-Kumamoto	熊本	n	regions
-Sanada Shin	真田志ん	n
 Tsushima-bushi	対馬節	m
 Genji-bushi	源氏節	m
-sugagachi	菅攪	t	okinawa
-biwa	琵琶	t	regions,traditions,court-music
 Onoe no matsu	尾上の松	m
 Azuma jishi	吾妻獅子	m
 Naniwa jishi	難波獅子	m
@@ -513,4 +512,3 @@ Tsuru no koe	鶴の声	m
 Aki no nanakusa	秋の七草	m
 Saga no aki	嵯峨の秋	m
 Mori e	杜へ	m
-Yoshizawa Kengyō II	吉沢検校	n

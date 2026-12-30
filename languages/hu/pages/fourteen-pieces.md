@@ -11,11 +11,11 @@ A *Kōjō no tsuki* duettjén kívül mindegyiket összevetettük ugyanannak a v
 
 | Darab | Hangszerek | Szerző, átíró | Nehézség (a mi becslésünk) | Tempó a kottában |
 |---|---|---|---|---|
-| *Furusato* ふるさと | 2 koto és 17 húros | átirat: Mizuno Toshihiko 水野利彦 | Könnyű–közepes, *nogijōshi* | 3/4, ♩ = 100 |
+| *Furusato* ふるさと | 2 koto és 17 húros | átirat: Mizuno Toshihiko 水野利彦 | Könnyű–közepes, *nogi-jōshi* | 3/4, ♩ = 100 |
 | *Maritsuki* まりつき | Egy oldal, a *Mittsu no asobi* 三つの遊び 1. darabja | Miyagi Michio 宮城道雄 | Könnyű | 4/4, tempójelzés nem látszik |
 | *Sandan no shirabe* 三段の調 | 2 koto | Hisamoto Genchi 久本玄智 | Könnyű–közepes | 2/4, ♩ = 88 |
-| *Kazaguruma* 風車 (szélforgó) | 2 koto | Tsukushi Utako 筑紫歌都子 | Könnyű–közepes | 4/4, ♩ = 92 |
-| *Hana no warutsu* 花のワルツ (virágkeringő) | 2 koto | Tsukushi Utako | Könnyű, legalábbis az az oldal, amelyet ismerünk | 3/4, ♩ = 168 |
+| *Kazaguruma* 風車 (szélforgó) | 2 koto | Chikushi Katsuko 筑紫歌都子 | Könnyű–közepes | 4/4, ♩ = 92 |
+| *Hana no warutsu* 花のワルツ (virágkeringő) | 2 koto | Chikushi Katsuko | Könnyű, legalábbis az az oldal, amelyet ismerünk | 3/4, ♩ = 168 |
 | *Itoguruma* 糸車 (rokka) | 2 koto | Satō Yoshihisa 佐藤義久 | Közepes | 4/4, ♩ = 132 |
 | *Kōjō no tsuki* 荒城の月 | 2 koto, tanuló és tanár | átirat: Mizuno Toshihiko | A tanulóé könnyű, a tanáré közepes | 4/4, ♩ = 80 |
 | *Sakura sakura* さくらさくら | Szóló | átirat: Ōhira Terumi 大平光美 | Haladó. *Hirajōshi*, a 4. húr C-re emelve | Lásd a [három felvétel](one-piece-several-players.md) összevetését |
@@ -27,7 +27,7 @@ A *Kōjō no tsuki* duettjén kívül mindegyiket összevetettük ugyanannak a v
 
 | Darab | Hangszerek | Szerző, átíró | Hangolás | Nehézség és tempó | Hallgasd meg |
 |---|---|---|---|---|---|
-| *Aka tonbo* 赤とんぼ (piros szitakötő) | 2 koto és 17 húros | átirat: Satō Yoshihisa 佐藤義久 | *Nogijōshi*, az 1. húr D, egy oktávval az 5. alatt. 17 húros: C D E F♯ G A H | Könnyű, az elején ♩ = 76, később gyorsabb. **Egyetlen nyomás sincs benne** | Ennek a változatnak nem találtuk felvételét |
+| *Aka tonbo* 赤とんぼ (piros szitakötő) | 2 koto és 17 húros | átirat: Satō Yoshihisa 佐藤義久 | *Nogi-jōshi*, az 1. húr D, egy oktávval az 5. alatt. 17 húros: C D E F♯ G A H | Könnyű, az elején ♩ = 76, később gyorsabb. **Egyetlen nyomás sincs benne** | Ennek a változatnak nem találtuk felvételét |
 | *Haru no hi* 春の日 (tavaszi nap), 1986 | 2 koto | Sawai Tadao | *Hirajōshi*, a 4. és a 9. húr egy egészhanggal feljebb, az 1. húr egy oktávval az 5. alatt | Közepes, kb. ♩ = 100. **Az 1. kotóban nincs nyomás**, szándékosan | [S4](videos.md#group-40) |
 | *Haru no hikari* 春の光 (tavaszi fény), 1944 tavasza | 2 koto | Hisamoto Genchi 久本玄智 | 1. koto: D G A C D E♭ G A C D E♭ G A. 2. koto: A D E♭ G A C D E♭ G A C D E, az 1. húrja ugyanaz a hang, mint az 1. koto 3. húrja | Közepes, ♩ = 72 | [TM33](videos.md#group-19), [S16](videos.md#group-40) |
 | *Sakura bukyoku* さくら舞曲 (cseresznyevirágtánc), 1968 januárja | Trió kotókra és shakuhachira | 大月宗明 | *Hirajōshi* | Közepes, 100-as és 120-as tempójú szakaszok, kb. 3½ perc | Nem találtunk semmit |

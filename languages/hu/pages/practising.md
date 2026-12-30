@@ -99,13 +99,13 @@ A nagyon hangos játékról, az ellazulásról és a kézről bővebben: [Hangos
 
 | Tanács | Ki mondja |
 |---|---|
-| Leginkább akkor fordul elő, amikor izgulsz, és a látványos részeknél. | [Chubu High 0:42](@1219) |
-| Szünetek: figyeld, mit játszik a többi szólam, mintha velük énekelnél. | [Chubu High 1:03](@1220) |
-| Hangok: ha nem hallgatod a saját hangjaidat, bizonytalan lesz a hosszuk. Kövesd füllel a pengetés utáni zengést. | [Chubu High 1:03](@1220) |
+| Leginkább akkor fordul elő, amikor izgulsz, és a látványos részeknél. | [Soramai High 0:42](@1219) |
+| Szünetek: figyeld, mit játszik a többi szólam, mintha velük énekelnél. | [Soramai High 1:03](@1220) |
+| Hangok: ha nem hallgatod a saját hangjaidat, bizonytalan lesz a hosszuk. Kövesd füllel a pengetés utáni zengést. | [Soramai High 1:03](@1220) |
 
-**Gyakori hibák:** azt hiszed, hogy tartod a tempót, pedig nem. [Chubu High 1:45](@1221)
+**Gyakori hibák:** azt hiszed, hogy tartod a tempót, pedig nem. [Soramai High 1:45](@1221)
 
-**Így gyakorold:** használj metronómot, és hallgasd magad kívülről. [Chubu High 1:45](@1221)
+**Így gyakorold:** használj metronómot, és hallgasd magad kívülről. [Soramai High 1:45](@1221)
 
 <!-- teachers_sakura#12 -->
 ## Újévi frázis kezdőknek, pengető nélküli gyűrűsujjal

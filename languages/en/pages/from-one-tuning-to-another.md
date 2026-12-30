@@ -6,11 +6,11 @@
 - One tuning can have several names: before you play with others, ask what they tune the *kin* string to.
 
 <!-- teachers_tunings#03 -->
-## From hira-jōshi to every other tuning
+## From hirajōshi to every other tuning
 
 **In short:** Most tunings move only two to five bridges. Right = higher, left = lower. Always change the octave partner too (3 and 8 and 巾, 4 and 9, 6 and 斗, 7 and 為).
 
-| To | Move, seen from *hira-jōshi* | Notes with 1 = D | Who |
+| To | Move, seen from *hirajōshi* | Notes with 1 = D | Who |
 |---|---|---|---|
 | Nogi 乃木 | 4, 9, 6, 斗 up a half step | D G A B D E G A B D E G A [V] | [Kajigano 2:06](@2815), [Yoshizaki 1:45](@2816), [Yoshihara 3:51](@2817) |
 | Gaku 楽 | 4, 9 up a whole step; 6, 斗 up a half step | D G A C D E G A C D E G A [V] | [Kajigano 1:03](@2818), [Yoshizaki 2:27](@2819) |
@@ -64,8 +64,8 @@ Links: dark [Yoshizaki 11:33](@2854), [Yoshizaki 11:54](@2855), [Yoshizaki 12:36
 | Composers use these rows to change key inside a piece, in both directions: hira, kumoi, iwato; or hira, nakazora, akebono. | [Yoshizaki 7:42](@2863), [Yoshizaki 10:51](@2864) |
 | Miyagi Michio's *Mizu no hentai* goes iwato, kumoi, hira. Says this is the most common order. | [Yoshizaki 8:03](@2865), [Yoshizaki 8:24](@2866) |
 | In the nakazora family two strings stay unchanged and do not belong to the new scale, so tunes avoid them. | [Yoshizaki 13:18](@2867), [Yoshizaki 13:39](@2868) (which strings: see Doubtful) |
-| *Hira-jōshi* is a tuning, *miyako-bushi* the scale in music books. Koto players should learn the first name first. | [Yoshizaki 3:09](@2869) |
-| Without absolute pitch, sing *hira-jōshi* as *mi la ti do mi fa la ti do mi fa la ti*. | [Yoshizaki 1:45](@2870), [Yoshizaki 2:06](@2871) |
+| *Hirajōshi* is a tuning, *miyako-bushi* the scale in music books. Koto players should learn the first name first. | [Yoshizaki 3:09](@2869) |
+| Without absolute pitch, sing *hirajōshi* as *mi la ti do mi fa la ti do mi fa la ti*. | [Yoshizaki 1:45](@2870), [Yoshizaki 2:06](@2871) |
 | Arrows in a score: one arrow = a half step, an arrow with two heads = a whole step [V]. | [Yoshizaki 0:21](@2872), [Yoshizaki 2:27](@2819) |
 
 <!-- @one-scale-three-strings -->
@@ -86,12 +86,12 @@ Scores tell you to make *kumoi* and *nakazora* by changing *hirajōshi*. That is
 <!-- teachers_tunings#05 -->
 ## Different names for the same tuning
 
-| Notes, seen from *hira-jōshi* | Names used | Who |
+| Notes, seen from *hirajōshi* | Names used | Who |
 |---|---|---|
 | 3, 8 down a half step; 4, 9 up a whole step; 巾 unchanged | *Kumoi* | [Kajigano 0:42](@2820), [Asami 3:55](@2772) |
 | The same with 巾 down as well | *Hon-kumoi* for Kajigano and Asami; simply *kumoi* for Yoshizaki | [Kajigano 3:09](@2821), [Asami 3:55](@2772); [Yoshizaki 3:09](@2873) |
 | 5, 10 lowered and 6, 斗 raised from there | *Iwato*, also *nijū-kumoi*. [Tunings](tunings.md) already notes that *nijū-kumoi* names a second tuning too, with 5 and 10 not lowered | [Yoshizaki 7:21](@2861) |
 | 4, 9, 6, 斗 up a whole step | *Hanagumo* 花雲 in general; also *min'yō* 民謡 (folk song); *dai-gaku* 大楽 in some schools [V] | [Yoshizaki 3:51](@2874), [Yoshizaki 4:12](@2875), [Yoshizaki 4:33](@2832) |
-| Low *hira-jōshi* | 低調子; "*hira-jōshi*, 双調"; "1 = G"; "1 = レ" (shakuhachi) | [Kajigano 14:00](@2785), [Kajigano 8:45](@2800) |
+| Low *hirajōshi* | 低調子; "*hirajōshi*, 双調"; "1 = G"; "1 = レ" (shakuhachi) | [Kajigano 14:00](@2785), [Kajigano 8:45](@2800) |
 
 **So:** before you play with others, ask about string 巾 in *kumoi*.

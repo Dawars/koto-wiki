@@ -73,7 +73,7 @@
 # 1PNl_ePC3bY | tune-your-koto | Az első lépések | Hangolás hirajōshira
 7.1 Beszéljünk a hangolásról. A példa az alaphangolás, a hirajōshi lesz.
 14.6 A chōgen azt jelenti, hogy a húrokat a megadott hangolásra állítjuk.
-23.0 Sokféle hangolás van: hirajōshi, kumoijōshi, nogijōshi…
+23.0 Sokféle hangolás van: hirajōshi, kumoi-jōshi, nogi-jōshi…
 29.3 A kotónál a megadott hangolás beállítását többnyire chōgennek hívják.
 35.2 A hirajōshit Yatsuhashi Kengyō alkotta meg az Edo-kor elején. Ez a legrégebbi hangolás.
 45.1 Először az 1. húrt állítsd az alaphangra zongorával vagy hangolóval.

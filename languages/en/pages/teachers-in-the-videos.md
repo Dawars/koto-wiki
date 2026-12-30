@@ -1,7 +1,7 @@
 # Who are the teachers in the videos?
 
 <!-- summary -->
-- Who is behind the short names (Hitori-goto, Kajigano, Chūbu High…), and on which channel you find them.
+- Who is behind the short names (Hitori-goto, Kajigano, Soramai High…), and on which channel you find them.
 
 <!-- techniques#18 -->
 ### Who the teachers are
@@ -19,7 +19,7 @@
 | Koto Laboratory | ことらぼ, an online course for beginners |
 | Bakuon | 箏で爆音フォルテシモ, about playing loud |
 | Shigenari | 重成礼子, a teacher |
-| Chūbu High | 宙舞高校箏曲部. The reading of the name is our guess |
+| Soramai High | 宙舞高校箏曲部. The channel itself gives the reading そらまい. A team of composers and koto players makes it |
 | Yoshihara | 吉原佐知子, for Senzoku Gakuen (Traditional Music Digital Library) |
 | Kyoto | Kyoto University of Education 京都教育大学, for schools |
 | Rena | 礼奈, player |
@@ -30,7 +30,7 @@
 | Shimamura | A music shop's school in Funabori. Clips of 6 to 12 seconds |
 | Ibukuro | いぶくろ聖志, support videos for a beginners' book |
 | Challenge series | 日本の音楽に挑戦, a teacher with a complete beginner |
-| Kudo | 工藤琴音, *Rokudan* with notes on the picture, no speech. The reading of the name is our guess |
+| Kudo | Kudō Kotone 工藤琴音, *Rokudan* with notes on the picture, no speech |
 | Kotomen | Kotomen, on playing a melody with expression |
 | Asuka | ASUKA'S EYES, basic exercises to play along |
 | Hokutokai | 箏曲北斗会, a beginners' book |

@@ -100,7 +100,7 @@ Kotomen *Sumire no kaori* című gyakorlódarabja ([3. lecke](videos.md#group-27
 <!-- pop_harmony#08 -->
 ### Öt hang: csak sejtesd az akkordot
 
-- **A nogijōshi** a hét hangból ötöt tartalmaz. C-dúrban az F az E, a C pedig a H félhangos nyomásával szólal meg, ezért az F akkordhoz két nyomás kell. Játssz belőle egy-két hangot, a basszust pedig bízd egy 17 húros kotóra vagy egy második kotóra.
+- **A nogi-jōshi** a hét hangból ötöt tartalmaz. C-dúrban az F az E, a C pedig a H félhangos nyomásával szólal meg, ezért az F akkordhoz két nyomás kell. Játssz belőle egy-két hangot, a basszust pedig bízd egy 17 húros kotóra vagy egy második kotóra.
 - **A hirajōshi** (D E♭ G A B♭) többet elbír ebből a zenéből, mint gondolnád. B♭-dúrban a IV (E♭ G B♭) és a vi (G B♭ D) üres húrokon van, a iii-ból pedig csak az F hiányzik. Így a IV iii vi, Sakamoto akkordmenete, szinte nyomás nélkül játszható.
 - **Mit tarts meg, ha hangokat hagysz ki?** A basszust és a tercet, mert a terc dönti el, hogy az akkord dúr vagy moll. A legfontosabb a fűszer új hangja (az E7-ben a G♯).
 - **Bontsd fel az akkordot** mélytől magasig, ha túl széles ahhoz, hogy egyszerre pengesd meg.

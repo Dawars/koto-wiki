@@ -12,21 +12,21 @@
 | Point | Who says it, with link |
 |---|---|
 | The two notes must have equal loudness and tone and sound at exactly the same time. | [Ono 1:24](@1934), [Ono 1:45](@1935) |
-| Put the ring finger on the string just before the middle finger's string, on the player's side. For 2 and 7 it rests on 3. | [Hasegawa 0:21](@1936), [Hitori-goto 0:42](@1937), [Reimei 0:21](@1938), [Chūbu High 0:42](@1939) |
-| Touch with the left corner of the thumb pick and the right corner of the middle pick. | [Reimei 0:00](@1940), [Chūbu High 1:24](@1941) |
-| Do not hook and lift. Go through the string and land on the next one; this gives a firm sound. | [Hasegawa 0:42](@1942), [Chūbu High 2:06](@1943), [Reimei 0:42](@1944) |
-| Keep the thumb straight or bent back; keep the middle finger round. | [Hitori-goto 1:03](@1945), [Chūbu High 1:45](@1946) |
+| Put the ring finger on the string just before the middle finger's string, on the player's side. For 2 and 7 it rests on 3. | [Hasegawa 0:21](@1936), [Hitori-goto 0:42](@1937), [Reimei 0:21](@1938), [Soramai High 0:42](@1939) |
+| Touch with the left corner of the thumb pick and the right corner of the middle pick. | [Reimei 0:00](@1940), [Soramai High 1:24](@1941) |
+| Do not hook and lift. Go through the string and land on the next one; this gives a firm sound. | [Hasegawa 0:42](@1942), [Soramai High 2:06](@1943), [Reimei 0:42](@1944) |
+| Keep the thumb straight or bent back; keep the middle finger round. | [Hitori-goto 1:03](@1945), [Soramai High 1:45](@1946) |
 | Place the thumb first, then tilt it slightly to the right. Only then does the corner of the middle pick meet the string well. | [Hitori-goto 0:42](@1947), [Hitori-goto 1:24](@1948) |
-| Keep thumb and middle finger on one straight line across the strings. | [Chūbu High 2:48](@1949), [Reimei 0:00](@1940) |
-| Tense the end joint only at the moment of the pluck, with the force going diagonally down. | [Chūbu High 3:09](@1950), [Chūbu High 10:09](@1951) |
+| Keep thumb and middle finger on one straight line across the strings. | [Soramai High 2:48](@1949), [Reimei 0:00](@1940) |
+| Tense the end joint only at the moment of the pluck, with the force going diagonally down. | [Soramai High 3:09](@1950), [Soramai High 10:09](@1951) |
 | Octave width in the tuning shown: 1 and 5 have three strings between them; from 2 and 7 upward there are always four. | [Reimei 0:21](@1938), [Reimei 0:42](@1944) |
 | For a more powerful sound, start about 1 cm above the strings. | [Reimei 1:24](@1952) |
 
 **Common mistakes:**
 
 - The end joint of the middle finger bends backward. [Hitori-goto 1:45](@1953), [Hitori-goto 3:51](@1954)
-- The thumb drifts to the left. [Chūbu High 2:27](@1955)
-- The index finger curls up and takes force away. Keep the three unused fingers together. [Chūbu High 3:30](@1956), [Chūbu High 4:12](@1957)
+- The thumb drifts to the left. [Soramai High 2:27](@1955)
+- The index finger curls up and takes force away. Keep the three unused fingers together. [Soramai High 3:30](@1956), [Soramai High 4:12](@1957)
 - Pulling with the fingers instead of pushing with the arm and body. [Ono 4:12](@1958)
 - Bending the thumb to reach the far string when the hand is small. [Hitori-goto 2:48](@1959)
 

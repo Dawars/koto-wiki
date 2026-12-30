@@ -30,9 +30,9 @@ A saját [hangolástáblázatunkból](tunings.md) számoltuk ki. A legmélyebb �
 | Hangolás | Üres húr | + félhangos nyomás | + egészhangos nyomás | Nem érhető el |
 |---|---|---|---|---|
 | *Hirajōshi* | 12 | 7 | 4 | 4 (C♯ és F♯) |
-| *Kumoijōshi* | 12 | 7 | 4 | 4 (H és F♯) |
-| *Nakazorajōshi* | 12 | 7 | 4 | 4 (C♯ és A♭) |
-| *Nogijōshi* | 12 | 11 | 4 | 0 |
+| *Kumoi-jōshi* | 12 | 7 | 4 | 4 (H és F♯) |
+| *Nakazora-jōshi* | 12 | 7 | 4 | 4 (C♯ és A♭) |
+| *Nogi-jōshi* | 12 | 11 | 4 | 0 |
 
 - Azért 12 és nem 13, mert az 1. és az 5. húr ugyanaz a hang.
 - **Ez csak papíron igaz.** A számítás minden húron megenged nyomást. A mély húrok messze vannak tőled, és nehéz lenyomni őket, ezért a nyomásokat a közeli húrokra tervezd [[W]](@373).

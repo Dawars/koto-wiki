@@ -7,7 +7,7 @@
 <!-- teachers_basics#27 -->
 ## Így hangolj *hirajōshiba* 平調子
 
-**Bővebben:** [hangolás hallás után, lépésről lépésre](#tuning-hira-jōshi-by-ear-step-by-step), és [hibák a hangolókészülékkel](#using-a-tuner-and-mistakes-with-it).
+**Bővebben:** [hangolás hallás után, lépésről lépésre](#tuning-hirajōshi-by-ear-step-by-step), és [hibák a hangolókészülékkel](#using-a-tuner-and-mistakes-with-it).
 **Röviden:** Először az 1. húrt hangold be, aztán minden további húrt egy olyanhoz, amelyik már jó. Hangolókészülékkel is lehet, de várj egy kicsit, és figyeld, ahogy a hang kicseng.
 
 | Lépés vagy tanács | Ki mondja |

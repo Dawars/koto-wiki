@@ -32,7 +32,7 @@ The page adds: from *kumoi-jōshi*, 6 and 斗 up a whole step, 5 and 10 up a hal
 | The left hand has 10-斗-為-巾 with ring, middle, index finger, thumb. | [13:18](@1430) |
 | So a group of six (felt in three) meets a group of four (felt in two). Feel each hand in its own grouping. Fine, delicate, but full tone. In the score both hands have the same note speed; only the groups differ [V]. | [13:39](@1431), [14:00](@1432), [own feeling 14:42](@1433) |
 | Page 5, figure shared by both hands: firm finger shape, equal notes, and the two hands close together. Playing far apart spoils it. | [16:06](@1434), [16:27](@1435) |
-| At the end of that figure, touch 7 lightly with the left hand (yuri-iro) and enjoy the ring. | [16:48](@1436) |
+| At the end of that figure, touch 7 lightly with the left hand (yuriiro) and enjoy the ring. | [16:48](@1436) |
 | Form: fast, a soft slow middle, then very fast. Look for the main tune inside the fast part and put the wish to fly into it. | [17:51](@1437), [18:12](@1438), [the place 19:15](@1439) |
 | Climax, pages 8 and 9: the left hand has the tune 9-10-斗-為. The right plays "sha-sha-ten" (1-2, 1-2, 5). Two right-hand notes go to each left-hand note, so groups of three run against pairs. | [21:00](@1440), [21:42](@1441), [22:03](@1442) |
 | Last stretch: go up one more level. Picture: an aeroplane whose engine sound changes at take-off. | [23:27](@1443), [23:48](@1444) |

@@ -1,2 +1,2 @@
-(() => { const i = document.getElementById('szo'), n = document.getElementById('szodb'), d = [...document.querySelectorAll('.szotar > div')], fold = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''), t = d.map(x => fold(x.textContent));
+(() => { const i = document.getElementById('szo'), n = document.getElementById('szodb'), d = [...document.querySelectorAll('.szotar > div')], fold = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f-]/g, ''), t = d.map(x => fold(x.textContent));
   i.addEventListener('input', () => { const w = fold(i.value.trim()); let c = 0; d.forEach((x, k) => { const on = t[k].includes(w); x.hidden = !on; c += on; }); n.textContent = w ? window.KOTO.t.szo.replace('{n}', c) : ''; }); })();

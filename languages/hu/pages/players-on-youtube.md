@@ -187,7 +187,7 @@ Hiányzik a csatornád, vagy inkább nem szeretnél itt szerepelni? [Írd meg](#
 | [Kotomikai 琴美会](https://www.youtube.com/channel/UCh3UUFbSfTUKGSfHB95OAxQ) | Egy iskola koncertjei |
 | [Koto-studio 仁](https://www.youtube.com/channel/UCArYkXADaMefYQe9HobmM-A) | Több mint 300 darab tanítványokkal |
 | [Koto tuning help 琴調絃](https://www.youtube.com/channel/UCdNK9elgoQg1RsQ54DyqdnA) | Lejátssza az egyes hangolások hangjait, hogy hozzájuk hangolhass |
-| [Kudo 工藤琴音](https://www.youtube.com/channel/UCpGJIB1yq6-FVqn1O5nNipw) | Leckék kezdőknek, *bunka* koto, 17 húr |
+| [Kudō Kotone 工藤琴音](https://www.youtube.com/channel/UCpGJIB1yq6-FVqn1O5nNipw) | Leckék kezdőknek, *bunka* koto, 17 húr |
 | [Midori no kai 文化箏みどりの会](https://www.youtube.com/channel/UCKhnK-VlKsICdnkaldLlDOw) | *Bunka* koto, a kicsi változat |
 | [Mitsunekai 三っ音会, Nagoya](https://www.youtube.com/channel/UCBGCRdP_Rgs1PMtPnigZz3A) | Tanítványok az óvodától 80 éven felülig |
 | [Ono Masashi 小野正志](https://www.youtube.com/channel/UCqLGjFQ0jvtWb2ybzvKwWfQ) | Az ujjtechnika részletesen |

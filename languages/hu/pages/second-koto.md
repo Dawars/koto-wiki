@@ -70,7 +70,7 @@ Csak oda tegyél akkordot, ahol a dallam megpihen. A popakkordokról: [Akkordok 
 |---|---|---|---|
 | Hirajōshi D-ről | *Niagari*, D A D | 1,8 | Az E♭ és a B♭ nem nyitott hang a fuvolán |
 | Hirajōshi G-ről, kumoi D-ről | *Honchōshi* D G D, vagy *sansagari* D G C | 1,8 | Az E♭ és az A♭ nem nyitott hang |
-| Nogijōshi D-ről | *Niagari* vagy *honchōshi* | **1,6** | A koto minden hangja nyitott hang. Saját számításunk [O] |
+| Nogi-jōshi D-ről | *Niagari* vagy *honchōshi* | **1,6** | A koto minden hangja nyitott hang. Saját számításunk [O] |
 
 **A shakuhachi, ahogy a zeneszerzőnek ismernie kell** [[W]](@188)
 

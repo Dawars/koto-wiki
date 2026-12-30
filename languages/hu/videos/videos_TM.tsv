@@ -36,8 +36,8 @@ TM25	[*Sarashi-fū tegoto* さらし風手事](@3557)	Miyagi Michio 宮城道雄
 TM26	[*Kinuta* きぬた](@3558)	Miyagi Michio 宮城道雄	duó	4:30 körül a kotta mintha a bal kézre bízná a magas hangokat; Miwa jobb kézzel játssza őket, mert úgy szebben szól
 TM27	[*Asa* 朝, 1. *Hato* 鳩](@3559)	Miyagi Michio 宮城道雄	szóló	Kis darab. Miwa galambot hall benne
 TM28	[*Asa*, 2. *Kōshin* 行進](@3560)	Miyagi Michio 宮城道雄	szóló	Könnyed induló
-TM29	[*Szólódarab kumoijōshiban* 雲井調子による箏独奏曲](@3561)	Hisamoto Genchi 久本玄智	szóló	Korai gyakorlódarab
-TM30	[*Koncertetűd* 演奏會用練習曲, 1.](@3562)	Hisamoto Genchi 久本玄智	szóló	Nehéz: nagyon gyors hangok, és olyan részek, amelyek két kotónak hangzanak. Alapja a kumoijōshi
+TM29	[*Szólódarab kumoi-jōshiban* 雲井調子による箏独奏曲](@3561)	Hisamoto Genchi 久本玄智	szóló	Korai gyakorlódarab
+TM30	[*Koncertetűd* 演奏會用練習曲, 1.](@3562)	Hisamoto Genchi 久本玄智	szóló	Nehéz: nagyon gyors hangok, és olyan részek, amelyek két kotónak hangzanak. Alapja a kumoi-jōshi
 TM31	[*Koncertetűd*, 3.](@3563)	Hisamoto Genchi 久本玄智	szóló	Ugyanolyan nehéz, mint a TM30, szelíd középrésszel
 TM32	[*Hiyaku* 飛躍](@3564)	Hisamoto Genchi 久本玄智	duó	Három rövid tétel, számuk a képen látszik
 TM33	[*Haru no hikari* 春の光](@3565)	Hisamoto Genchi 久本玄智	duó	–
@@ -116,7 +116,7 @@ TM73	[*Haru no sugata* 春の姿](@3637)	Etō Kimio 衛藤公雄	duó	A szólóv
 TM74	[*Ukifune* 浮舟, M-1: *Uji no himegimi* 宇治の姫君](@3638)	szóló	Zene a *Genji szerelmei* 2005-ös felolvasásához. Hirajōshi, a 4. és a 9. húr egészhanggal feljebb
 TM75	[*Ukifune*, M-2: *Kakehiki* 駆け引き](@3639)	szóló	Gaku-jōshi. A kézzel írt húrszámos kotta a végén látható, oldalanként 5 másodpercig. Játszhatsz belőle, de ne add tovább
 TM76	[*Ukifune*, M-3: *Migawari* 身代わり](@3640)	szóló	Hirajōshi, a 6. és a 11. (斗) húr egészhanggal feljebb
-TM77	[*Ukifune*, M-3-1: *Aru ka naki ka* あるかなきか](@3641)	szóló	Kumoijōshi, a 6. és a 11. (斗) húr egészhanggal feljebb, az 1. egy oktávval a 4. alatt, a 13. (巾) egy oktávval a 9. fölött
+TM77	[*Ukifune*, M-3-1: *Aru ka naki ka* あるかなきか](@3641)	szóló	Kumoi-jōshi, a 6. és a 11. (斗) húr egészhanggal feljebb, az 1. egy oktávval a 4. alatt, a 13. (巾) egy oktávval a 9. fölött
 TM78	[*Wasuremono* わすれもの](@3642)	szóló	Hang kb. 2005-ből, tájképek alatt; a kezek nem látszanak. Hangolása 大楽調子
 TM79	[*Ano sora no mukō ni* あの空の向こうに](@3643)	szóló	Mint a TM78. Hangolása 大楽調子, a 3., a 8. és a 13. (巾) húr félhanggal feljebb
 TM80	[*Natsu no arashi* 夏の嵐](@441)	szóló	2005. Hirajōshi, a 4. és a 9. húr egészhanggal feljebb. Menet közben a 6. és a 11. (斗) kétszer is feljebb megy egy félhanggal: jó gyakorlat a darab közbeni áthangoláshoz
@@ -141,11 +141,11 @@ TM94	[*BLOOM*](@3661)	松本英明	szóló	Számítógépes zongorával
 TM95	[*Time#1*](@3662)	Hiroshi Hidano	szóló	Két kamera
 TM96	[*Coin de rue* 街角](@3663)	Charles Trenet	duó	Énekkíséret, hozzáadott dallammal. Mindkét hangolás a videó alatt
 TM97	[*Tabidachi no hi ni* 旅立ちの日に](@3664)	坂本浩美	4 koto	Iskolai búcsúdal, 1991
-TM98	[*Haru no ogawa* 春の小川](@3665)	Okano Teiichi 岡野貞一	duó	Énekkíséret, nogijōshiban
+TM98	[*Haru no ogawa* 春の小川](@3665)	Okano Teiichi 岡野貞一	duó	Énekkíséret, nogi-jōshiban
 TM99	[*Yoimachigusa* 宵待草](@3666)	Ōno Tadasuke 多忠亮	duó	–
 TM100	[*Sazae-san*, főcímdal](@3667)	Tsutsumi Kyōhei 筒美京平	együttes	Ládadobbal
 TM101	[*Ondokusan* 恩徳讃 II](@3668)	沢康雄	szóló	Buddhista himnusz
-TM102	[*Happy Birthday* Verdi bordalával](@3669)	–	szóló	Nogijōshiban
+TM102	[*Happy Birthday* Verdi bordalával](@3669)	–	szóló	Nogi-jōshiban
 TM103	[Himnusz: Csehország](@3670)	–	22 kép, 5 szólam	A hosszú hangok a kotón elhalnak, ezért a dallam nagy része tremoló
 TM104	[Himnusz: Franciaország](@3671)	–	szóló	Más hangnembe áttéve, hogy ráférjen a kotóra
 TM105	[Himnusz: Ukrajna](@3672)	–	szóló	–
@@ -156,5 +156,5 @@ TM156	[*Ureshii hinamatsuri* うれしいひなまつり](@3676)	Kawamura Kōyō
 TM157	[*Románc (Tiltott játékok)* 禁じられた遊び](@3677)	–	szóló	A gitárdarab
 TM158	[*Neko funjatta* ねこふんじゃった](@3678)	–	szóló	A tréfás zongoradarab. A hangolás a videó alatt
 TM159	[*Brian Boru's March*](@3679)	–	szóló	Ír dallam. A húrok az 1.-től felfelé: F G A B♭ C D, aztán újra ugyanez
-TM160	[Himnusz: Egyesült Államok](@3680)	–	szóló	Nogijōshiban, sok nyomással az akkordokhoz
+TM160	[Himnusz: Egyesült Államok](@3680)	–	szóló	Nogi-jōshiban, sok nyomással az akkordokhoz
 TM109	[Egy bizonyos hangszer とある楽器](@3681)	–	Lásd lent

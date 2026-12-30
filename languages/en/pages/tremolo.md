@@ -12,11 +12,11 @@
 | Point | Who says it, with link |
 |---|---|
 | Touch the string with the right corner of the index pick. | [Reimei 0:00](@2154), [Hitori-goto 0:42](@2155), [corner: Hasegawa 0:21](@2156) |
-| Hand shape: a "finger heart". Thumb and index finger cross and hold the pick ring so that it cannot move. | [Chūbu High 1:03](@2157), [Rena 10:09](@2158) |
-| Move the wrist, not the finger or the whole arm. Think of waving goodbye. | [Chūbu High 2:06](@2159), [Rena 10:30](@2160), [Ono, wrist only 3:51](@2161) |
+| Hand shape: a "finger heart". Thumb and index finger cross and hold the pick ring so that it cannot move. | [Soramai High 1:03](@2157), [Rena 10:09](@2158) |
+| Move the wrist, not the finger or the whole arm. Think of waving goodbye. | [Soramai High 2:06](@2159), [Rena 10:30](@2160), [Ono, wrist only 3:51](@2161) |
 | Three checks for the pick: upright on the string, at a right angle to it, and the same angle on both sides. | [Ono 1:03](@2162) |
 | If the two sides differ, one direction meets much more resistance and the tremolo becomes uneven. | [Ono 2:48](@2163), [Ono 3:09](@2164) |
-| Louder: press thumb and index finger together more firmly, do not wave more. Very soft: no extra force, only the wrist. | [soft: Chūbu High 3:30](@2165), [loud: Chūbu High 3:51](@2166), [Rena 11:33](@2167), [Hasegawa 0:42](@2168) |
+| Louder: press thumb and index finger together more firmly, do not wave more. Very soft: no extra force, only the wrist. | [soft: Soramai High 3:30](@2165), [loud: Soramai High 3:51](@2166), [Rena 11:33](@2167), [Hasegawa 0:42](@2168) |
 | Three supports: wrist resting on the koto, little finger on a string, or only the pick on the string (names from captions). | [Reimei 0:00](@2154), [Reimei 0:21](@2169), [Reimei 0:42](@2170) |
 | Place: about 5 to 6 cm; 2 to 3 cm is harder. For a soft sound play about halfway between *ryūkaku* and ji. | [5 to 6 cm: Hitori-goto 0:00](@2171), [soft: Reimei 0:42](@2170) |
 | Moving from string to string without a gap: put the elbow out a little and work at a slight slant. A flat, parallel movement has to stop before each new string. | [gap: Yoshizaki 3:30](@2172), [slant: Yoshizaki 3:51](@2173) |
@@ -27,23 +27,23 @@
 - Moving the whole arm: the hand soon gets tired. [Ono 3:51](@2161)
 - Holding the pick too flat, so that it misses the string. [Rena 11:12](@2177)
 - Making the angle with the elbow instead of the wrist, which pulls the body forward over the koto. [Hitori-goto 0:21](@2178)
-- Trying hard to hit the string: this brings useless force into the hand. [Chūbu High 2:48](@2179)
+- Trying hard to hit the string: this brings useless force into the hand. [Soramai High 2:48](@2179)
 - Clenching the other fingers. Keep them a little open and loose. [Rena 10:09](@2158)
 
 **How to practise:**
 
 - First without the thumb: look for an angle where the pick goes back and forth freely. Then add the thumb lightly. [Hitori-goto 1:24](@2180), [Hitori-goto 1:45](@2181)
-- Let a friend try to pull thumb and index finger apart. [Chūbu High 1:24](@2182)
-- Wave above the wood beside the *ryūkaku* first, without strings. [Chūbu High 2:48](@2179), [Chūbu High 3:09](@2183)
+- Let a friend try to pull thumb and index finger apart. [Soramai High 1:24](@2182)
+- Wave above the wood beside the *ryūkaku* first, without strings. [Soramai High 2:48](@2179), [Soramai High 3:09](@2183)
 - Begin with the near strings, 7 to 13, one at a time. Do not lean forward for the far ones. [Hitori-goto 3:09](@2184), [Hitori-goto 3:30](@2185)
 - Practise coarse and fine tremolo, and growing and fading by adding and releasing force. [Hitori-goto 3:51](@2186)
-- For a melody, play and sing it without tremolo first. [Chūbu High 5:15](@2187)
+- For a melody, play and sing it without tremolo first. [Soramai High 5:15](@2187)
 
 **Teachers differ:**
 
-- What moves: Ono, Chūbu High and Rena say the wrist. For the high strings Yoshizaki lets elbow and fingertips swing around a still point between them; for the low strings, only the wrist. [Ono 3:51](@2161), [high: Yoshizaki 0:42](@2188), [low: Yoshizaki 2:27](@2189)
-- Support: Chūbu High puts the little finger outside the *ryūkaku* or one string farther. Yoshizaki rests the hand on the strings for low notes and says some teachers would not accept this. Hitori-goto keeps the other fingers up, out of the way. [Chūbu High 2:27](@2190), [rest: Yoshizaki 2:06](@2191), [other teachers: Yoshizaki 2:27](@2189), [Hitori-goto 2:27](@2192)
-- Grip: Chūbu High wants a firm hold from the start, Hitori-goto starts with no force. [Chūbu High 1:03](@2157), [Hitori-goto 2:27](@2192)
+- What moves: Ono, Soramai High and Rena say the wrist. For the high strings Yoshizaki lets elbow and fingertips swing around a still point between them; for the low strings, only the wrist. [Ono 3:51](@2161), [high: Yoshizaki 0:42](@2188), [low: Yoshizaki 2:27](@2189)
+- Support: Soramai High puts the little finger outside the *ryūkaku* or one string farther. Yoshizaki rests the hand on the strings for low notes and says some teachers would not accept this. Hitori-goto keeps the other fingers up, out of the way. [Soramai High 2:27](@2190), [rest: Yoshizaki 2:06](@2191), [other teachers: Yoshizaki 2:27](@2189), [Hitori-goto 2:27](@2192)
+- Grip: Soramai High wants a firm hold from the start, Hitori-goto starts with no force. [Soramai High 1:03](@2157), [Hitori-goto 2:27](@2192)
 - Age: Hasegawa calls tremolo fairly new and not classical. Iseki and Hitori-goto use the word for the start of saararin in classical pieces, but Iseki plays that one in another way. [Hasegawa 0:00](@2193), [Iseki 1:03](@2126), [Hitori-goto 1:24](@2194)
 - Fingers: mostly the index finger. Ono also names index and middle together, or a very fast *sukuizume*. [Ono 0:42](@2195)
 

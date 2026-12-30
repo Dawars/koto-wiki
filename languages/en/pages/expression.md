@@ -56,11 +56,11 @@
 
 | Point | Who says it, with link |
 |---|---|
-| Make the written dynamics much bigger than feels natural. In a group, they are harder to hear than when you play alone . | [Chubu High 0:42](@1215), [Chubu High 1:03](@1216) |
-| Soft: so soft that you think nobody can hear it, softer than everyone else. | [Chubu High 1:03](@1216) |
-| Loud: play towards the wood under the strings, as if to make the wood itself ring. | [Chubu High 1:03](@1216) |
-| Even in a showy scene some parts have the tune and others accompany. Play with that in mind. | [Chubu High 1:24](@1217) |
+| Make the written dynamics much bigger than feels natural. In a group, they are harder to hear than when you play alone . | [Soramai High 0:42](@1215), [Soramai High 1:03](@1216) |
+| Soft: so soft that you think nobody can hear it, softer than everyone else. | [Soramai High 1:03](@1216) |
+| Loud: play towards the wood under the strings, as if to make the wood itself ring. | [Soramai High 1:03](@1216) |
+| Even in a showy scene some parts have the tune and others accompany. Play with that in mind. | [Soramai High 1:24](@1217) |
 
-**Common mistakes:** exciting places become only loud, and everybody just rushes ahead. [Chubu High 0:21](@1218), [Chubu High 0:42](@1215)
+**Common mistakes:** exciting places become only loud, and everybody just rushes ahead. [Soramai High 0:21](@1218), [Soramai High 0:42](@1215)
 
-**How to practise:** record yourselves. There is often less contrast than you thought. [Chubu High 1:03](@1216)
+**How to practise:** record yourselves. There is often less contrast than you thought. [Soramai High 1:03](@1216)

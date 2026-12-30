@@ -12,21 +12,21 @@
 | Tanács | Ki mondja |
 |---|---|
 | A két hang legyen egyforma hangos és egyforma színű, és pontosan egyszerre szóljon. | [Ono 1:24](@1934), [Ono 1:45](@1935) |
-| A gyűrűsujjadat a középső ujj húrja melletti húrra tedd, a te oldaladon. A 2. és 7. húrnál a 3.-on pihen. | [Hasegawa 0:21](@1936), [Hitori-goto 0:42](@1937), [Reimei 0:21](@1938), [Chūbu High 0:42](@1939) |
-| A hüvelykujj pengetőjének a bal, a középső ujjénak a jobb sarkával érj a húrhoz. | [Reimei 0:00](@1940), [Chūbu High 1:24](@1941) |
-| Ne akaszd meg és ne emeld a húrt. Menj át rajta, és a következőn érkezz meg: ettől lesz telt a hang. | [Hasegawa 0:42](@1942), [Chūbu High 2:06](@1943), [Reimei 0:42](@1944) |
-| A hüvelykujjad legyen egyenes vagy hátrahajló, a középső ujjad kerek. | [Hitori-goto 1:03](@1945), [Chūbu High 1:45](@1946) |
+| A gyűrűsujjadat a középső ujj húrja melletti húrra tedd, a te oldaladon. A 2. és 7. húrnál a 3.-on pihen. | [Hasegawa 0:21](@1936), [Hitori-goto 0:42](@1937), [Reimei 0:21](@1938), [Soramai High 0:42](@1939) |
+| A hüvelykujj pengetőjének a bal, a középső ujjénak a jobb sarkával érj a húrhoz. | [Reimei 0:00](@1940), [Soramai High 1:24](@1941) |
+| Ne akaszd meg és ne emeld a húrt. Menj át rajta, és a következőn érkezz meg: ettől lesz telt a hang. | [Hasegawa 0:42](@1942), [Soramai High 2:06](@1943), [Reimei 0:42](@1944) |
+| A hüvelykujjad legyen egyenes vagy hátrahajló, a középső ujjad kerek. | [Hitori-goto 1:03](@1945), [Soramai High 1:45](@1946) |
 | Előbb tedd le a hüvelykujjadat, aztán döntsd meg kicsit jobbra. Csak így találkozik jól a húrral a középső ujj pengetőjének a sarka. | [Hitori-goto 0:42](@1947), [Hitori-goto 1:24](@1948) |
-| A hüvelyk- és a középső ujjad egy egyenes vonalban legyen, a húrokra keresztben. | [Chūbu High 2:48](@1949), [Reimei 0:00](@1940) |
-| Csak a pengetés pillanatában feszítsd meg az utolsó ízületet, az erő pedig átlósan lefelé menjen. | [Chūbu High 3:09](@1950), [Chūbu High 10:09](@1951) |
+| A hüvelyk- és a középső ujjad egy egyenes vonalban legyen, a húrokra keresztben. | [Soramai High 2:48](@1949), [Reimei 0:00](@1940) |
+| Csak a pengetés pillanatában feszítsd meg az utolsó ízületet, az erő pedig átlósan lefelé menjen. | [Soramai High 3:09](@1950), [Soramai High 10:09](@1951) |
 | Az oktáv szélessége a bemutatott hangolásban: az 1. és az 5. húr között három húr van, a 2. és 7. húrtól felfelé mindig négy. | [Reimei 0:21](@1938), [Reimei 0:42](@1944) |
 | Erőteljesebb hanghoz kb. 1 cm-rel a húrok fölül indulj. | [Reimei 1:24](@1952) |
 
 **Gyakori hibák:**
 
 - A középső ujj utolsó ízülete hátrafelé hajlik. [Hitori-goto 1:45](@1953), [Hitori-goto 3:51](@1954)
-- A hüvelykujj elcsúszik balra. [Chūbu High 2:27](@1955)
-- A mutatóujj begörbül, és elveszi az erőt. Tartsd együtt a három ujjat, amelyik nem játszik. [Chūbu High 3:30](@1956), [Chūbu High 4:12](@1957)
+- A hüvelykujj elcsúszik balra. [Soramai High 2:27](@1955)
+- A mutatóujj begörbül, és elveszi az erőt. Tartsd együtt a három ujjat, amelyik nem játszik. [Soramai High 3:30](@1956), [Soramai High 4:12](@1957)
 - Az ujjaiddal húzol, ahelyett hogy a karoddal és a testeddel tolnál. [Ono 4:12](@1958)
 - Kicsi a kezed, és behajlítod a hüvelykujjadat, hogy elérd a távoli húrt. [Hitori-goto 2:48](@1959)
 

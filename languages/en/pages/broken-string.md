@@ -81,7 +81,7 @@
 | **One whole step above the neighbour.** The new string will drop by at least a half step. | [Yoshizaki 7:21](@2468), [Yoshizaki 7:42](@2461), [V, caption] [Yoshizaki 4:54](@2454) |
 | Check with the bridge: at the same pitch, the bridge of a tighter string stands farther left. The next day it is about right. | [Yoshizaki 9:06](@2467) |
 | Afterwards press the string at both ends. It stretches at once. | [Yoshizaki 9:27](@2464) |
-| **A measured list.** Columbus measured a koto that a professional had just tied. In *hira-jōshi*, from the ridge to the bridge: 巾 8 inches, 為 9, 斗 12 (about 20, 23 and 30 cm [M]). A new string should match. | [Columbus 7:42](@2469), [Columbus 8:03](@2470), [V, caption: 12 inches is for 斗] [Columbus 8:24](@2471) |
+| **A measured list.** Columbus measured a koto that a professional had just tied. In *hirajōshi*, from the ridge to the bridge: 巾 8 inches, 為 9, 斗 12 (about 20, 23 and 30 cm [M]). A new string should match. | [Columbus 7:42](@2469), [Columbus 8:03](@2470), [V, caption: 12 inches is for 斗] [Columbus 8:24](@2471) |
 | **By feel:** about the same tension as the other strings. | [Takahashi 7:00](@2472) |
 | **In pairs, by ear and with a small bridge:** Gomi pulls, checks the pitch, ties, then checks the balance between the first two strings and corrects it. [V, captions] | [Gomi 6:15](@2473), [Gomi 6:51](@2474), [Gomi 7:03](@2475) |
 

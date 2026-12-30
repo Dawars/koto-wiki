@@ -20,7 +20,7 @@ These questions are left over from the lessons that a computer wrote down: words
 - **Yoshizaki, straight thumb:** I read the sentence as "better not". The words are garbled, but the caption in the picture also says to bend the thumb back. [Yoshizaki 0:42](@1927)
 - **Kakezume notes:** the strings come from the score in the picture; the spoken numbers were not recognized. Check that the small 3-4 belongs to the middle finger. [Reimei 0:21](@2060)
 - **Kajigano, *kakezume*:** the variants are mostly played, not named, so which one is "half" is not certain from the text. [Kajigano 7:21](@2224)
-- **Kakizume or *kakezume*:** Chūbu High's transcript once writes "*kakezume*" for the sweep of two strings. Probably *kakizume*. [Chūbu High 0:42](@2225)
+- **Kakizume or *kakezume*:** Soramai High's transcript once writes "*kakezume*" for the sweep of two strings. Probably *kakizume*. [Soramai High 0:42](@2225)
 - **Ono, "closing the hand":** the text has nonsense where Ono says what to grip while the second string slips off (perhaps genkotsu, a fist). [Ono 3:09](@2039)
 - **Ono, angle of the pick to the string in *sukuizume*:** Ono shows it with a sheet of paper and a stick but gives no number. [Ono 2:06](@2226)
 - Tremolo place, "5 to 6 cm" and "2 to 3 cm" ([Hitori-goto 0:00](@2171)): the teacher does not say from where. The picture suggests from the *ryūkaku*. In the *uraren* lesson they say about 5 to 10 cm ([Hitori-goto 0:21](@2227)).
@@ -55,7 +55,7 @@ These questions are left over from the lessons that a computer wrote down: words
 <!-- teachers_basics#37 -->
 ## Basics
 
-- **String 2 in hira-jōshi** [Hasegawa 0:42](@730): the spoken interval was not recognized. Another lesson gives it: a perfect fifth below string 5 ([Koto Laboratory 2:48](@782)).
+- **String 2 in hirajōshi** [Hasegawa 0:42](@730): the spoken interval was not recognized. Another lesson gives it: a perfect fifth below string 5 ([Koto Laboratory 2:48](@782)).
 - **Bridge of string 1** [Hasegawa 1:45](@729): "one foot dropped to the iso". The picture agrees, but please check the wording.
 - **Shamisen, shakuhachi and pitch signs** [Kaneko 1:24](@762): the names are garbled; the pitch name of string 1 at [Kaneko 1:45](@783) is written "*sōjō*", probably 双調 *sōjō* (G).
 - **Seto Junior** [Seto Junior 0:21](@643): the teacher seems to say first "stretch the finger" and then "round it a little, or it slips off". Several people talk.
@@ -91,7 +91,7 @@ These questions are left over from the lessons that a computer wrote down: words
 - jx2Al7IcVT4 0:00: 外ハの字 is taken as "handle pointing outwards", which fits the picture.
 - The grace note before 8 or 巾 (soft stroke with the middle pick) is called 半かけ爪 *han-kake-zume* in the notes of [another *Rokudan* lesson](@1259). Reimei uses the same name for a [figure of the same shape](@1676). Hitori-goto itself does not name it.
 - 4WP_WaQY2iM 0:00: something about 巾 in the rest and a "severe" sound, not understood, left out.
-- gytpEtJr_R0 1:24: counting "one and two and three" before the last notes, perhaps with a pull (hiki-iro). Not understood, left out.
+- gytpEtJr_R0 1:24: counting "one and two and three" before the last notes, perhaps with a pull (hikiiro). Not understood, left out.
 - 1Oe-cJYAw5w and TKQMCfKdXVs: "イ" is read as 為 (12) and "ト" as 斗 (11).
 - **Kotomen 18:33:** the transcript has "10 cm, 12, 3 cm"; at 19:15 it is clearly "12, 13 cm".
 - **Okkun, "play upwards" (弾きあげる)** in the upward chord: we take it as the direction of the movement.
@@ -146,7 +146,6 @@ These questions are left over from the lessons that a computer wrote down: words
 
 - tj8rlsDBiG0 2:46: "second note" (2つ目の音) is taken as the second note after the pressed one. This fits 7, 1, 5 in the same video.
 - 半かけ爪: the reading *han-kake-zume* is ours; the characters are on the screen.
-- 工藤琴音 is read as Kudo; the given name's reading is unknown.
 - X3_AGPfdxZo 5:57 says section 6 is the fastest, although the piece also slows at its end. It is a school test summary, not a player's advice.
 - YqMvAd7xkW8 8:45: playing "on the inner side" for a gentle tone probably means further from the *ryūkaku*. Left out of the table (unclear).
 - YqMvAd7xkW8 9:27: "fleshy side of the thumb" (親指の腹): is the string touched by skin, or only by the flat of the pick?

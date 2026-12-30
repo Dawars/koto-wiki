@@ -24,7 +24,7 @@
 | There are 13. One looks different, with a part that sticks out: the *kin* bridge, for string 巾. | [Hasegawa 0:21](@724), [Hasegawa 0:42](@725) |
 | The part that sticks out sits on the edge of the koto. | [Hasegawa 0:42](@726), [Hasegawa 0:42](@725) |
 | Place the 巾 bridge about one widely stretched hand from the *ryūkaku*. | [Hasegawa 0:42](@726) |
-| Then set the others roughly where they stand in *hira-jōshi*. Go in order and take care not to knock any over. | [Hasegawa 1:03](@727), [Hasegawa 1:24](@728) |
+| Then set the others roughly where they stand in *hirajōshi*. Go in order and take care not to knock any over. | [Hasegawa 1:03](@727), [Hasegawa 1:24](@728) |
 | String 1: let one foot of the bridge down onto the side of the koto (iso). | [Hasegawa 1:45](@729) |
 
 <!-- hand_position#24 -->

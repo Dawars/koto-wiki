@@ -14,7 +14,7 @@
 | The aim is movement without waste, useful for example when improvising. | [Asuka 1:24](@1222) |
 | Thumb from 1 to kin and back, four times, getting faster and faster. | [Asuka 1:45](@1223) |
 | Then *awasezume* in the same way, then *tote-tote*, starting slowly, then *warizume* (shasha-ten). | [Asuka 2:48](@1224), [Asuka 3:30](@1225), [Asuka 4:33](@1226) |
-| Tuning in the video: *hira-jōshi*, at 442 Hz. | [Asuka 1:03](@1227) |
+| Tuning in the video: *hirajōshi*, at 442 Hz. | [Asuka 1:03](@1227) |
 | This is only a part. The full routine is about three times as long. | [Asuka 6:18](@1228) |
 
 <!-- @play-along-exercises -->
@@ -99,13 +99,13 @@ More on very loud playing, relaxing and the hand: [Loud playing and the body](ve
 
 | Point | Who says it, with link |
 |---|---|
-| It happens most when you are nervous and in showy places. | [Chubu High 0:42](@1219) |
-| Rests: listen to what the other parts play, as if you were singing along. | [Chubu High 1:03](@1220) |
-| Notes: if you do not listen to your own notes, their length becomes vague. Follow the ringing after the pluck. | [Chubu High 1:03](@1220) |
+| It happens most when you are nervous and in showy places. | [Soramai High 0:42](@1219) |
+| Rests: listen to what the other parts play, as if you were singing along. | [Soramai High 1:03](@1220) |
+| Notes: if you do not listen to your own notes, their length becomes vague. Follow the ringing after the pluck. | [Soramai High 1:03](@1220) |
 
-**Common mistakes:** believing that you keep the tempo when you do not. [Chubu High 1:45](@1221)
+**Common mistakes:** believing that you keep the tempo when you do not. [Soramai High 1:45](@1221)
 
-**How to practise:** use a metronome, and listen to yourself from outside. [Chubu High 1:45](@1221)
+**How to practise:** use a metronome, and listen to yourself from outside. [Soramai High 1:45](@1221)
 
 <!-- teachers_sakura#12 -->
 ## New Year phrase for beginners, with bare ring fingers

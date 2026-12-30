@@ -11,28 +11,28 @@
 
 | Point | Who says it, with link |
 |---|---|
-| Use the fingers that carry no pick: the ring or little finger of the right hand, or any finger of the left. | [Hasegawa 0:00](@938), [Yoshizaki 0:00](@939), [Chūbu High 0:42](@940) |
-| Pluck near the middle between *ryūkaku* and ji. There the tone is soft and rings long. | [Hasegawa 0:42](@941), [Chūbu High 2:06](@942), [Kyoto 0:42](@943) |
+| Use the fingers that carry no pick: the ring or little finger of the right hand, or any finger of the left. | [Hasegawa 0:00](@938), [Yoshizaki 0:00](@939), [Soramai High 0:42](@940) |
+| Pluck near the middle between *ryūkaku* and ji. There the tone is soft and rings long. | [Hasegawa 0:42](@941), [Soramai High 2:06](@942), [Kyoto 0:42](@943) |
 | Put the finger under the string, let the string sink into the pad, lift it firmly from below and let go. | [Hasegawa 0:21](@944) |
-| Do not just brush past. Bend the string with the pad and feel its spring. This gives the tone a core, and a quiet note needs that core too. | [Chūbu High 1:24](@945), [quiet notes 5:57](@946) |
-| Set the finger at a slant to the string. Straight across looks awkward and gives less power. | [Chūbu High 0:42](@940), [Rena 7:21](@947) |
-| Depth of the finger changes the tone: a little flesh = delicate, a lot = full and heavy. On the 17-string koto the heavy one is used more. | [Chūbu High 2:27](@948) |
+| Do not just brush past. Bend the string with the pad and feel its spring. This gives the tone a core, and a quiet note needs that core too. | [Soramai High 1:24](@945), [quiet notes 5:57](@946) |
+| Set the finger at a slant to the string. Straight across looks awkward and gives less power. | [Soramai High 0:42](@940), [Rena 7:21](@947) |
+| Depth of the finger changes the tone: a little flesh = delicate, a lot = full and heavy. On the 17-string koto the heavy one is used more. | [Soramai High 2:27](@948) |
 | Three levels to imagine: very soft = only the skin rubs the string; soft = some flesh; loud = think of the bone inside the fingertip. | [Yoshizaki 2:48](@949) |
-| In a row of plucked notes, touch each string as briefly as possible, so the note before keeps ringing. | [Chūbu High 3:09](@950) |
-| When both hands pluck, keep them at the same place along the strings. It looks better and the tones match. | [Chūbu High 3:51](@951) |
+| In a row of plucked notes, touch each string as briefly as possible, so the note before keeps ringing. | [Soramai High 3:09](@950) |
+| When both hands pluck, keep them at the same place along the strings. It looks better and the tones match. | [Soramai High 3:51](@951) |
 | For fast passages that need a clear outline, move a little to the right, where the tone is firmer. | [Yoshizaki 5:36](@952) |
 | In the score: the string name in a circle, or 左 (left) beside the string name. | [Kyoto 1:03](@953) |
 
 **Common mistakes:**
 
 - Preparing the next note too early. The rhythm is right, but the finger cuts off the note before. [Yoshizaki 3:51](@954)
-- Plucking close to the *ryūkaku* or the ji by accident: hard and short. It can still be chosen on purpose. [Chūbu High 1:45](@955), [on purpose 6:18](@956)
+- Plucking close to the *ryūkaku* or the ji by accident: hard and short. It can still be chosen on purpose. [Soramai High 1:45](@955), [on purpose 6:18](@956)
 
 **How to practise:**
 
-- Put the finger on the string and lift it without plucking, only to feel the spring. [Chūbu High 1:24](@945)
+- Put the finger on the string and lift it without plucking, only to feel the spring. [Soramai High 1:24](@945)
 - Alternate right and left hand on the same string (8, for example). Any gap or cut note is easy to hear there, while two different strings hide it. Start slowly, with soft arm movements; speed comes later. [Yoshizaki 3:30](@957), [slowly 4:54](@958)
-- Ask why the composer wanted a finger here and not a pick: a whisper, or a wide singing tone? [Chūbu High 4:33](@959)
+- Ask why the composer wanted a finger here and not a pick: a whisper, or a wide singing tone? [Soramai High 4:33](@959)
 
 **Teachers differ:**
 

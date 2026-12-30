@@ -28,7 +28,7 @@
 ### Special places, section by section
 | Place | What to do |
 |---|---|
-| Section 1: pull and push on 斗 | First 引き色 hiki-iro (pull), then on the next 斗 突き色 tsuki-iro (a short push), released at once. [V] [Kudo 1:15](@1257); tsuki-iro also named at [Captioned 1:32](@1258) |
+| Section 1: pull and push on 斗 | First 引き色 hikiiro (pull), then on the next 斗 突き色 tsukiiro (a short push), released at once. [V] [Kudo 1:15](@1257); tsukiiro also named at [Captioned 1:32](@1258) |
 | Section 1: 9, 8, then 巾. Section 2: 4, 3, then 8 | This figure is called 半かけ爪 *han-kake-zume* (half kake-zume): index finger rather loud, middle finger weaker, thumb strong at the end. [V] [explained 2:30](@1259), [section 1 1:44](@1260), [section 2 0:37](@1261). |
 | Section 2: sweep "shu" (輪連 *waren*) | Play with the side of the middle finger's pick. Same in section 6. [V] [Kudo 0:48](@1262), [Kudo 0:15](@1263) |
 | Section 2: scoop (すくい爪 sukui-zume) | "Held" scoop, 持つすくい爪: go in with the thumb alone; add the index finger to the thumb only for the way back. [V] [Kudo 1:42](@1264), [explained 2:30](@1259) |
@@ -37,7 +37,7 @@
 | Section 3: 巾 and 為 pressed one after the other (かけ押し *kake-oshi*) | One hand on both strings: the thumb presses 巾 up one and a half steps, index and middle finger press 為 up a half step. [V] [Kudo 0:44](@1266); the thumb-only press is also called out by [Hitori-goto 2:27](@1267) |
 | Section 3: 巾-為-斗 near the end | A quick "*kororin*". [V] [Kudo 0:48](@1268) |
 | Section 6: where to slow down | Begin at the rest after the split scratch on 5 and 6: rest a little longer than written, then slower and slower (漸次徐 zenjijo). [V] [Kudo 0:22](@1269), [0:25](@1270), [explained 0:52](@1271). Hitori-goto also calls for the brake: [0:42](@1272) |
-| Section 6: 為 and 巾 together | Press 為 hard until it equals 巾. The thumb plays both strings at the same moment, then shake the tone (ゆり色 yuri-iro). [V] [Kudo 0:29](@1273); keep the press while shaking, with care: [Hitori-goto 1:03](@1274) |
+| Section 6: 為 and 巾 together | Press 為 hard until it equals 巾. The thumb plays both strings at the same moment, then shake the tone (ゆり色 yuriiro). [V] [Kudo 0:29](@1273); keep the press while shaking, with care: [Hitori-goto 1:03](@1274) |
 | Section 6: last sweep | Uraren again, a little longer than in section 3; then a pull on 6 and the last "shan" on 1 and 5. [V] [Kudo 0:42](@1275) |
 
 **Common mistakes:** the thumb bending back in the split scratch. [V] [Kudo 0:09](@1251)

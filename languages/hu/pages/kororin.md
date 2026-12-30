@@ -50,28 +50,28 @@ A *kororin* három szomszédos húr magasról mélyre, hüvelykujjal. A hüvelyk
 **Hangerő:** mindhárom hang nagyjából egyforma, feltűnő erősödés vagy halkulás nélkül [T]. Ez eltér a [Hangsúlyok](accents.md) oldalon szereplő leckétől, ahol a *Rokudan* *kororinjában* az első hang a legerősebb. Ebben a tanárok egyszerűen nem értenek egyet: Ono hangos–halk–közepes vagy hangos–közepes–halk sorrendet kér, a Hitori-goto az első hangot határozottan, a másik kettőt lágyan játssza. Onónak fontosabb, hogy mind a három **egyetlen tolással** szóljon, és ne pihenj meg az első után: [mit mondanak a tanárok](#what-the-teachers-say).
 
 <!-- teachers_right_hand#09 -->
-### Egy lecke, ahol minden hangnak saját hangereje van (Chūbu High)
+### Egy lecke, ahol minden hangnak saját hangereje van (Soramai High)
 
 **Röviden:** Ez a tanár kifejezetten **egyenlőtlen hangokat kér: hangos, nagyon halk, közepes**. A három egyforma hangot rossz példaként mutatja be.
 
 | Tanács | Ki mondja |
 |---|---|
-| A *ko* : *ro* : *rin* hangereje = **10 : 3 : 5**. A számok csak képnek kellenek, hogy legyen mire gondolnod. | [Chūbu High 1:45](@1841), [2:06](@1842), [V] [összefoglalás 5:57](@1843) |
-| Az első hangot pengesd határozottan, és érezd úgy, hogy a harmadikra **érkezel meg**. | [Chūbu High 2:06](@1842), [3:30](@1844) |
-| Három egyforma hangnál jó ugyan a ritmus, de elvész a figura sima gördülése. | [Chūbu High 1:24](@1845), [1:45](@1841) |
-| Ritmus: a *ko* és a *rin* ütésre esik. A *ro* közvetlenül a második ütés előtt szól, szorosan a *rin* mellett. | [Chūbu High 4:33](@1846), [4:54](@1847) |
-| Kottával nem lehet pontosan leírni. Énekeld, hogy „kororin”, és utánozd a saját hangodat. | [Chūbu High 2:48](@1848), [3:09](@1849) |
-| Ne legyen se túl pattogó, se túl merev. Ha biztos a ritmus, a hangerő magától a helyére kerül. | [Chūbu High 6:18](@1850) |
-| Példák a tábláról: 10–9–8, 7–6–5, *kin–i–to*, 5–4–3, a középső húr kisebb írásjellel [V]. | [Chūbu High 1:24](@1845) |
+| A *ko* : *ro* : *rin* hangereje = **10 : 3 : 5**. A számok csak képnek kellenek, hogy legyen mire gondolnod. | [Soramai High 1:45](@1841), [2:06](@1842), [V] [összefoglalás 5:57](@1843) |
+| Az első hangot pengesd határozottan, és érezd úgy, hogy a harmadikra **érkezel meg**. | [Soramai High 2:06](@1842), [3:30](@1844) |
+| Három egyforma hangnál jó ugyan a ritmus, de elvész a figura sima gördülése. | [Soramai High 1:24](@1845), [1:45](@1841) |
+| Ritmus: a *ko* és a *rin* ütésre esik. A *ro* közvetlenül a második ütés előtt szól, szorosan a *rin* mellett. | [Soramai High 4:33](@1846), [4:54](@1847) |
+| Kottával nem lehet pontosan leírni. Énekeld, hogy „kororin”, és utánozd a saját hangodat. | [Soramai High 2:48](@1848), [3:09](@1849) |
+| Ne legyen se túl pattogó, se túl merev. Ha biztos a ritmus, a hangerő magától a helyére kerül. | [Soramai High 6:18](@1850) |
+| Példák a tábláról: 10–9–8, 7–6–5, *kin–i–to*, 5–4–3, a középső húr kisebb írásjellel [V]. | [Soramai High 1:24](@1845) |
 
 **Gyakori hibák:**
 
-- Túl későn szól a *ro*, és a második ütésre esik. [Chūbu High 5:15](@1851), [5:36](@1852)
-- Túl korán szól a *ro*, és nem tapad a *rinhez*. Van olyan darab, amely épp ezt a ritmust kéri, ezért nézd meg, mit játszol. [Chūbu High 5:36](@1852)
+- Túl későn szól a *ro*, és a második ütésre esik. [Soramai High 5:15](@1851), [5:36](@1852)
+- Túl korán szól a *ro*, és nem tapad a *rinhez*. Van olyan darab, amely épp ezt a ritmust kéri, ezért nézd meg, mit játszol. [Soramai High 5:36](@1852)
 
 **Így gyakorold:**
 
-1. Kapcsold be a metronómot (a leckében 69). Csak az első és a harmadik hangot játszd, és közben mondd: „ko – rin”. [Chūbu High 3:30](@1844), [3:51](@1853)
-2. Tedd hozzá a középső hangot. A másik kettő pontosan ott marad, ahol volt. [Chūbu High 4:12](@1854), [4:33](@1846)
+1. Kapcsold be a metronómot (a leckében 69). Csak az első és a harmadik hangot játszd, és közben mondd: „ko – rin”. [Soramai High 3:30](@1844), [3:51](@1853)
+2. Tedd hozzá a középső hangot. A másik kettő pontosan ott marad, ahol volt. [Soramai High 4:12](@1854), [4:33](@1846)
 
-**Amiben a tanárok eltérnek:** A Chūbu High aránya (10 : 3 : 5) ellentmond Hasegawának, aki három egyforma hangot kér. Összefér viszont Ono hangos–halk–közepes változatával és a Hitori-goto formájával, ahol az első hang határozott. Ono arra is figyelmeztet, hogy a középső hang nem veszhet el: halk, de hallatszik.
+**Amiben a tanárok eltérnek:** A Soramai High aránya (10 : 3 : 5) ellentmond Hasegawának, aki három egyforma hangot kér. Összefér viszont Ono hangos–halk–közepes változatával és a Hitori-goto formájával, ahol az első hang határozott. Ono arra is figyelmeztet, hogy a középső hang nem veszhet el: halk, de hallatszik.

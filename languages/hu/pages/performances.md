@@ -36,7 +36,7 @@ A csatorna *Hana Ikada*-leckéje a leírásban közli a hangolást: D G A C D D�
 
 | Hangok | Darabok |
 |---|---|
-| G A H D E (*nogijōshi*) | [Medaka, Hatopoppo, Tulip és mások](@418), [Otsuki-sama](@453), [Musunde hiraite](@454) |
+| G A H D E (*nogi-jōshi*) | [Medaka, Hatopoppo, Tulip és mások](@418), [Otsuki-sama](@453), [Musunde hiraite](@454) |
 | D E G A C | [Fuyu no hi](@455) és [Natsu no hi](@456) (Sawai Tadao) |
 | E F♯ A H C♯ | [Eihei no kōtai](@457) (Miyagi) |
 

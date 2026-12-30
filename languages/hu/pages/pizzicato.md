@@ -11,28 +11,28 @@
 
 | Tanács | Ki mondja |
 |---|---|
-| Azokat az ujjaidat használd, amelyeken nincs pengető: a jobb kéz gyűrűs- vagy kisujját, vagy a bal kéz bármelyik ujját. | [Hasegawa 0:00](@938), [Yoshizaki 0:00](@939), [Chūbu High 0:42](@940) |
-| A *ryūkaku* és a húrláb között középtájon pengess. Ott lágy a hang, és sokáig zeng. | [Hasegawa 0:42](@941), [Chūbu High 2:06](@942), [Kyoto 0:42](@943) |
+| Azokat az ujjaidat használd, amelyeken nincs pengető: a jobb kéz gyűrűs- vagy kisujját, vagy a bal kéz bármelyik ujját. | [Hasegawa 0:00](@938), [Yoshizaki 0:00](@939), [Soramai High 0:42](@940) |
+| A *ryūkaku* és a húrláb között középtájon pengess. Ott lágy a hang, és sokáig zeng. | [Hasegawa 0:42](@941), [Soramai High 2:06](@942), [Kyoto 0:42](@943) |
 | Tedd az ujjad a húr alá, hagyd, hogy a húr belesüllyedjen az ujjbegyedbe, emeld meg alulról határozottan, és engedd el. | [Hasegawa 0:21](@944) |
-| Ne csak súrold a húrt. Hajlítsd meg az ujjbegyeddel, és érezd, ahogy rugózik. Ettől lesz magja a hangnak, és ez a mag a halk hangnak is kell. | [Chūbu High 1:24](@945), [halk hangok 5:57](@946) |
-| Ferdén tedd az ujjad a húrra. Ha pont keresztben áll, ügyetlenül fest, és kevesebb az ereje. | [Chūbu High 0:42](@940), [Rena 7:21](@947) |
-| Azon is múlik a hang, milyen mélyre teszed az ujjad: kevés ujjbegy = finom, sok = telt és súlyos. A 17 húros kotón gyakrabban kell a súlyos. | [Chūbu High 2:27](@948) |
+| Ne csak súrold a húrt. Hajlítsd meg az ujjbegyeddel, és érezd, ahogy rugózik. Ettől lesz magja a hangnak, és ez a mag a halk hangnak is kell. | [Soramai High 1:24](@945), [halk hangok 5:57](@946) |
+| Ferdén tedd az ujjad a húrra. Ha pont keresztben áll, ügyetlenül fest, és kevesebb az ereje. | [Soramai High 0:42](@940), [Rena 7:21](@947) |
+| Azon is múlik a hang, milyen mélyre teszed az ujjad: kevés ujjbegy = finom, sok = telt és súlyos. A 17 húros kotón gyakrabban kell a súlyos. | [Soramai High 2:27](@948) |
 | Három fokozatot képzelj el: nagyon halk = csak a bőr súrolja a húrt; halk = már az ujjbegy húsa is; hangos = gondolj az ujjhegyedben lévő csontra. | [Yoshizaki 2:48](@949) |
-| Ha több pengetett hang jön egymás után, minden húrhoz a lehető legrövidebb ideig érj hozzá, hogy az előző hang tovább zenghessen. | [Chūbu High 3:09](@950) |
-| Ha mindkét kezed penget, maradjanak a húrok hosszában ugyanott. Jobban fest, és összeillenek a hangok. | [Chūbu High 3:51](@951) |
+| Ha több pengetett hang jön egymás után, minden húrhoz a lehető legrövidebb ideig érj hozzá, hogy az előző hang tovább zenghessen. | [Soramai High 3:09](@950) |
+| Ha mindkét kezed penget, maradjanak a húrok hosszában ugyanott. Jobban fest, és összeillenek a hangok. | [Soramai High 3:51](@951) |
 | Gyors, tiszta körvonalat kívánó részeknél menj kicsit jobbra, ott határozottabb a hang. | [Yoshizaki 5:36](@952) |
 | A kottában: a húr neve bekarikázva, vagy 左 (bal) a húr neve mellett. | [Kyoto 1:03](@953) |
 
 **Gyakori hibák:**
 
 - Túl korán készülsz a következő hangra. A ritmus jó, de az ujjad elvágja az előző hangot. [Yoshizaki 3:51](@954)
-- Véletlenül a *ryūkaku* vagy a húrláb közelében pengetsz: kemény és rövid lesz a hang. Szándékosan persze választhatod ezt is. [Chūbu High 1:45](@955), [szándékosan 6:18](@956)
+- Véletlenül a *ryūkaku* vagy a húrláb közelében pengetsz: kemény és rövid lesz a hang. Szándékosan persze választhatod ezt is. [Soramai High 1:45](@955), [szándékosan 6:18](@956)
 
 **Így gyakorold:**
 
-- Tedd az ujjad a húrra, és emeld meg pengetés nélkül, csak hogy érezd a rugózását. [Chūbu High 1:24](@945)
+- Tedd az ujjad a húrra, és emeld meg pengetés nélkül, csak hogy érezd a rugózását. [Soramai High 1:24](@945)
 - Váltogasd a jobb és a bal kezedet ugyanazon a húron (például a 8.-on). Itt minden rés és elvágott hang jól hallatszik, két különböző húr viszont elrejti. Kezdd lassan, lágy karmozdulatokkal; a gyorsaság később jön. [Yoshizaki 3:30](@957), [lassan 4:54](@958)
-- Kérdezd meg magadtól, miért ujjat kért itt a zeneszerző, és nem pengetőt: suttogást akart, vagy széles, éneklő hangot? [Chūbu High 4:33](@959)
+- Kérdezd meg magadtól, miért ujjat kért itt a zeneszerző, és nem pengetőt: suttogást akart, vagy széles, éneklő hangot? [Soramai High 4:33](@959)
 
 **Amiben a tanárok eltérnek:**
 

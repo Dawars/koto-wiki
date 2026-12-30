@@ -19,7 +19,7 @@ export const jelek = {
   'thumb': [J.nincs],
   'supporting-fingers': [], 'thumb-going-up': [], 'tone-colour': [], 'glissando': [], 'springy-hand': [], 'special-effects': [],
   'index-and-middle-finger': [J.kettes, J.harmas],
-  'kororin': [{ k: [n('七', 36, 11, 19) + n('六', 36, 27, 13) + n('五', 36, 41, 19)], from: [['Chūbu High', 1845]] }],
+  'kororin': [{ k: [n('七', 36, 11, 19) + n('六', 36, 27, 13) + n('五', 36, 41, 19)], from: [['Soramai High', 1845]] }],
   'tote-tote': [{ k: [n('五', 36, 14, 20) + szam(3, 56, 12) + n('十', 36, 37, 20), n('五', 36, 14, 20) + szam(3, 56, 12) + n('十', 36, 37, 20)], from: [['Hokutokai', 525]] }],
   'sukuizume': [{ k: [n('七'), j('ス')], from: [['Kajigano', 1915]] }],
   'awasezume': [{ k: [par('一', '五')], from: [['Kajigano', 3045]] }],

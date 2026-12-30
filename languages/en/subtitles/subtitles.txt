@@ -73,7 +73,7 @@
 # 1PNl_ePC3bY | tune-your-koto | First steps | Tuning to hirajōshi
 7.1 Now for tuning. Our example is the basic tuning, hirajōshi.
 14.6 To tune means to bring all the strings to a given tuning.
-23.0 There are many of them: hirajōshi, kumoijōshi, nogijōshi and more.
+23.0 There are many of them: hirajōshi, kumoi-jōshi, nogi-jōshi and more.
 29.3 On the koto, tuning is usually called chōgen.
 35.2 Hirajōshi is the oldest of the tunings. Yatsuhashi Kengyō devised it at the beginning of the Edo period.
 45.1 First, set string 1 to its note with a piano or a tuner.

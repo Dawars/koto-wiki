@@ -100,7 +100,7 @@ Kotomen's practice piece *Sumire no kaori* ([lesson 3](videos.md#group-27)) uses
 <!-- pop_harmony#08 -->
 ### Five notes: suggest the chord
 
-- **Nogijōshi** has five of the seven notes. In C major, F and C are half-step presses on E and B, so the chord F needs two presses. Play one or two notes of it and let a 17-string or a second koto give the bass.
+- **Nogi-jōshi** has five of the seven notes. In C major, F and C are half-step presses on E and B, so the chord F needs two presses. Play one or two notes of it and let a 17-string or a second koto give the bass.
 - **Hirajōshi** (D E♭ G A B♭) holds more of this music than you would think. In B♭ major, IV (E♭ G B♭) and vi (G B♭ D) are open, and iii lacks only F. So IV iii vi, Sakamoto's progression, works almost without presses.
 - **What to keep when you leave notes out:** the bass and the third, because the third makes a chord major or minor. The new note of a spice (G♯ in E7) matters most.
 - **Spread the chord** from low to high if it is too wide to pluck at once.

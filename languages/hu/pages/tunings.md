@@ -2,7 +2,7 @@
 
 <!-- summary -->
 - Négy hagyományos hangolás húrról húrra, egy játékos felvételéből mérve. A ▶ gombbal meghallgathatod őket egy szimulált kotón.
-- A *hirajōshiban* oktávonként két félhang van, a *nogijōshiban* egy sem: ezért szól az egyik borongósan, a másik derűsen.
+- A *hirajōshiban* oktávonként két félhang van, a *nogi-jōshiban* egy sem: ezért szól az egyik borongósan, a másik derűsen.
 - A nevek iskolánként mást jelenthetnek. Írd mellé, melyik iskoláé.
 
 <!-- tunings#00 -->
@@ -20,9 +20,9 @@ Az első három táblázat minden értékét az archívum felvételeiről mért�
 | Hangolás | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 斗 | 為 | 巾 | Felvétel |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | **Hirajōshi** 平調子 | D4 | G3 | A3 | B♭3 | D4 | E♭4 | G4 | A4 | B♭4 | D5 | E♭5 | G5 | A5 | [videó](@74) |
-| **Kumoijōshi** 雲井調子 | D4 | G3 | A♭3 | C4 | D4 | E♭4 | G4 | A♭4 | C5 | D5 | E♭5 | G5 | A5 | [videó](@77) |
-| **Nakazorajōshi** 中空調子 | D4 | G3 | A3 | B♭3 | D4 | E4 | F4 | A4 | B♭4 | D5 | E5 | F5 | A5 | [videó](@76) |
-| **Nogijōshi** 乃木調子 | D4 | G3 | A3 | H3 | D4 | E4 | G4 | A4 | H4 | D5 | E5 | G5 | A5 | [videó](@75) |
+| **Kumoi-jōshi** 雲井調子 | D4 | G3 | A♭3 | C4 | D4 | E♭4 | G4 | A♭4 | C5 | D5 | E♭5 | G5 | A5 | [videó](@77) |
+| **Nakazora-jōshi** 中空調子 | D4 | G3 | A3 | B♭3 | D4 | E4 | F4 | A4 | B♭4 | D5 | E5 | F5 | A5 | [videó](@76) |
+| **Nogi-jōshi** 乃木調子 | D4 | G3 | A3 | H3 | D4 | E4 | G4 | A4 | H4 | D5 | E5 | G5 | A5 | [videó](@75) |
 
 - **Ellenőrizve:** a hirajōshi, a kumoi és a nakazora minden húron egyezik a szokásos táblázattal [[W]](@3232), a nogi pedig egy [kottaoldallal](@3233) [W].
 - **Egy másik kotós is ugyanezt adja meg.** Fukuda Yasuko (福田恭子), aki az Ikuta-iskola szerint játszik, és a Tokyói Művészeti Egyetemen doktorált [[W]](@3234), mindegyik hangoláshoz ugyanezeket a lépéseket írja le a hirajōshiból kiindulva [[W]](@3235). Két további táblázatban szerepel a nogi és a hon-kumoi, ugyanezekkel a hangokkal.
@@ -33,14 +33,14 @@ Az első három táblázat minden értékét az archívum felvételeiről mért�
 - A legtöbb húr 0–15 centtel az A = 440-es hangolás fölött van, átlagosan kb. 6 centtel, tehát az alaphang 442 Hz közelében lehet.
 - Az 1. húr itt ugyanazt a hangot adja, mint az 5. Egyes darabokban egy oktávval mélyebbre hangolják [[W]](@3235).
 - **A hirajōshiban** minden oktávban két félhanglépés van (A–B♭ és D–E♭).
-- **A kumoijōshiban** a 3. és a 8. húr félhanggal lejjebb, a 4. és a 9. egészhanggal feljebb van. A 13. húr A marad, tehát nem a 8. húr oktávja.
-- **A nakazorajōshiban** a 6. és a 斗 húr félhanggal feljebb, a 7. és a 為 húr egészhanggal lejjebb van.
-- **A nogijōshi** félhanggal megemeli a hirajōshi négy leszállított hangját (4., 6., 9. és 斗 húr). Nem marad benne félhanglépés: úgy szól, mint egy dúr pentaton hangsor.
+- **A kumoi-jōshiban** a 3. és a 8. húr félhanggal lejjebb, a 4. és a 9. egészhanggal feljebb van. A 13. húr A marad, tehát nem a 8. húr oktávja.
+- **A nakazora-jōshiban** a 6. és a 斗 húr félhanggal feljebb, a 7. és a 為 húr egészhanggal lejjebb van.
+- **A nogi-jōshi** félhanggal megemeli a hirajōshi négy leszállított hangját (4., 6., 9. és 斗 húr). Nem marad benne félhanglépés: úgy szól, mint egy dúr pentaton hangsor.
 
 <!-- teachers_basics#28 -->
 ## Más hangolások: さまざまな調子
 
-**Bővebben:** [melyik húrlábat kell elmozdítani az egyes hangolásokhoz](from-one-tuning-to-another.md#from-hira-jōshi-to-every-other-tuning).
+**Bővebben:** [melyik húrlábat kell elmozdítani az egyes hangolásokhoz](from-one-tuning-to-another.md#from-hirajōshi-to-every-other-tuning).
 **Röviden:** Egy hangolást arról ismersz fel, hogy milyen hangsor van benne, és melyik húron kezdődik.
 
 | Tanács | Ki mondja |

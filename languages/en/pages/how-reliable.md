@@ -73,9 +73,9 @@ How to play loud without a harsh sound, how to relax, sit and hold the hand, and
 <!-- teachers_tunings#00 -->
 ## Tunings
 
-Tuning by ear and with a tuner, low and high tunings, how to get from *hira-jōshi* to every other tuning, and the names, from 22 lesson videos. The measured tables of the archive are on [Tunings](tunings.md).
+Tuning by ear and with a tuner, low and high tunings, how to get from *hirajōshi* to every other tuning, and the names, from 22 lesson videos. The measured tables of the archive are on [Tunings](tunings.md).
 
-**Names on this page:** **Yoshizaki** = Yoshizaki Katsuhiko 吉崎克彦 (channel 吉崎箏派のお琴三昧). **Kajigano** = 梶ヶ野亜生, 桐の音楽院. **Asami** = 阿佐美穂芽 (reading of the given name not checked). **Fukuda** = Fukuda Yasuko 福田恭子. **Kaneko** = Kaneko Sayaka 金子さやか. **Shōjinaga** = 小路永こずえ and 小路永和奈 (two teachers, Yamaga). **Yoshihara** = 吉原佐知子, Senzoku library. **Koto Laboratory**, **Sawai Koto Berlin** as before. **Skeem** = Stephanie Skeem, a learner in the first years, not a teacher. Strings: 1 to 10, then 斗 (11), 為 (12), 巾 (13). "Worked out" means that we applied the teacher's steps to *hira-jōshi* on D; the teacher did not list the notes.
+**Names on this page:** **Yoshizaki** = Yoshizaki Katsuhiko 吉崎克彦 (channel 吉崎箏派のお琴三昧). **Kajigano** = 梶ヶ野亜生, 桐の音楽院. **Asami** = 阿佐美穂芽 (reading of the given name not checked). **Fukuda** = Fukuda Yasuko 福田恭子. **Kaneko** = Kaneko Sayaka 金子さやか. **Shōjinaga** = 小路永こずえ and 小路永和奈 (two teachers, Yamaga). **Yoshihara** = 吉原佐知子, Senzoku library. **Koto Laboratory**, **Sawai Koto Berlin** as before. **Skeem** = Stephanie Skeem, a learner in the first years, not a teacher. Strings: 1 to 10, then 斗 (11), 為 (12), 巾 (13). "Worked out" means that we applied the teacher's steps to *hirajōshi* on D; the teacher did not list the notes.
 
 **Marks:** everything is said by the teacher in the link [T], unless marked [V] = seen in the picture or read on the screen, [D] = written under the video, [M] = measured by us. More about the people: [Who the teachers are](teachers-in-the-videos.md#who-the-teachers-are).
 

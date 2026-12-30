@@ -14,7 +14,7 @@
 | Middle finger and thumb alternate, usually an octave apart but not always. The index finger can replace the middle finger. | [Hasegawa 0:00](@1855), [Hasegawa 0:21](@1856) |
 | "To-te" starts with the middle or index finger, "te-to" with the thumb. | [Ono 0:21](@1857), [Ono 0:42](@1858) |
 | As one finger sounds its string, the other lands on its own string, ready. It is one movement, not two. | [Ono 1:03](@1859), [Ono 1:45](@1860), [Ono 5:36](@1861) |
-| Learn the octave widths (hira-joshi): 1-5 has three strings between; from 2-7 on there are always four. | [Reimei 0:00](@1862), [Reimei 0:21](@1863), [Kajigano 2:48](@1864) |
+| Learn the octave widths (*hirajōshi*): 1-5 has three strings between; from 2-7 on there are always four. | [Reimei 0:00](@1862), [Reimei 0:21](@1863), [Kajigano 2:48](@1864) |
 | Hold the ring finger tight against the middle finger for support and a steadier sound. | [Reimei 0:00](@1862) |
 | Do not move the fingertips; turn the wrist. With index finger and thumb, open the hand wide and do the same. | [Reimei 0:21](@1863), [Reimei 0:42](@1865) |
 | Basic form: both fingers go right through the string with weight from the elbow. The thumb does not stick out sideways. | [Kajigano 1:03](@1866), [Kajigano 1:45](@1867), [Kajigano 7:00](@1868) |

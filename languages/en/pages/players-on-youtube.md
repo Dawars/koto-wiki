@@ -187,7 +187,7 @@ Is your own channel missing, or would you rather not be here? [Tell us](#correct
 | [Kotomikai 琴美会](https://www.youtube.com/channel/UCh3UUFbSfTUKGSfHB95OAxQ) | Concerts of a school |
 | [Koto-studio 仁](https://www.youtube.com/channel/UCArYkXADaMefYQe9HobmM-A) | More than 300 pieces with pupils |
 | [Koto tuning help 琴調絃](https://www.youtube.com/channel/UCdNK9elgoQg1RsQ54DyqdnA) | Plays the notes of each tuning, so that you can tune along |
-| [Kudo 工藤琴音](https://www.youtube.com/channel/UCpGJIB1yq6-FVqn1O5nNipw) | Lessons for beginners, *bunka* koto, 17 strings |
+| [Kudō Kotone 工藤琴音](https://www.youtube.com/channel/UCpGJIB1yq6-FVqn1O5nNipw) | Lessons for beginners, *bunka* koto, 17 strings |
 | [Midori no kai 文化箏みどりの会](https://www.youtube.com/channel/UCKhnK-VlKsICdnkaldLlDOw) | *Bunka* koto, the small one |
 | [Mitsunekai 三っ音会, Nagoya](https://www.youtube.com/channel/UCBGCRdP_Rgs1PMtPnigZz3A) | Pupils from kindergarten to over 80 |
 | [Ono Masashi 小野正志](https://www.youtube.com/channel/UCqLGjFQ0jvtWb2ybzvKwWfQ) | Finger technique in detail |

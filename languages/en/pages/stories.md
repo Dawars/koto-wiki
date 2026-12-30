@@ -12,7 +12,7 @@
 - **Arrival in Japan.** Koto Laboratory says the koto came in the *Heian* period with court music. **This contradicts** [Traditions](traditions.md) and Kajigano's other lesson, which say *Nara*. [Koto Laboratory 0:00](@2738)
 
 <!-- teachers_strings_and_picks#23 -->
-## A song for hira-jōshi
+## A song for hirajōshi
 
 - Kyoto teaches children to remember the tuning with words: *shiro-neko, kuro-neko, madara-neko* (white cat, black cat, spotted cat) [V]. It has 13 syllables, as many as there are strings [M]. [Kyoto 2:27](@2727), [Kyoto 2:45](@2728)
 

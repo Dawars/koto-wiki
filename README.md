@@ -40,6 +40,8 @@ A fact is corrected in English, and the other languages are brought up to date f
 
 **Japanese characters** stand beside a name or a term at its first place on every page (`kanji: true` in `languages.mjs`). The build puts them in from `data/japanese.tsv`; characters already in the text stay. `node tools/japanese.mjs en` lists words that have none.
 
+**How we spell them:** the first spelling of a row is the one we write. *Hirajōshi* is one word, every other tuning has a hyphen (*kumoi-jōshi*). If a person or a school writes its own name in Latin letters or kana, that counts more than a dictionary. A wrong name or character is corrected in `data/japanese.tsv` and then in the texts.
+
 **Which language does a visitor get?** `koto-wiki.org/`, `/tuner` and `/rhythm` look first at what somebody chose in the language menu, then at the languages of the browser (the same list as the `Accept-Language` header, which a static site can't read), and otherwise take English. A link to a page always opens that page.
 
 ## The tuner

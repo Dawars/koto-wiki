@@ -56,11 +56,11 @@
 
 | Tanács | Ki mondja |
 |---|---|
-| A kiírt dinamikát sokkal nagyobbra vedd, mint amennyit természetesnek érzel. Együttesben kevésbé hallatszik, mint amikor egyedül játszol. | [Chubu High 0:42](@1215), [Chubu High 1:03](@1216) |
-| Halk: olyan halk, hogy azt hiszed, senki sem hallja, és halkabb mindenki másnál. | [Chubu High 1:03](@1216) |
-| Hangos: a húrok alatti fa felé játssz, mintha magát a fát akarnád megszólaltatni. | [Chubu High 1:03](@1216) |
-| Látványos jelenetben is van, aki a dallamot viszi, és van, aki kísér. Játék közben ezt tartsd észben. | [Chubu High 1:24](@1217) |
+| A kiírt dinamikát sokkal nagyobbra vedd, mint amennyit természetesnek érzel. Együttesben kevésbé hallatszik, mint amikor egyedül játszol. | [Soramai High 0:42](@1215), [Soramai High 1:03](@1216) |
+| Halk: olyan halk, hogy azt hiszed, senki sem hallja, és halkabb mindenki másnál. | [Soramai High 1:03](@1216) |
+| Hangos: a húrok alatti fa felé játssz, mintha magát a fát akarnád megszólaltatni. | [Soramai High 1:03](@1216) |
+| Látványos jelenetben is van, aki a dallamot viszi, és van, aki kísér. Játék közben ezt tartsd észben. | [Soramai High 1:24](@1217) |
 
-**Gyakori hibák:** az izgalmas helyek csak hangosak lesznek, és mindenki rohan előre. [Chubu High 0:21](@1218), [Chubu High 0:42](@1215)
+**Gyakori hibák:** az izgalmas helyek csak hangosak lesznek, és mindenki rohan előre. [Soramai High 0:21](@1218), [Soramai High 0:42](@1215)
 
-**Így gyakorold:** vegyétek fel magatokat. Sokszor kisebb a kontraszt, mint gondoltátok. [Chubu High 1:03](@1216)
+**Így gyakorold:** vegyétek fel magatokat. Sokszor kisebb a kontraszt, mint gondoltátok. [Soramai High 1:03](@1216)
