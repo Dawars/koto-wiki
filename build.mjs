@@ -127,6 +127,7 @@ const IKON = {
   hangolo: ikon('<path d="M2.500 17.500h19M12 3v2.600M6.400 5.200l1.300 2.200M17.600 5.200l-1.300 2.200M2.700 9.700l2.200 1.300M21.300 9.700l-2.200 1.300M12 16.500L14.300 8.700M12 17.500l-2.700 4.300h5.400z"/>'),
   kereses: ikon('<circle cx="10.500" cy="10.500" r="7"/><path d="M15.600 15.600L21.500 21.500"/>'),
   menu: ikon('<path d="M3.500 6h17M3.500 12h17M3.500 18h17"/>'),
+  nyelv: ikon('<circle cx="12" cy="12" r="9.300"/><path d="M2.700 12h18.600M12 2.700c-3.300 2.700-4.500 5.800-4.500 9.300s1.200 6.600 4.500 9.300c3.300-2.700 4.500-5.800 4.500-9.300S15.300 5.400 12 2.700z"/>'),
 };
 const ja = html => N.kod === 'ja' ? html : html.split(/(<svg[\s\S]*?<\/svg>|<title>[^<]*<\/title>|<pre>[^<]*<\/pre>|<option[^>]*>[^<]*<\/option>|<[^>]*>)/).map((x, i) => i % 2 ? x : x.replace(/[\u3040-\u30ff\u3400-\u9fff々〆〇][\u3040-\u30ff\u3400-\u9fff々〆〇ー・、「」『』（）]*/g, m => `<span lang="ja">${m}</span>`).replace(/(?<![\w-])(\d{1,2})-(?=\d{1,2}(?![\w]))/g, '$1–')).join('');      // strings 8–7–6 with the same dash everywhere
 const szoveg = new Map();      // slug -> parts for the search
@@ -135,7 +136,7 @@ function shell(o, body, { osztaly = '', leiras = '', js = [] } = {}) {
   const nav = teruletek.map(t => `<a href="${t.slug}.html"${o.t === t ? ' aria-current="true"' : ''}>${esc(t.cim)}</a>`).join('');
   const cim = o.kulcs === 'index' ? T.oldal.cim : `${plain(o.cim)} – ${T.oldal.nev}`;
   const mas = NY.map(n => ({ n, u: `${G}${n.kod}/${lapNev(n, o.kulcs)}.html` }));      // the same page in the other languages
-  const valaszto = !tobb ? '' : `<details class="nyelvek"><summary aria-label="${esc(T.oldal.nyelv)}: ${esc(N.nev)}">${esc(N.nev)}</summary><nav aria-label="${esc(T.oldal.nyelv)}">${mas.map(({ n, u }) => `<a href="${u}" lang="${n.kod}" hreflang="${n.kod}"${n === N ? ' aria-current="true"' : ''}>${esc(n.nev)}</a>`).join('')}</nav></details>`;
+  const valaszto = !tobb ? '' : `<details class="nyelvek"><summary aria-label="${esc(T.oldal.nyelv)}: ${esc(N.nev)}">${IKON.nyelv}<span>${esc(N.nev)}</span></summary><nav aria-label="${esc(T.oldal.nyelv)}">${mas.map(({ n, u }) => `<a href="${u}" lang="${n.kod}" hreflang="${n.kod}"${n === N ? ' aria-current="true"' : ''}>${esc(n.nev)}</a>`).join('')}</nav></details>`;
   const rovid = leiras || o.t?.rovid || '';
   return `<!DOCTYPE html>
 <html lang="${N.kod}">
@@ -157,7 +158,7 @@ ${js.map(j => `<script src="${j.endsWith('-data.js') ? 'js/' : G + 'js/'}${j}${V
 <a class="cim" href="index.html"><span lang="ja" aria-hidden="true">箏</span> ${esc(T.oldal.nev)}</a>
 <nav class="fomenu" aria-label="${esc(T.fej.temak)}">${nav}</nav>
 <div class="gyors">${[['koto-tab', 'jelek', T.fej.kottajelek], ['tuner', 'hangolo', T.fej.hangolo], ['search', 'kereses', T.fej.kereses]].map(([k, i, t]) => `<a class="gy-${i}" href="${lap(k)}"${o.kulcs === k ? ' aria-current="page"' : ''}>${IKON[i]}<span>${esc(t)}</span></a>`).join('')}</div>${valaszto}
-<details class="menu"><summary>${IKON.menu}<span>${esc(T.fej.menu)}</span></summary><nav aria-label="${esc(T.fej.temakTelefon)}">${nav}${!tobb ? '' : `<p class="menunyelv"><span>${esc(T.oldal.nyelv)}</span>${mas.map(({ n, u }) => `<a href="${u}" lang="${n.kod}" hreflang="${n.kod}"${n === N ? ' aria-current="true"' : ''}>${esc(n.nev)}</a>`).join('')}</p>`}</nav></details>
+<details class="menu"><summary>${IKON.menu}<span>${esc(T.fej.menu)}</span></summary><nav aria-label="${esc(T.fej.temakTelefon)}">${nav}${!tobb ? '' : `<p class="menunyelv">${IKON.nyelv}<span>${esc(T.oldal.nyelv)}</span>${mas.map(({ n, u }) => `<a href="${u}" lang="${n.kod}" hreflang="${n.kod}"${n === N ? ' aria-current="true"' : ''}>${esc(n.nev)}</a>`).join('')}</p>`}</nav></details>
 </div></header>
 ${body}
 <footer class="lab"><p>${T.lab.figyelem}</p>
