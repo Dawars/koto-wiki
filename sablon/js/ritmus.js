@@ -22,7 +22,7 @@
     o.frequency.value = eros ? 1568 : 1046; g.gain.setValueAtTime(.0001, t); g.gain.exponentialRampToValueAtTime(eros ? .8 : .5, t + .002); g.gain.exponentialRampToValueAtTime(.0001, t + .06); o.start(t); o.stop(t + .07);
   }
   async function indul(proba) {
-    megall(true); const HA = window.HANGSZER; ac = HA.ctx(); try { if (navigator.audioSession) navigator.audioSession.type = mic ? 'play-and-record' : 'playback'; } catch (e) {}      // iPhone: click even when the phone is muted
+    megall(true); const HA = window.HANGSZER; ac = HA.ctx();
     const dal = S.mod === 'sakura', en = fut = { proba, dal, utes: 60 / S.tempo, utem: dal ? 4 : S.utem, lista: [], kov: 0, sorsz: 0, meres: [], jegy: [], szolt: [] }; R.dataset.all = 'be'; R.dataset.proba = proba ? 'be' : 'ki'; torol(); allit();
     try { await Promise.race([ac.resume(), new Promise(r => setTimeout(r, 600))]); } catch (e) {} if (dal && !mic) { const t = HA.toltsd(); if (!proba) rec = await t; else t.then(r => { rec = r; }); } if (fut !== en) return;
     elter = null; for (let i = 0; i < 6; i++) { orak(); await new Promise(r => setTimeout(r, 12)); } if (fut !== en) return;
@@ -77,8 +77,8 @@
 
   // ---- the microphone ----
   async function mikrofon() {
-    if (mic) { const v = !!fut; micKi(); say(''); if (v) megall(true); allit(); return; } if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) return say(W.regi); megall(true); ac = window.HANGSZER.ctx(); ac.resume();
-    try { const m = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false }, video: false }); mic = m; m.getTracks().forEach(t => t.addEventListener('ended', () => { if (mic === m) { micKi(); megall(true); } })); } catch (e) { return say({ NotFoundError: W.nincs, NotReadableError: W.foglalt, AbortError: W.foglalt }[e.name] || W.tiltva); }
+    if (mic) { const v = !!fut; micKi(); say(''); if (v) megall(true); allit(); return; } if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) return say(W.regi); megall(true); window.HANGSZER.figyel(true); ac = window.HANGSZER.ctx(); ac.resume();
+    try { const m = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false }, video: false }); mic = m; m.getTracks().forEach(t => t.addEventListener('ended', () => { if (mic === m) { micKi(); megall(true); } })); } catch (e) { window.HANGSZER.figyel(false); return say({ NotFoundError: W.nincs, NotReadableError: W.foglalt, AbortError: W.foglalt }[e.name] || W.tiltva); }
     const N = 1024, sr = ac.sampleRate, ful = F.ful(sr), src = ac.createMediaStreamSource(mic), p = ac.createScriptProcessor(N, 1, 1); let n = 0, t0 = null, hallott = []; be = [src, p]; kesesMic = null; src.connect(p); p.connect(ac.destination);
     p.onaudioprocess = e => { const most = ac.currentTime - N / sr; if (t0 === null || Math.abs(t0 + n / sr - most) > .12) { t0 = most; n = 0; hallott = []; } const L = ful.be(e.inputBuffer.getChannelData(0), t0 + n / sr); n += N; if (!fut || !fut.proba) return;
       for (const u of L) { if (!u.katt) { utott(u.t); continue; }
@@ -86,7 +86,7 @@
         const f = fut, c = f.szolt.filter(t => u.t - t > -.02 && u.t - t < .45).pop(); if (c === undefined) continue; hallott = hallott.concat(u.t - c).slice(-6); const m = F.keses(hallott, { kell: 3, szoras: .008 }); if (m !== null && (kesesMic === null || Math.abs(m - kesesMic) > .015)) { const uj = kesesMic === null; kesesMic = m; f.utobbi = []; if (uj) { say(W.hallomMagam); allit(); } } } };
     allit(); indul(true);
   }
-  function micKi() { if (be) for (const x of be) try { x.disconnect(); } catch (e) {} be = null; if (mic) mic.getTracks().forEach(t => t.stop()); mic = null; kesesMic = null; }
+  function micKi() { if (be) for (const x of be) try { x.disconnect(); } catch (e) {} be = null; if (mic) mic.getTracks().forEach(t => t.stop()); mic = null; kesesMic = null; window.HANGSZER.figyel(false); }
 
   // ---- buttons ----
   const ido = e => { const n = performance.now(), t = e.timeStamp; return t > 0 && Math.abs(n - t) < 1000 ? t : n; }; let utolso = -9999;

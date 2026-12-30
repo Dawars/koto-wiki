@@ -36,7 +36,7 @@
   async function start() {
     const me = ++turn; say(''); if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) return say(W.regi);
     try {
-      ac = new (window.AudioContext || window.webkitAudioContext)(); ac.resume();
+      window.HANGSZER.figyel(true); ac = new (window.AudioContext || window.webkitAudioContext)(); ac.resume();
       const m = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false }, video: false }); if (me !== turn) return m.getTracks().forEach(t => t.stop());
       mic = m; mic.getTracks().forEach(t => t.addEventListener('ended', () => { if (mic === m) { stop(); say(W.vege); } }));
       const src = ac.createMediaStreamSource(mic), low = ac.createBiquadFilter(); low.type = 'highpass'; low.frequency.value = 55; an = ac.createAnalyser(); src.connect(low); low.connect(an);
@@ -46,7 +46,7 @@
       R.dataset.all = 'be'; voiced(); clear(); listen(); say(idle()); heard = performance.now(); awake(); cancelAnimationFrame(raf); raf = requestAnimationFrame(frame); $('.leallit').focus({ preventScroll: true }); const r = R.getBoundingClientRect(); if (r.top < 60 || r.bottom > innerHeight) R.scrollIntoView({ block: 'start' });
     } catch (e) { if (me !== turn) return; stop(); say({ NotFoundError: W.nincs, NotReadableError: W.foglalt, AbortError: W.foglalt }[e.name] || W.tiltva); }
   }
-  function stop() { turn++; cancelAnimationFrame(raf); if (mic) mic.getTracks().forEach(t => t.stop()); mic = null; if (ac) try { ac.close(); } catch (e) {} ac = null; if (lock) lock.release().catch(() => {}); lock = null; R.dataset.all = 'ki'; voiced(); clear(); say(''); }
+  function stop() { turn++; cancelAnimationFrame(raf); if (mic) mic.getTracks().forEach(t => t.stop()); mic = null; if (ac) try { ac.close(); } catch (e) {} ac = null; window.HANGSZER.figyel(false); if (lock) lock.release().catch(() => {}); lock = null; R.dataset.all = 'ki'; voiced(); clear(); say(''); }
   function frame(now) {
     raf = requestAnimationFrame(frame); if (now - lastT < koz) return; lastT = now; const t = now / 1000;
     if (now < deaf) { heard = now; return; }

@@ -120,6 +120,14 @@ const termek = szotar.map(s => ({ key: fold(s.olv || s.szo).replace(/[^a-z0-9 -]
 const termFinder = o => { const seen = new Set(); if (o.kulcs === 'szotar') return null; return b => { const k = fold(b).replace(/[^a-z0-9 -]/g, ''); const t = termek.find(t => k === t.key || (k.startsWith(t.key) && T.szoveg.ragok.test(k.slice(t.key.length)))); if (!t || seen.has(t.key)) return null; seen.add(t.key); return { href: lap('szotar') + '#' + t.id, title: t.title }; }; };
 
 // ---- shell ----
+// The icons of the top bar, drawn as lines in the colour of the text. jelek: a column of koto tab with 八 and 七; hangolo: the needle and the bridge of the tuner's own icon
+const ikon = d => `<svg class="ikon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">${d}</svg>`;
+const IKON = {
+  jelek: ikon('<rect x="4.500" y="1.500" width="15" height="21" rx="1.800"/><path d="M4.500 12h15M10.200 4.200Q9.800 7.400 7.400 9.200M13.200 4Q13.800 7.200 16.700 9.200M7.300 17.200L16.700 15.600M11 13.900V18.700Q11 20 12.300 20H16.500"/>'),
+  hangolo: ikon('<path d="M2.500 17.500h19M12 3v2.600M6.400 5.200l1.300 2.200M17.600 5.200l-1.300 2.200M2.700 9.700l2.200 1.300M21.300 9.700l-2.200 1.300M12 16.500L14.300 8.700M12 17.500l-2.700 4.300h5.400z"/>'),
+  kereses: ikon('<circle cx="10.500" cy="10.500" r="7"/><path d="M15.600 15.600L21.500 21.500"/>'),
+  menu: ikon('<path d="M3.500 6h17M3.500 12h17M3.500 18h17"/>'),
+};
 const ja = html => N.kod === 'ja' ? html : html.split(/(<svg[\s\S]*?<\/svg>|<title>[^<]*<\/title>|<pre>[^<]*<\/pre>|<option[^>]*>[^<]*<\/option>|<[^>]*>)/).map((x, i) => i % 2 ? x : x.replace(/[\u3040-\u30ff\u3400-\u9fff々〆〇][\u3040-\u30ff\u3400-\u9fff々〆〇ー・、「」『』（）]*/g, m => `<span lang="ja">${m}</span>`).replace(/(?<![\w-])(\d{1,2})-(?=\d{1,2}(?![\w]))/g, '$1–')).join('');      // strings 8–7–6 with the same dash everywhere
 const szoveg = new Map();      // slug -> parts for the search
 const tobb = NY.length > 1, G = '../', V = '?v=' + BELYEG;
@@ -148,9 +156,8 @@ ${js.map(j => `<script src="${j.endsWith('-adat.js') ? 'js/' : G + 'js/'}${j}${V
 <header class="fej"><div class="fejbe">
 <a class="cim" href="index.html"><span lang="ja" aria-hidden="true">箏</span> ${esc(T.oldal.nev)}</a>
 <nav class="fomenu" aria-label="${esc(T.fej.temak)}">${nav}</nav>
-<a class="jelgomb" href="${lap('kotokotta')}"${o.kulcs === 'kotokotta' ? ' aria-current="page"' : ''}>${esc(T.fej.kottajelek)}</a>
-<a class="nagyito" href="${lap('kereses')}">${esc(T.fej.kereses)}</a>${valaszto}
-<details class="menu"><summary>${esc(T.fej.menu)}</summary><nav aria-label="${esc(T.fej.temakTelefon)}">${nav}<a href="${lap('kereses')}">${esc(T.fej.kereses)}</a>${!tobb ? '' : `<p class="menunyelv"><span>${esc(T.oldal.nyelv)}</span>${mas.map(({ n, u }) => `<a href="${u}" lang="${n.kod}" hreflang="${n.kod}"${n === N ? ' aria-current="true"' : ''}>${esc(n.nev)}</a>`).join('')}</p>`}</nav></details>
+<div class="gyors">${[['kotokotta', 'jelek', T.fej.kottajelek], ['hangolo', 'hangolo', T.fej.hangolo], ['kereses', 'kereses', T.fej.kereses]].map(([k, i, t]) => `<a class="gy-${i}" href="${lap(k)}"${o.kulcs === k ? ' aria-current="page"' : ''}>${IKON[i]}<span>${esc(t)}</span></a>`).join('')}</div>${valaszto}
+<details class="menu"><summary>${IKON.menu}<span>${esc(T.fej.menu)}</span></summary><nav aria-label="${esc(T.fej.temakTelefon)}">${nav}${!tobb ? '' : `<p class="menunyelv"><span>${esc(T.oldal.nyelv)}</span>${mas.map(({ n, u }) => `<a href="${u}" lang="${n.kod}" hreflang="${n.kod}"${n === N ? ' aria-current="true"' : ''}>${esc(n.nev)}</a>`).join('')}</p>`}</nav></details>
 </div></header>
 ${body}
 <footer class="lab"><p>${T.lab.figyelem}</p>
