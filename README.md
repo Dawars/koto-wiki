@@ -8,7 +8,7 @@ A website about the Japanese koto: techniques, tunings, history and more than a 
 
 **Look at it:** `node serve.mjs`, then <http://localhost:8171/koto-wiki/>.
 
-**Build it:** `node build.mjs && node tools/check-site.mjs`. The finished site is in `docs/`. Only Node is needed.
+**Build it:** `node build.mjs && node tools/check-site.mjs`. The finished site is then in `docs/`, which is not kept in git, because GitHub makes its own. Only Node is needed.
 
 | Part | What it is |
 |---|---|

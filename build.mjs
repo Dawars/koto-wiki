@@ -56,7 +56,7 @@ const lapNev = (n, k) => k === 'index' ? 'index' : k === 'subtitled-lessons' && 
 
 rmSync(DOCS, { recursive: true, force: true }); mkdirSync(DOCS, { recursive: true });
 cpSync(join(ROOT, 'assets'), DOCS, { recursive: true }); writeFileSync(join(DOCS, '.nojekyll'), '');
-writeFileSync(join(DOCS, 'CNAME'), new URL(CIM).hostname);      // without this file GitHub Pages lets go of the domain
+writeFileSync(join(DOCS, 'CNAME'), new URL(CIM).hostname);      // needed only if the site is ever published from a branch again; with GitHub Actions the domain stands in the settings
 let hiba = 0; for (const n of NY) { if (n !== NY[0]) n.all = await allapot(n.kod); hiba += build(n); }
 fooldal(); for (const E of Object.values(ESZKOZOK)) eszkozLapok(E);
 process.exitCode = hiba ? 1 : 0;
