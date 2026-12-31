@@ -12,7 +12,7 @@
 - A játékoshoz legközelebbi húr húrlába, a hangszer szélén, más alakú: bevágott talpa van [P, fénykép].
 - Dobozban tartják őket, mindegyiknek megvan a helye [P, fénykép].
 - A húrláb helye szabja meg a hangmagasságot [[W]](@278). Ha a fej felé tolod, megrövidül a megszólaló rész, és magasabb lesz a hang [K].
-- Széles, nehéz, alacsony, lépcsős és egymásba illő húrlábak, meg mikrofonok: [Különleges húrlábak és mikrofonok](special-bridges.md).
+- Széles, nehéz, alacsony, lépcsős, halk és egymásba illő húrlábak, meg mikrofonok: [Különleges húrlábak és mikrofonok](special-bridges.md).
 
 <!-- teachers_basics#26 -->
 ## A húrlábak (*ji*, *kotoji*) felállítása: 柱の立て方

@@ -1,7 +1,7 @@
 # Special bridges
 
 <!-- summary -->
-- Wide, heavy, low, or made to slide into each other: which bridge solves which problem, and what it costs.
+- Wide, heavy, low, quiet, or made to slide into each other: which bridge solves which problem, and what it costs.
 
 <!-- bridges_and_microphones#00 -->
 The ordinary bridge (柱, *ji*) is on the [instrument page](parts.md). This page is about bridges that solve a problem, and about making a koto louder. Prices were checked on 23 December 2026 and include Japanese tax, but not shipping.
@@ -17,9 +17,14 @@ The ordinary bridge (柱, *ji*) is on the [instrument page](parts.md). This page
 | Still not low enough | **Three-step bridges**, 三段小柱 and 三段大柱 | A rest for the string on top and a lower one on each side. Small: 4.7 cm high. Large: 5.7 cm | [¥1,402 and ¥1,589](@57), or [¥2,200 and ¥2,420](@55) each |
 | A loose, low string slips off | **Hibari**, ひばり柱 | Five heights. The four lower ones are slits that hold the string. Also sold for bridges that bump into each other | [¥5,140](@58) to [¥5,500](@59) |
 | Two bridges bump into each other | **Aiai**, アイアイ柱 | Sides and feet are cut away, so two can stand partly inside each other | [¥6,600](@60) |
+| The neighbours can hear you | **Quiet bridges**, しずかちゃん *Shizuka-chan* | A strip of another material under the string and a red layer under the feet [V]. The seller says about 20 percent quieter, and that the notes still ring on a little [D] | ¥7,700 in 2024, somewhat less because the stock is old [D] |
 | The string nearest you, 巾 | **Kinji**, 巾柱 | Its feet are shaped to sit on the [edge of the koto](@61) | [¥792 each](@55) |
 
 Some shapes are described from the shops' photos. The shop Kinkodō offers the *hibari* and *aiai* bridges with shipping abroad.
+
+**How quiet are the quiet bridges?** In the seller's film somebody plays the same song twice on one koto: [first on ordinary bridges](https://www.youtube.com/watch?v=iglGeZ3-T7E), [then on the quiet ones](https://www.youtube.com/watch?v=iglGeZ3-T7E&t=32s). Note for note, the second time is about 4 decibels softer [M]. The bright part of the sound loses most, the low part hardly anything. So expect a softer koto, not a silent one. You can still hear whether a press is in tune, says the seller, the workshop Tamashige たましげ [D].
+
+This is one film, and the camera may have changed the volume by itself. We don't know whether the bridges are still on sale.
 
 **Ivory or plastic?** Okimasa Kazushi plays the first section of *Rokudan* on one koto with ivory bridges and three plastic sets, *Matsukaze*, *Shiraume* and *Shin-Fuji*. We measured no clear difference in tone or in how long the notes ring [M]. Hear it in [K127](microphones.md#the-same-music-with-another-microphone-string-or-bridge).
 

@@ -12,7 +12,7 @@
 - The bridge for the string nearest the player, at the edge of the board, is shaped differently, with a notched foot [P, photo].
 - They are kept in a box with a place for each one [P, photo].
 - The place of the bridge sets the pitch [[W]](@278). Moving it towards the head shortens the sounding part and raises the note [K].
-- Wide, heavy, low, stepped and interlocking bridges, and microphones: [Special bridges and microphones](special-bridges.md).
+- Wide, heavy, low, stepped, quiet and interlocking bridges, and microphones: [Special bridges and microphones](special-bridges.md).
 
 <!-- teachers_basics#26 -->
 ## Placing the bridges 柱の立て方 (ji, kotoji)
