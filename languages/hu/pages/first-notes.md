@@ -17,7 +17,7 @@
 | Suzuki így hasonlította össze őket: az elején sokat számít a jó kézforma, de a hang akkor fejlődött a legszebben, amikor eltűnt az erőlködés, és megérkezett a súly. A felugró hüvelykujj gyenge hangot ad. | [46:54](@613), [súly 47:15](@614), [felugrás 47:36](@615) |
 | A pengető legyen egy kicsit szoros. Az ujjadra elég a sima víz: attól a pengető jól felmegy, és amikor a víz megszárad, meg is tartja. | [9:27](@616), [víz 9:48](@617), [10:51](@618) |
 
-**Kotovásárlás (2020-as árak, Suzuki véleménye):** új hangszert kb. 100 000 jentől kapsz; Suzuki 170 000–180 000 jent vagy többet javasol, mert ott már jobb a fa. Rendes gondozással, tűző naptól védve egy koto nagyjából 50 évig tart. [17:09](@619), [ár 17:30](@620), [fa 17:51](@621)
+**Kotovásárlás (2020-as árak, Suzuki véleménye):** új hangszert kb. 100 000 jentől kapsz; Suzuki 170 000–180 000 jent vagy többet javasol, mert ott már jobb a fa. Rendes gondozással, tűző naptól védve egy koto nagyjából 50 évig tart. [17:09](@619), [ár 17:30](@620), [fa 17:51](@621). Mit jelentenek a fokozatok: [Fokozatok és árak](grades-and-prices.md).
 
 <!-- teachers_sakura#09 -->
 ## Az első pengetések, ujjanként

@@ -3,6 +3,7 @@
 <!-- summary -->
 - Koto wood is very light, stiff for its weight, and rings for a long time.
 - The best koto wood comes from old trunks that grew slowly and have narrow rings. European plantations produce the opposite.
+- Before anybody carves it, koto wood stands outdoors for one to five years, in the sun and in the rain.
 - We found no study of a koto made of wood grown in Europe.
 
 <!-- paulownia#00 -->
@@ -40,6 +41,21 @@ The Q of 170 comes from one master's thesis of 1998. Later papers repeat it, so 
 
 Where koto makers get their wood today is in our notes on how the koto is built [J].
 
+<!-- drying#01 -->
+## Years in the rain
+
+The log is first sawn into rough koto shapes. These are piled up in the open or leaned against each other, and there they stay for years. In the film from the Mitsuya factory you can see them, gray from the weather ([1:09](https://www.youtube.com/watch?v=EL0BzPnZ7as&t=69s)).
+
+- **Why in the rain?** Rain washes out the tannin, アク *aku*. That is the bitter substance that makes strong tea taste dry. Left in the wood, it can cause dark stains [K]. A roof would be worse: at Mitsuya they say that it comes out better in the rain ([1:18](https://www.youtube.com/watch?v=EL0BzPnZ7as&t=78s)).
+- **Why so long?** The wood comes to rest. After that it hardly warps, and a finished koto keeps its shape. It should go through several rainy seasons [[W]](https://kougeihin.jp/craft/1415/).
+
+| Who | How long |
+|---|---|
+| Rule for a koto that is sold as a traditional craft of Fukuyama | At least 12 months [[W]](https://kougeihin.jp/craft/1415/) |
+| Usual in Fukuyama | One to three years, then more drying indoors [W, same] |
+| Mitsuya | About three years ([1:12](https://www.youtube.com/watch?v=EL0BzPnZ7as&t=72s)) |
+| A maker in Tokyo | Three to five years [[W]](@285) |
+
 <!-- paulownia#04 -->
 ## The tree
 
@@ -47,7 +63,7 @@ Where koto makers get their wood today is in our notes on how the koto is built 
 - It likes sun, shelter from wind and light, well-drained soil. *P. tomentosa* stands about −20 °C, but young trees are more easily hurt by frost (Stimm 2013, p. 1).
 - In good conditions a ten-year-old trunk is 35 to 40 cm thick (Stimm 2013, p. 2). A koto log is about 30 to 60 cm, so size is reached quickly. But growing 4 cm thicker a year means rings about 2 cm wide [calc], far from fine grain.
 - It lives about 60 to 70 years.
-- Boards dry in the air in 30 to 60 days (Vityi and Marosvölgyi 2012, p. 4). That is ordinary drying. Koto makers leave the wood outdoors for one to five years.
+- Boards dry in the air in 30 to 60 days (Vityi and Marosvölgyi 2012, p. 4). That is ordinary drying. Koto makers leave the wood outdoors for one to five years: [years in the rain](#years-in-the-rain).
 
 <!-- paulownia#05 -->
 ## Trials in Europe

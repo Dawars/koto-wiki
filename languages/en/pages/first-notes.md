@@ -17,7 +17,7 @@
 | How Suzuki compared them: a good hand shape at the start counts, but the tone grew best when the force went away and weight came in. A thumb that jumps up makes weak notes. | [46:54](@613), [weight 47:15](@614), [jumping 47:36](@615) |
 | Picks should be a little tight. Plain water on the finger is enough: it makes the pick go on well and holds it when it dries. | [9:27](@616), [water 9:48](@617), [10:51](@618) |
 
-**Buying a koto (2020 prices, Suzuki's opinion):** new ones start at about 100,000 yen; Suzuki advises 170,000 to 180,000 and up, where the wood is better. With normal care, out of direct sun, a koto lasts about 50 years. [17:09](@619), [price 17:30](@620), [wood 17:51](@621)
+**Buying a koto (2020 prices, Suzuki's opinion):** new ones start at about 100,000 yen; Suzuki advises 170,000 to 180,000 and up, where the wood is better. With normal care, out of direct sun, a koto lasts about 50 years. [17:09](@619), [price 17:30](@620), [wood 17:51](@621). What the grades mean: [Grades and prices](grades-and-prices.md).
 
 <!-- teachers_sakura#09 -->
 ## First strokes with each finger

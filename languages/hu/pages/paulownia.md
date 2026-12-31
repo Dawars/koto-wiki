@@ -3,6 +3,7 @@
 <!-- summary -->
 - A koto fája nagyon könnyű, a súlyához képest merev, és sokáig zeng.
 - A legjobb kotofa öreg, lassan nőtt, sűrű évgyűrűjű törzsből való. Az európai ültetvények ennek az ellenkezőjét adják.
+- Mielőtt bárki faragni kezdené, a koto fája egytől öt évig kint áll a szabadban, napon és esőben.
 - Európában nevelt fából készült kotóról nem találtunk vizsgálatot.
 
 <!-- paulownia#00 -->
@@ -40,6 +41,21 @@ A 170-es Q egyetlen 1998-as mesterszakos szakdolgozatból származik. A később
 
 Honnan szerzik ma a fát a kotokészítők: lásd a koto építéséről szóló jegyzetet [J].
 
+<!-- drying#01 -->
+## Évek az esőben
+
+A rönköt először nagyjából koto alakúra fűrészelik. Ezeket a darabokat a szabad ég alatt felhalmozzák vagy egymásnak támasztják, és évekig ott maradnak. A Mitsuya gyárban készült videón láthatod is őket, az időjárástól megszürkülve ([1:09](https://www.youtube.com/watch?v=EL0BzPnZ7as&t=69s)).
+
+- **Miért az esőben?** Az eső kimossa a csersavat (アク *aku*). Ettől a keserű anyagtól lesz fanyar az erős tea. Ha a fában marad, sötét foltokat hagyhat [K]. Tető alatt rosszabb volna: a Mitsuyánál azt mondják, hogy esőben jobban kijön ([1:18](https://www.youtube.com/watch?v=EL0BzPnZ7as&t=78s)).
+- **Miért ilyen sokáig?** A fa megnyugszik. Utána már alig vetemedik, és a kész koto megtartja az alakját. Több esős évszakon is át kell mennie [[W]](https://kougeihin.jp/craft/1415/).
+
+| Kinél | Meddig |
+|---|---|
+| Szabály annak a kotónak, amelyet Fukuyama hagyományos kézműves termékeként árulnak | Legalább 12 hónap [[W]](https://kougeihin.jp/craft/1415/) |
+| Fukuyamában általában | Egytől három évig, utána fedél alatt szárítják tovább [W, ugyanott] |
+| Mitsuya | Kb. három évig ([1:12](https://www.youtube.com/watch?v=EL0BzPnZ7as&t=72s)) |
+| Egy tokiói készítő | Háromtól öt évig [[W]](@285) |
+
 <!-- paulownia#04 -->
 ## Maga a fa
 
@@ -47,7 +63,7 @@ Honnan szerzik ma a fát a kotokészítők: lásd a koto építéséről szóló
 - Szereti a napot, a szélvédett helyet és a laza, jó vízelvezetésű talajt. A *P. tomentosa* kb. −20 °C-ot bír ki, de a fiatal fának könnyebben árt a fagy (Stimm 2013, 1. o.).
 - Jó körülmények között egy tízéves törzs 35–40 cm vastag (Stimm 2013, 2. o.). A kotóhoz való rönk kb. 30–60 cm-es, tehát a méretet hamar eléri. De ha évente 4 cm-t vastagszik, az kb. 2 cm széles évgyűrűt jelent [számítás], és ez messze van a finom rajzolattól.
 - Nagyjából 60–70 évig él.
-- A deszka a levegőn 30–60 nap alatt kiszárad (Vityi és Marosvölgyi 2012, 4. o.). Ez a szokásos szárítás. A kotokészítők egytől öt évig hagyják kint a fát a szabadban.
+- A deszka a levegőn 30–60 nap alatt kiszárad (Vityi és Marosvölgyi 2012, 4. o.). Ez a szokásos szárítás. A kotokészítők egytől öt évig hagyják kint a fát a szabadban: [évek az esőben](#years-in-the-rain).
 
 <!-- paulownia#05 -->
 ## Kísérletek Európában

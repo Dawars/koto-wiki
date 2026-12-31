@@ -6,7 +6,7 @@ export const teruletek = {
   learning: ['Learning', 'From the first note to Sakura and the stage, even without a teacher.'],
   techniques: ['Techniques', 'Every movement on a page of its own: what the teachers say, what tends to go wrong, how to practise it.'],
   tuning: ['Tuning', 'Tuning by ear and with a tuner, the traditional scales, and a tuning of your own.'],
-  instrument: ['Instrument care', 'Bridges, strings, picks, storage, and what the koto is made of: the wood.'],
+  instrument: ['Instrument care', 'Bridges, strings, picks, storage, the wood of the koto, and what a koto costs.'],
   music: ['Music, history, players', 'Traditions, schools, pieces, and what the recordings give away.'],
   'arranging': ['Arranging, composing', 'Film music, anime, pop and your own pieces on the koto: what sounds good, where to find scores, what is allowed.'],
   videos: ['Videos', 'More than two thousand videos in a list you can filter, where to begin, and lessons with English subtitles.'],

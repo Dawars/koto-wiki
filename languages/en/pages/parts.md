@@ -26,7 +26,7 @@ The koto is named as if it were a dragon (竜, *ryū*) lying down. Names and rea
 
 Makers and shops use more names than the archive's photos: *kashiwaba* (柏葉, oak-leaf plate), *kuchimae* (口前, mouth fittings), *shinza* (芯座, metal eyelets for the strings) [[W]](@273), and *shiburoku* (四分六), another of the fitted plates [[W]](@274). A dealer says that the material and work of these fittings help to set the value of a koto [[W]](@275).
 
-The spare string is kept in coils on top of the tail [P, photo]. The inside is carved in a zigzag pattern, visible through the sound hole [P, photo]. KM549 shows it on film ([2:20](@276), [video index](videos.md#group-27)). Makers cut several such patterns, for example 綾杉 *ayasugi*, for a richer sound and for beauty [[W]](@274).
+The spare string is kept in coils on top of the tail [P, photo]. The inside is carved in a zigzag pattern, visible through the sound hole [P, photo]. KM549 shows it on film ([2:20](@276), [video index](videos.md#group-27)). Makers cut several such patterns, for example 綾杉 *ayasugi*, for a richer sound and for beauty [[W]](@274): [the patterns](grades-and-prices.md#the-carving-inside).
 
 More names, and why the koto is written with two different characters: [a beginner course](#more-names-and-accessories). Strings, restringing and picks: [strings and picks](instrument.md).
 

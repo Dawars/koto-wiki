@@ -26,7 +26,7 @@ A koto részeit úgy nevezték el, mintha egy fekvő sárkány volna (竜, *ryū
 
 A készítők és a boltok több nevet használnak, mint az archívum fényképei: *kashiwaba* (柏葉, tölgylevél alakú lemez), *kuchimae* (口前, a száj szerelvényei), *shinza* (芯座, fémgyűrűk a húroknak) [[W]](@273), és *shiburoku* (四分六), egy másik ráillesztett lap [[W]](@274). Egy kereskedő szerint ezeknek a részeknek az anyaga és kidolgozása is számít a koto értékében [[W]](@275).
 
-A tartalék húrt feltekerve tartják a farok tetején [P, fénykép]. A koto belsejébe cikcakkos mintát faragnak, ez a hangnyíláson át látszik [P, fénykép]. A KM549-es videón mozgóképen is látható ([2:20](@276), [videólista](videos.md#group-27)). A készítők többféle ilyen mintát faragnak, például 綾杉 *ayasugi* mintát, hogy gazdagabb legyen a hang, és a szépségéért is [[W]](@274).
+A tartalék húrt feltekerve tartják a farok tetején [P, fénykép]. A koto belsejébe cikcakkos mintát faragnak, ez a hangnyíláson át látszik [P, fénykép]. A KM549-es videón mozgóképen is látható ([2:20](@276), [videólista](videos.md#group-27)). A készítők többféle ilyen mintát faragnak, például 綾杉 *ayasugi* mintát, hogy gazdagabb legyen a hang, és a szépségéért is [[W]](@274): [a minták](grades-and-prices.md#the-carving-inside).
 
 További nevek, és hogy miért írják a kotót két különböző írásjeggyel: [egy kezdő tanfolyam](#more-names-and-accessories). Húrok, húrcsere és pengetők: [húrok és pengetők](instrument.md).
 
